@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Korean Flashcards</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Korean Flashcards</p>
+          <p id="counter" class="counter"></p>
+        </div>
+        <button id="export" class="export-button" type="button">export</button>
+      </header>
+
+      <nav class="tabs" aria-label="Flashcard mode">
+        <button id="studyTab" type="button" aria-pressed="true">Korean → English</button>
+        <button id="knownTab" type="button" aria-pressed="false">Known Words</button>
+      </nav>
+
+      <section id="card" class="card" role="button" tabindex="0" aria-live="polite"></section>
+
+      <section class="actions" aria-label="Answer">
+        <button id="know" type="button">I know this</button>
+        <button id="unknown" type="button">I don't know this</button>
+      </section>
+    </main>
+    <script src="data/app_data.js"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
