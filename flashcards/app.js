@@ -106,7 +106,7 @@ function renderCounter() {
   const deck = currentDeck();
   const position = deck.length ? Math.min(currentIndex() + 1, deck.length) : 0;
   document.getElementById("counter").textContent =
-    `${position}/${deck.length} · known ${known} · unknown ${unknown} · left ${unchecked}`;
+    `${position}/${deck.length} | known ${known} | unknown ${unknown} | left ${unchecked}`;
 }
 
 function renderTabs() {
@@ -199,22 +199,23 @@ function downloadCsv() {
 
 async function exportProgress() {
   const endpoint = window.FLASHCARD_EXPORT_ENDPOINT;
+  const payload = {
+    exportedAt: new Date().toISOString(),
+    summary: {
+      known: statusCount("known"),
+      unknown: statusCount("unknown"),
+      unchecked: statusCount("unchecked"),
+    },
+    rows: progressRows(),
+  };
   if (endpoint) {
     try {
-      const response = await fetch(endpoint, {
+      await fetch(endpoint, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          exportedAt: new Date().toISOString(),
-          summary: {
-            known: statusCount("known"),
-            unknown: statusCount("unknown"),
-            unchecked: statusCount("unchecked"),
-          },
-          rows: progressRows(),
-        }),
+        mode: "no-cors",
+        body: JSON.stringify(payload),
       });
-      if (response.ok) return;
+      return;
     } catch {
       // Fall back to local CSV download.
     }

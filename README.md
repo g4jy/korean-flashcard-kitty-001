@@ -25,7 +25,7 @@ The app uses browser localStorage. Progress stays on the same phone/browser unle
 
 ## Export Automation
 
-If `window.FLASHCARD_EXPORT_ENDPOINT` is set in `flashcards/config.js`, the export button sends progress JSON to that endpoint. If the endpoint is empty or unavailable, export falls back to a CSV download.
+If `window.FLASHCARD_EXPORT_ENDPOINT` is set in `flashcards/config.js`, the export button sends progress JSON to that endpoint. If the endpoint is empty or the network request fails, export falls back to a CSV download.
 
-Use `google_apps_script/Code.gs` as a Google Apps Script Web App endpoint to append exports to a Google Sheet and optionally send an email notification.
+Use `google_apps_script/Code.gs` as a Google Apps Script Web App endpoint to append exports to a Google Sheet and optionally send an email notification. The app sends a simple `no-cors` POST so Google Apps Script can receive the payload from GitHub Pages without a browser CORS failure.
 
