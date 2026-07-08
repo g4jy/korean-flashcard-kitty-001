@@ -61,6 +61,14 @@ button {
   font-weight: 750;
 }
 
+.export-status {
+  min-height: 16px;
+  margin: 4px 0 0;
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 750;
+}
+
 .export-button {
   min-height: 28px;
   padding: 0 9px;
@@ -73,7 +81,7 @@ button {
 
 .tabs {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 4px;
   padding: 4px;
   border: 1px solid var(--line);

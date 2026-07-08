@@ -12,6 +12,7 @@
         <div>
           <p class="eyebrow">Korean Flashcards</p>
           <p id="counter" class="counter"></p>
+          <p id="exportStatus" class="export-status" role="status" aria-live="polite"></p>
         </div>
         <button id="export" class="export-button" type="button">export</button>
       </header>
@@ -19,6 +20,7 @@
       <nav class="tabs" aria-label="Flashcard mode">
         <button id="studyTab" type="button" aria-pressed="true">Korean → English</button>
         <button id="knownTab" type="button" aria-pressed="false">Known Words</button>
+        <button id="unknownTab" type="button" aria-pressed="false">Unknown Words</button>
       </nav>
 
       <section id="card" class="card" role="button" tabindex="0" aria-live="polite"></section>

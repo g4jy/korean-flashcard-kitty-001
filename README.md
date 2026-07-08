@@ -8,6 +8,7 @@ Static flashcard app for Korean vocabulary review.
 - `flashcards/data/app_data.js`: vocabulary data.
 - `flashcards/config.js`: optional Google Apps Script export endpoint.
 - `google_apps_script/Code.gs`: optional endpoint that appends exports to Google Sheets and can email a notification.
+- `google_apps_script/appsscript.json`: matching Web App manifest.
 
 ## Live App
 
@@ -21,11 +22,45 @@ This public-ready copy does not include personal names. Review before publishing
 
 ## Progress Memory
 
-The app uses browser localStorage. Progress stays on the same phone/browser unless the student clears site data, uses private mode, changes browser, or resets the device.
+The app uses browser localStorage keyed by stable card IDs. Progress stays on the same phone/browser unless the student clears site data, uses private mode, changes browser, or resets the device.
+
+2026-07-08 update: 31 teacher-seeded unknown words were appended as new cards with stable IDs. Existing card IDs were not changed, so existing local `known` / `unknown` progress is preserved. New teacher-seeded words default to `unknown` only when there is no existing local value for that card.
+
+The app now has three tabs:
+
+- `Korean → English`: unchecked words.
+- `Known Words`: words marked `I know this`.
+- `Unknown Words`: words marked `I don't know this`, including teacher-seeded unknown words.
 
 ## Export Automation
 
 If `window.FLASHCARD_EXPORT_ENDPOINT` is set in `flashcards/config.js`, the export button sends progress JSON to that endpoint. If the endpoint is empty or the network request fails, export falls back to a CSV download.
 
-Use `google_apps_script/Code.gs` as a Google Apps Script Web App endpoint to append exports to a Google Sheet and optionally send an email notification. The app sends a simple `no-cors` POST so Google Apps Script can receive the payload from GitHub Pages without a browser CORS failure.
+When no endpoint is configured, the app labels the button `download` and tells the student to send the downloaded CSV file to the teacher. When an endpoint is configured, the app labels the button `submit` and posts the full progress payload to the teacher-side endpoint.
+
+Use `google_apps_script/Code.gs` as a Google Apps Script Web App endpoint. The endpoint writes:
+
+- `submissions`: one row per export click.
+- `rows`: one row per card status in that export.
+- `raw_exports`: the full JSON payload for recovery/debugging.
+
+The app sends a simple `no-cors` POST so Google Apps Script can receive the payload from GitHub Pages without a browser CORS failure. Because `no-cors` responses are opaque in the browser, the app can confirm that the request was sent, but final receipt should be checked in the Google Sheet.
+
+## Export Endpoint Setup
+
+1. Create a new Google Apps Script project.
+2. Paste `google_apps_script/Code.gs`.
+3. Use `google_apps_script/appsscript.json` as the manifest.
+4. Optional: set script properties `SPREADSHEET_ID` and `NOTIFY_EMAIL`.
+   - If `SPREADSHEET_ID` is blank, the script creates one sheet and stores its ID in `GENERATED_SPREADSHEET_ID`.
+5. Deploy as Web App:
+   - Execute as: Me
+   - Who has access: Anyone with the link
+6. Copy the Web App `/exec` URL into `flashcards/config.js`:
+
+```js
+window.FLASHCARD_EXPORT_ENDPOINT = "https://script.google.com/macros/s/.../exec";
+```
+
+7. Publish the repo update. The student-facing button will change from `download` to `submit`.
 
