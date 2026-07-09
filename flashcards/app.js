@@ -1,7 +1,7 @@
 const data = window.VOCAB_REVIEW_DATA;
 const storageKey = "simple-korean-flashcards-progress-v3";
 const deviceKey = "simple-korean-flashcards-device-v1";
-const appVersion = "2026-07-09.1";
+const appVersion = "2026-07-09.2";
 
 const state = {
   tab: "study",
@@ -13,7 +13,68 @@ const state = {
 };
 
 function initialProgress() {
-  return Object.fromEntries(data.cards.map((card) => [card.id, card.defaultStatus || "unchecked"]));
+  return Object.fromEntries(data.cards.map((card) => [card.id, defaultProgress(card)]));
+}
+
+function defaultProgress(card) {
+  const status = card.defaultStatus || "unchecked";
+  return normalizeProgressEntry(status);
+}
+
+function normalizeProgressEntry(entry) {
+  if (entry && typeof entry === "object" && !Array.isArray(entry)) {
+    const koToEnKnown = entry.status === "mastered" ? true : Boolean(entry.koToEnKnown);
+    const enToKoKnown = entry.status === "mastered" ? true : Boolean(entry.enToKoKnown);
+    return {
+      status: normalizeStatus(entry.status, koToEnKnown, enToKoKnown),
+      koToEnKnown,
+      enToKoKnown,
+      lastReviewedAt: entry.lastReviewedAt || "",
+      lastAction: entry.lastAction || "",
+    };
+  }
+  if (entry === "known") {
+    return {
+      status: "known",
+      koToEnKnown: true,
+      enToKoKnown: false,
+      lastReviewedAt: "",
+      lastAction: "legacy_known_migration",
+    };
+  }
+  if (entry === "mastered") {
+    return {
+      status: "mastered",
+      koToEnKnown: true,
+      enToKoKnown: true,
+      lastReviewedAt: "",
+      lastAction: "legacy_mastered_migration",
+    };
+  }
+  if (entry === "unknown") {
+    return {
+      status: "unknown",
+      koToEnKnown: false,
+      enToKoKnown: false,
+      lastReviewedAt: "",
+      lastAction: "legacy_unknown_migration",
+    };
+  }
+  return {
+    status: "unchecked",
+    koToEnKnown: false,
+    enToKoKnown: false,
+    lastReviewedAt: "",
+    lastAction: "",
+  };
+}
+
+function normalizeStatus(status, koToEnKnown, enToKoKnown) {
+  if (koToEnKnown && enToKoKnown) return "mastered";
+  if (status === "unknown") return "unknown";
+  if (koToEnKnown) return "known";
+  if (status === "mastered") return "mastered";
+  return "unchecked";
 }
 
 function loadProgress() {
@@ -24,8 +85,11 @@ function loadProgress() {
       if (migrated[oldId] && !migrated[newId]) migrated[newId] = migrated[oldId];
       if (migrated[oldId]) delete migrated[oldId];
     }
-    state.progress = { ...initialProgress(), ...migrated };
-    if (JSON.stringify(stored) !== JSON.stringify(migrated)) saveProgress();
+    state.progress = initialProgress();
+    for (const [cardId, entry] of Object.entries(migrated)) {
+      state.progress[cardId] = normalizeProgressEntry(entry);
+    }
+    if (JSON.stringify(stored) !== JSON.stringify(state.progress)) saveProgress();
   } catch {
     state.progress = initialProgress();
   }
@@ -59,19 +123,31 @@ function configureExportButton() {
 }
 
 function statusCount(status) {
-  return data.cards.filter((card) => state.progress[card.id] === status).length;
+  return data.cards.filter((card) => progressStatus(card.id) === status).length;
 }
 
 function uncheckedCards() {
-  return data.cards.filter((card) => state.progress[card.id] === "unchecked");
+  return data.cards.filter((card) => progressStatus(card.id) === "unchecked");
 }
 
 function knownCards() {
-  return data.cards.filter((card) => state.progress[card.id] === "known");
+  return data.cards.filter((card) => progressStatus(card.id) === "known");
 }
 
 function unknownCards() {
-  return data.cards.filter((card) => state.progress[card.id] === "unknown");
+  return data.cards.filter((card) => progressStatus(card.id) === "unknown");
+}
+
+function progressEntry(cardId) {
+  const entry = state.progress[cardId];
+  if (entry && typeof entry === "object") return entry;
+  const normalized = normalizeProgressEntry(entry);
+  state.progress[cardId] = normalized;
+  return normalized;
+}
+
+function progressStatus(cardId) {
+  return progressEntry(cardId).status;
 }
 
 function currentDeck() {
@@ -114,16 +190,49 @@ function mark(status) {
   const card = currentCard();
   if (!card) return;
   const oldIndex = currentIndex();
-  state.progress[card.id] = status;
+  state.progress[card.id] = nextProgressEntry(card.id, status);
   saveProgress();
   const deck = currentDeck();
   const shouldAdvanceWithinSameDeck =
-    (state.tab === "known" && status === "known") ||
-    (state.tab === "unknown" && status === "unknown");
+    (state.tab === "known" && progressStatus(card.id) === "known") ||
+    (state.tab === "unknown" && progressStatus(card.id) === "unknown");
   const nextIndex = shouldAdvanceWithinSameDeck ? oldIndex + 1 : oldIndex;
   setCurrentIndex(Math.min(nextIndex, Math.max(deck.length - 1, 0)));
   state.revealed = false;
   render();
+}
+
+function nextProgressEntry(cardId, action) {
+  const current = progressEntry(cardId);
+  const next = {
+    ...current,
+    lastReviewedAt: new Date().toISOString(),
+  };
+
+  if (state.tab === "known") {
+    if (action === "known") {
+      next.enToKoKnown = true;
+      next.lastAction = "en_to_ko_known";
+    } else {
+      next.enToKoKnown = false;
+      next.lastAction = "en_to_ko_not_known";
+    }
+    next.status = next.koToEnKnown && next.enToKoKnown ? "mastered" : "known";
+    return next;
+  }
+
+  if (action === "known") {
+    next.koToEnKnown = true;
+    next.lastAction = "ko_to_en_known";
+    next.status = next.enToKoKnown ? "mastered" : "known";
+    return next;
+  }
+
+  next.koToEnKnown = false;
+  next.enToKoKnown = false;
+  next.lastAction = "ko_to_en_not_known";
+  next.status = "unknown";
+  return next;
 }
 
 function cardFace(card) {
@@ -146,7 +255,7 @@ function cardFace(card) {
   return {
     front: card.meaning,
     back: card.term,
-    hiddenHint: "tap to see Korean",
+    hiddenHint: "tap to check Korean",
     shownHint: card.exampleKo,
   };
 }
@@ -155,10 +264,11 @@ function renderCounter() {
   const unchecked = statusCount("unchecked");
   const known = statusCount("known");
   const unknown = statusCount("unknown");
+  const mastered = statusCount("mastered");
   const deck = currentDeck();
   const position = deck.length ? Math.min(currentIndex() + 1, deck.length) : 0;
   document.getElementById("counter").textContent =
-    `${position}/${deck.length} | known ${known} | unknown ${unknown} | left ${unchecked}`;
+    `${position}/${deck.length} | mastered ${mastered} | known ${known} | unknown ${unknown} | left ${unchecked}`;
 }
 
 function renderTabs() {
@@ -184,16 +294,18 @@ function renderCard() {
   const actions = document.querySelector(".actions");
   if (!card) {
     actions.hidden = true;
+    actions.style.display = "none";
     if (state.tab === "study") {
-      cardEl.innerHTML = '<div class="empty">All new words have been checked.<br>Review unknown words or export when you are done.</div>';
+      cardEl.innerHTML = '<div class="empty">All new words have been checked.<br>Review known words to finish the Korean recall step.</div>';
     } else if (state.tab === "unknown") {
       cardEl.innerHTML = '<div class="empty">No unknown words now.<br>Words marked as unknown will appear here.</div>';
     } else {
-      cardEl.innerHTML = '<div class="empty">No known words yet.<br>Mark words as known in the first tab.</div>';
+      cardEl.innerHTML = '<div class="empty">No known words waiting now.<br>Words become mastered after this step.</div>';
     }
     return;
   }
   actions.hidden = false;
+  actions.style.display = "";
   const face = cardFace(card);
   cardEl.innerHTML = `
     <div>
@@ -227,9 +339,15 @@ function csvCell(value) {
 
 function progressRows() {
   return data.cards.map((card, index) => ({
+    ...progressEntry(card.id),
     no: index + 1,
     card_id: card.id,
-    status: state.progress[card.id] || "unchecked",
+    status: progressStatus(card.id),
+    ko_to_en_known: progressEntry(card.id).koToEnKnown,
+    en_to_ko_known: progressEntry(card.id).enToKoKnown,
+    mastered: progressStatus(card.id) === "mastered",
+    last_reviewed_at: progressEntry(card.id).lastReviewedAt,
+    last_action: progressEntry(card.id).lastAction,
     korean: card.term,
     raw_term: card.rawTerm,
     english: card.meaning,
@@ -249,6 +367,11 @@ function buildCsv() {
     "No",
     "Card ID",
     "Status",
+    "Korean to English known",
+    "English to Korean known",
+    "Mastered",
+    "Last reviewed at",
+    "Last action",
     "Korean",
     "Raw term",
     "English",
@@ -265,6 +388,11 @@ function buildCsv() {
     row.no,
     row.card_id,
     row.status,
+    row.ko_to_en_known,
+    row.en_to_ko_known,
+    row.mastered,
+    row.last_reviewed_at,
+    row.last_action,
     row.korean,
     row.raw_term,
     row.english,
@@ -301,10 +429,11 @@ function buildExportPayload() {
     known: statusCount("known"),
     unknown: statusCount("unknown"),
     unchecked: statusCount("unchecked"),
+    mastered: statusCount("mastered"),
     total: data.cards.length,
   };
   return {
-    schemaVersion: "flashcard-export.v2",
+    schemaVersion: "flashcard-export.v3",
     submissionId: `${window.FLASHCARD_STUDENT_KEY || "student"}-${Date.now().toString(36)}`,
     appId: window.FLASHCARD_APP_ID || "korean-flashcards",
     appVersion,

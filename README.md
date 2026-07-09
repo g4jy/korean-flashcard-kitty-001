@@ -28,10 +28,12 @@ The app uses browser localStorage keyed by stable card IDs. Progress stays on th
 
 2026-07-09 update: the completed 1,500-word central vocabulary diagnostic was read across all 10 tabs. The 666 unchecked words were synced into the app: 46 existing cards now default to `unknown`, and 620 new diagnostic cards were appended with stable IDs. One pre-existing duplicate card was merged through a progress alias. The same localStorage key is still used, so existing browser progress is preserved.
 
+2026-07-09.2 update: progress now tracks both directions. `known` means the student can recall the English meaning from the Korean card. `mastered` means the student also succeeds on the Known Words tab, where the English meaning is shown first and the student recalls the Korean word. Legacy `known` / `unknown` browser progress is migrated automatically without clearing localStorage.
+
 The app now has three tabs:
 
 - `New Words`: unchecked words.
-- `Known Words`: words marked `I know this`.
+- `Known Words`: words known Korean-to-English but not yet mastered English-to-Korean.
 - `Unknown Words`: words marked `I don't know this`, including teacher-seeded unknown words.
 
 ## Export Automation
@@ -43,7 +45,7 @@ When no endpoint is configured, the app labels the button `download` and tells t
 Use `google_apps_script/Code.gs` as a Google Apps Script Web App endpoint. The endpoint writes:
 
 - `submissions`: one row per export click.
-- `rows`: one row per card status in that export.
+- `rows`: one row per card status in that export, including `ko_to_en_known`, `en_to_ko_known`, `mastered`, `last_reviewed_at`, and `last_action`.
 - `raw_exports`: the full JSON payload for recovery/debugging.
 
 The app sends a simple `no-cors` POST so Google Apps Script can receive the payload from GitHub Pages without a browser CORS failure. Because `no-cors` responses are opaque in the browser, the app can confirm that the request was sent, but final receipt should be checked in the Google Sheet.
