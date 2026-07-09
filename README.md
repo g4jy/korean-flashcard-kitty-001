@@ -26,9 +26,11 @@ The app uses browser localStorage keyed by stable card IDs. Progress stays on th
 
 2026-07-08 update: 31 teacher-seeded unknown words were appended as new cards with stable IDs. Existing card IDs were not changed, so existing local `known` / `unknown` progress is preserved. New teacher-seeded words default to `unknown` only when there is no existing local value for that card.
 
+2026-07-09 update: the completed 1,500-word central vocabulary diagnostic was read across all 10 tabs. The 666 unchecked words were synced into the app: 46 existing cards now default to `unknown`, and 620 new diagnostic cards were appended with stable IDs. One pre-existing duplicate card was merged through a progress alias. The same localStorage key is still used, so existing browser progress is preserved.
+
 The app now has three tabs:
 
-- `Korean → English`: unchecked words.
+- `New Words`: unchecked words.
 - `Known Words`: words marked `I know this`.
 - `Unknown Words`: words marked `I don't know this`, including teacher-seeded unknown words.
 

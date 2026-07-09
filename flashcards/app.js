@@ -1,7 +1,7 @@
 const data = window.VOCAB_REVIEW_DATA;
 const storageKey = "simple-korean-flashcards-progress-v3";
 const deviceKey = "simple-korean-flashcards-device-v1";
-const appVersion = "2026-07-08.2";
+const appVersion = "2026-07-09.1";
 
 const state = {
   tab: "study",
@@ -18,7 +18,14 @@ function initialProgress() {
 
 function loadProgress() {
   try {
-    state.progress = { ...initialProgress(), ...JSON.parse(localStorage.getItem(storageKey) || "{}") };
+    const stored = JSON.parse(localStorage.getItem(storageKey) || "{}");
+    const migrated = { ...stored };
+    for (const [oldId, newId] of Object.entries(data.progressAliases || {})) {
+      if (migrated[oldId] && !migrated[newId]) migrated[newId] = migrated[oldId];
+      if (migrated[oldId]) delete migrated[oldId];
+    }
+    state.progress = { ...initialProgress(), ...migrated };
+    if (JSON.stringify(stored) !== JSON.stringify(migrated)) saveProgress();
   } catch {
     state.progress = initialProgress();
   }
