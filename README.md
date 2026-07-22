@@ -30,6 +30,8 @@ The app uses browser localStorage keyed by stable card IDs. Progress stays on th
 
 2026-07-09.2 update: progress now tracks both directions. `known` means the student can recall the English meaning from the Korean card. `mastered` means the student also succeeds on the Known Words tab, where the English meaning is shown first and the student recalls the Korean word. Legacy `known` / `unknown` browser progress is migrated automatically without clearing localStorage.
 
+2026-07-22.1 update: newly learner-reported vocabulary, expressions, and grammar were added as review cards. Existing matching card IDs are retained and linked to the new report; new cards receive stable IDs and start in `unknown`. The update keeps the same localStorage key, so prior `known`, `unknown`, and `mastered` progress on the same browser is preserved.
+
 The app now has three tabs:
 
 - `New Words`: unchecked words.

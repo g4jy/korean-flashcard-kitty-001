@@ -128,6 +128,11 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "title": "Diagnostic 1351-1500",
       "focus": "unchecked words from the 1500-word central vocabulary diagnostic"
+    },
+    {
+      "chapter": 26,
+      "title": "Student-reported review - 2026-07-22",
+      "focus": "vocabulary, expressions, and grammar the learner explicitly reported as unclear"
     }
   ],
   "cards": [
@@ -3317,12 +3322,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 12,
       "term": "들르다",
       "rawTerm": "들르다",
-      "meaning": "To stop by",
+      "meaning": "to stop by; to drop in",
       "partOfSpeech": "verb",
-      "exampleKo": "집에 가기 전에 잠시 카페에 들었어요.",
-      "exampleEn": "I stopped by a café before I went home.",
+      "exampleKo": "퇴근길에 문구점에 들렀어요.",
+      "exampleEn": "I stopped by a stationery store on my way home from work.",
       "source": "curated_korean_vocab_review_early_chapters",
-      "trackingAction": "diagnostic_check_only_no_learned_event_written",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 919,
       "centralEnglish": "To drop by",
       "centralTopikLevel": 2,
@@ -3334,7 +3339,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500SheetRow": 109,
       "studentReportedStatus": "unknown",
       "defaultStatus": "unknown",
-      "diagnostic1500LookupSource": "vocabulary"
+      "diagnostic1500LookupSource": "vocabulary",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "들르다",
+          "group": "writing_6"
+        }
+      ]
     },
     {
       "id": "거의_다_오다",
@@ -3579,17 +3592,27 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 14,
       "term": "부족하다",
       "rawTerm": "부족하다",
-      "meaning": "To lack",
-      "partOfSpeech": "verb",
-      "exampleKo": "합격하기에는 점수가 조금 부족해요.",
-      "exampleEn": "My scores were lacking too much to pass.",
+      "meaning": "to be insufficient; to be short of",
+      "partOfSpeech": "adjective",
+      "exampleKo": "잔액이 부족해서 카드를 충전했어요.",
+      "exampleEn": "The balance was insufficient, so I topped up the card.",
       "source": "curated_korean_vocab_review_early_chapters",
-      "trackingAction": "diagnostic_check_only_no_learned_event_written",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 9741,
       "centralEnglish": "Insufficient / Lacking",
       "centralTopikLevel": 3,
       "krdictHeadword": "부족하다",
-      "flyLevel": "TOPIK 3"
+      "flyLevel": "TOPIK 3",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "부족하다",
+          "group": "reading_3"
+        }
+      ]
     },
     {
       "id": "형편없다",
@@ -3903,12 +3926,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 15,
       "term": "가지다",
       "rawTerm": "가지다",
-      "meaning": "to have; to carry",
+      "meaning": "to have; to possess; to carry",
       "partOfSpeech": "verb",
-      "exampleKo": "돈을 가지고 있어요.",
-      "exampleEn": "I have money with me.",
+      "exampleKo": "저는 작은 가방을 가지고 다녀요.",
+      "exampleEn": "I carry a small bag with me.",
       "source": "student_unknown_words_2026_07_08",
-      "trackingAction": "teacher_seeded_student_reported_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 47,
       "centralEnglish": "To have / To possess",
       "centralTopikLevel": 1,
@@ -3920,7 +3943,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500No": 24,
       "diagnostic1500Sheet": "0001-0150",
       "diagnostic1500SheetRow": 25,
-      "diagnostic1500LookupSource": "vocabulary"
+      "diagnostic1500LookupSource": "vocabulary",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "가지다",
+          "group": "writing_6"
+        }
+      ]
     },
     {
       "id": "unknown-2026-07-08-geolda",
@@ -9055,12 +9086,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 21,
       "term": "올리다",
       "rawTerm": "올리다",
-      "meaning": "To raise / To post",
+      "meaning": "to raise; to put up; to post",
       "partOfSpeech": "verb",
-      "exampleKo": "올리면 사람들이 봐요.",
-      "exampleEn": "",
+      "exampleKo": "가게가 신상품 사진을 인터넷에 올렸어요.",
+      "exampleEn": "The store posted a photo of the new product online.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 873,
       "centralEnglish": "To raise / To post",
       "centralTopikLevel": 2,
@@ -9072,7 +9103,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0751-0900",
       "diagnostic1500SheetRow": 67,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "올리다",
+          "group": "reading_5"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0817",
@@ -11730,12 +11769,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 22,
       "term": "서로",
       "rawTerm": "서로",
-      "meaning": "Each other",
+      "meaning": "each other; one another",
       "partOfSpeech": "adverb",
-      "exampleKo": "서로 도우면 좋아요.",
-      "exampleEn": "",
+      "exampleKo": "우리는 서로 도와요.",
+      "exampleEn": "We help each other.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1015,
       "centralEnglish": "Each other",
       "centralTopikLevel": 2,
@@ -11747,7 +11786,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0901-1050",
       "diagnostic1500SheetRow": 50,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "서로",
+          "group": "general"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0955",
@@ -12105,12 +12152,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 22,
       "term": "고치다",
       "rawTerm": "고치다",
-      "meaning": "To fix / To repair",
+      "meaning": "to fix; to correct; to revise",
       "partOfSpeech": "verb",
-      "exampleKo": "고치면 다시 쓸 수 있어요.",
-      "exampleEn": "",
+      "exampleKo": "이력서의 틀린 부분을 고쳤어요.",
+      "exampleEn": "I corrected the mistakes in my resume.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1041,
       "centralEnglish": "To fix / To repair",
       "centralTopikLevel": 2,
@@ -12122,7 +12169,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0901-1050",
       "diagnostic1500SheetRow": 75,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "고치다",
+          "group": "writing_5"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0976",
@@ -14855,12 +14910,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 23,
       "term": "안내문",
       "rawTerm": "안내문",
-      "meaning": "Information notice",
+      "meaning": "notice; written instructions; information sign",
       "partOfSpeech": "noun",
-      "exampleKo": "안내문을 읽으면 알 수 있어요.",
-      "exampleEn": "",
+      "exampleKo": "입구에 있는 안내문을 먼저 읽어 보세요.",
+      "exampleEn": "Please read the notice at the entrance first.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1204,
       "centralEnglish": "Information notice",
       "centralTopikLevel": 2,
@@ -14872,7 +14927,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1051-1200",
       "diagnostic1500SheetRow": 86,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "안내문",
+          "group": "reading_6"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1138",
@@ -15880,12 +15943,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 23,
       "term": "훨씬",
       "rawTerm": "훨씬",
-      "meaning": "Much more",
+      "meaning": "much; far (used with a comparison)",
       "partOfSpeech": "adverb",
-      "exampleKo": "훨씬 나으면 좋겠어요.",
-      "exampleEn": "",
+      "exampleKo": "지하철이 버스보다 훨씬 빨라요.",
+      "exampleEn": "The subway is much faster than the bus.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1264,
       "centralEnglish": "Much more",
       "centralTopikLevel": 2,
@@ -15897,7 +15960,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1051-1200",
       "diagnostic1500SheetRow": 143,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "훨씬",
+          "group": "reading_3"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1193",
@@ -16555,12 +16626,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 24,
       "term": "거의",
       "rawTerm": "거의",
-      "meaning": "Almost / Nearly",
+      "meaning": "almost; nearly",
       "partOfSpeech": "adverb",
-      "exampleKo": "거의 끝나면 조금만 더 해요.",
-      "exampleEn": "",
+      "exampleKo": "목적지에 거의 다 왔어요.",
+      "exampleEn": "We are almost at the destination.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1304,
       "centralEnglish": "Almost / Nearly",
       "centralTopikLevel": 2,
@@ -16572,7 +16643,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1201-1350",
       "diagnostic1500SheetRow": 33,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "거의",
+          "group": "reading_4"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1233",
@@ -17255,12 +17334,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 24,
       "term": "일부",
       "rawTerm": "일부",
-      "meaning": "Part / Portion",
-      "partOfSpeech": "noun",
-      "exampleKo": "일부만 하면 안 돼요.",
-      "exampleEn": "",
+      "meaning": "some; part; a portion",
+      "partOfSpeech": "noun / determiner",
+      "exampleKo": "일부 가게에서는 현금만 받아요.",
+      "exampleEn": "Some stores accept only cash.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1347,
       "centralEnglish": "Part / Portion",
       "centralTopikLevel": 2,
@@ -17272,7 +17351,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1201-1350",
       "diagnostic1500SheetRow": 74,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "일부",
+          "group": "reading_3"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1274",
@@ -17805,12 +17892,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 24,
       "term": "답답하다",
       "rawTerm": "답답하다",
-      "meaning": "Stuffiness / Frustrated",
+      "meaning": "to feel frustrated or stifled",
       "partOfSpeech": "adjective",
-      "exampleKo": "답답하면 밖에 나가세요.",
-      "exampleEn": "",
+      "exampleKo": "상황을 설명할 수 없어서 답답했어요.",
+      "exampleEn": "I felt frustrated because I could not explain the situation.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1382,
       "centralEnglish": "Stuffiness / Frustrated",
       "centralTopikLevel": 2,
@@ -17822,7 +17909,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1201-1350",
       "diagnostic1500SheetRow": 108,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "답답하다",
+          "group": "general"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1308",
@@ -18105,12 +18200,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 24,
       "term": "즐겁다",
       "rawTerm": "즐겁다",
-      "meaning": "Pleasant / Joyful",
+      "meaning": "to be enjoyable; to be pleasant",
       "partOfSpeech": "adjective",
-      "exampleKo": "즐거우면 춤을 춰요.",
-      "exampleEn": "",
+      "exampleKo": "친구와 이야기하면 즐거워요.",
+      "exampleEn": "It is enjoyable to talk with a friend.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1400,
       "centralEnglish": "Pleasant / Joyful",
       "centralTopikLevel": 2,
@@ -18122,7 +18217,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1201-1350",
       "diagnostic1500SheetRow": 126,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "즐겁다",
+          "group": "general"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1326",
@@ -18530,12 +18633,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "분위기",
       "rawTerm": "분위기",
-      "meaning": "Atmosphere / Mood",
+      "meaning": "atmosphere; mood",
       "partOfSpeech": "noun",
-      "exampleKo": "분위기가 좋으면 기분도 좋아요.",
-      "exampleEn": "",
+      "exampleKo": "회사 분위기가 편안해 보여요.",
+      "exampleEn": "The atmosphere at the company looks comfortable.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1430,
       "centralEnglish": "Atmosphere / Mood",
       "centralTopikLevel": 2,
@@ -18547,7 +18650,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 6,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "분위기",
+          "group": "writing_5"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1357",
@@ -18580,12 +18691,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "바라다",
       "rawTerm": "바라다",
-      "meaning": "To wish / To hope",
+      "meaning": "to hope; to wish",
       "partOfSpeech": "verb",
-      "exampleKo": "바라면 이루어져요.",
-      "exampleEn": "",
+      "exampleKo": "좋은 기회가 오기를 바라요.",
+      "exampleEn": "I hope a good opportunity comes.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1435,
       "centralEnglish": "To wish / To hope",
       "centralTopikLevel": 2,
@@ -18597,7 +18708,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 11,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "바라다",
+          "group": "writing_5"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1364",
@@ -18755,12 +18874,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "상품",
       "rawTerm": "상품",
-      "meaning": "Product / Goods",
+      "meaning": "product; merchandise",
       "partOfSpeech": "noun",
-      "exampleKo": "상품이 좋으면 사세요.",
-      "exampleEn": "",
+      "exampleKo": "필요한 상품을 골라서 계산대로 갔어요.",
+      "exampleEn": "I chose the product I needed and went to the checkout.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1464,
       "centralEnglish": "Product / Goods",
       "centralTopikLevel": 2,
@@ -18772,7 +18891,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 40,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "상품",
+          "group": "reading_5"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1390",
@@ -19730,12 +19857,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "기회",
       "rawTerm": "기회",
-      "meaning": "Opportunity / Chance",
+      "meaning": "opportunity; chance",
       "partOfSpeech": "noun",
-      "exampleKo": "기회가 오면 잡으세요.",
-      "exampleEn": "",
+      "exampleKo": "좋은 회사에서 일할 기회가 생겼어요.",
+      "exampleEn": "I got an opportunity to work at a good company.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1554,
       "centralEnglish": "Opportunity / Chance",
       "centralTopikLevel": 2,
@@ -19747,7 +19874,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 127,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "기회",
+          "group": "writing_5"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1477",
@@ -19855,12 +19990,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "스스로",
       "rawTerm": "스스로",
-      "meaning": "By oneself",
+      "meaning": "by oneself; on one's own",
       "partOfSpeech": "adverb",
-      "exampleKo": "스스로 하면 실력이 늘어요.",
-      "exampleEn": "",
+      "exampleKo": "손님이 상품을 고르고 스스로 계산해요.",
+      "exampleEn": "Customers choose products and pay by themselves.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1566,
       "centralEnglish": "By oneself",
       "centralTopikLevel": 2,
@@ -19872,7 +20007,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 137,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "스스로",
+          "group": "reading_6"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1487",
@@ -20148,6 +20291,1089 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500SheetRow": 150,
       "studentReportedStatus": "unknown",
       "defaultStatus": "unknown"
+    },
+    {
+      "id": "unknown-2026-07-22-geunhwang",
+      "index": 855,
+      "chapter": 26,
+      "term": "근황",
+      "rawTerm": "근황",
+      "meaning": "recent news; how someone has been",
+      "partOfSpeech": "noun",
+      "exampleKo": "오랜만에 만나서 서로의 근황을 물었어요.",
+      "exampleEn": "We met after a long time and asked how each other had been.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "근황",
+          "group": "general"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jeonsihoe",
+      "index": 856,
+      "chapter": 26,
+      "term": "전시회",
+      "rawTerm": "전시회",
+      "meaning": "exhibition",
+      "partOfSpeech": "noun",
+      "exampleKo": "주말에 미술 전시회에 갔어요.",
+      "exampleEn": "I went to an art exhibition on the weekend.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "전시회",
+          "group": "general"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-sanghwang",
+      "index": 857,
+      "chapter": 26,
+      "term": "상황",
+      "rawTerm": "상황",
+      "meaning": "situation; circumstances",
+      "partOfSpeech": "noun",
+      "exampleKo": "상황이 바뀌어서 계획을 고쳤어요.",
+      "exampleEn": "The situation changed, so I revised the plan.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "상황",
+          "group": "general"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-ni-result",
+      "index": 858,
+      "chapter": 26,
+      "term": "-니 (며칠 지나니)",
+      "rawTerm": "며칠 지나니 (-니)",
+      "meaning": "when/after ...; then (the next result is noticed or follows)",
+      "partOfSpeech": "grammar",
+      "exampleKo": "며칠 지나니 새 일에 익숙해졌어요.",
+      "exampleEn": "After a few days, I got used to the new job.",
+      "note": "Here -니 connects two clauses. It is different from the casual question ending -니?",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "며칠 지나니 (-니)",
+          "group": "grammar"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-eseodo",
+      "index": 859,
+      "chapter": 26,
+      "term": "에서도",
+      "rawTerm": "서도 (결제하다)",
+      "meaning": "also/even at, in, or from (에서 + 도)",
+      "partOfSpeech": "particle combination",
+      "exampleKo": "편의점에서도 교통카드를 충전할 수 있어요.",
+      "exampleEn": "You can also top up a transit card at a convenience store.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "서도 (결제하다)",
+          "group": "reading_3"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-cungjeonhada",
+      "index": 860,
+      "chapter": 26,
+      "term": "충전하다",
+      "rawTerm": "충전하다",
+      "meaning": "to charge; to top up",
+      "partOfSpeech": "verb",
+      "exampleKo": "교통카드 잔액을 충전했어요.",
+      "exampleEn": "I topped up the balance on my transit card.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "충전하다",
+          "group": "reading_3"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-danmalgi",
+      "index": 861,
+      "chapter": 26,
+      "term": "단말기",
+      "rawTerm": "단말기",
+      "meaning": "terminal; card reader; device",
+      "partOfSpeech": "noun",
+      "exampleKo": "교통카드를 단말기에 대세요.",
+      "exampleEn": "Place your transit card against the reader.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "단말기",
+          "group": "reading_3"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-janaek",
+      "index": 862,
+      "chapter": 26,
+      "term": "잔액",
+      "rawTerm": "잔액",
+      "meaning": "remaining balance",
+      "partOfSpeech": "noun",
+      "exampleKo": "카드 잔액이 얼마인지 확인했어요.",
+      "exampleEn": "I checked how much balance was left on the card.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "잔액",
+          "group": "reading_3"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-gaecalgu",
+      "index": 863,
+      "chapter": 26,
+      "term": "개찰구",
+      "rawTerm": "개찰구",
+      "meaning": "ticket gate; fare gate",
+      "partOfSpeech": "noun",
+      "exampleKo": "교통카드를 찍고 개찰구를 통과했어요.",
+      "exampleEn": "I tapped my transit card and passed through the ticket gate.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "개찰구",
+          "group": "reading_3"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-yeoreo-gaji-byeonhwa",
+      "index": 864,
+      "chapter": 26,
+      "term": "여러 가지 변화",
+      "rawTerm": "가지 변화",
+      "meaning": "various changes; several kinds of change",
+      "partOfSpeech": "phrase",
+      "exampleKo": "새로운 일을 시작한 뒤 여러 가지 변화를 겪었어요.",
+      "exampleEn": "I went through various changes after starting a new job.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "가지 변화",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-gyeokda",
+      "index": 865,
+      "chapter": 26,
+      "term": "겪다",
+      "rawTerm": "겪다",
+      "meaning": "to experience; to go through",
+      "partOfSpeech": "verb",
+      "exampleKo": "회사를 옮긴 뒤 여러 가지 변화를 겪었어요.",
+      "exampleEn": "I went through various changes after changing companies.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "겪다",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jojeolhada",
+      "index": 866,
+      "chapter": 26,
+      "term": "조절하다",
+      "rawTerm": "조절하다",
+      "meaning": "to adjust; to control",
+      "partOfSpeech": "verb",
+      "exampleKo": "일하는 시간을 조절하고 있어요.",
+      "exampleEn": "I am adjusting my working hours.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "조절하다",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-caeyong",
+      "index": 867,
+      "chapter": 26,
+      "term": "채용",
+      "rawTerm": "채용",
+      "meaning": "hiring; recruitment",
+      "partOfSpeech": "noun",
+      "exampleKo": "이 회사는 신입 사원 채용을 시작했어요.",
+      "exampleEn": "This company has started recruiting new employees.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "채용",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-gonggo",
+      "index": 868,
+      "chapter": 26,
+      "term": "공고",
+      "rawTerm": "공고",
+      "meaning": "official notice; announcement",
+      "partOfSpeech": "noun",
+      "exampleKo": "회사 홈페이지에서 공고를 확인했어요.",
+      "exampleEn": "I checked the announcement on the company's website.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "공고",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-caeyong-gonggo",
+      "index": 869,
+      "chapter": 26,
+      "term": "채용 공고",
+      "rawTerm": "채용 공고",
+      "meaning": "job posting; recruitment notice",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "인터넷에서 채용 공고를 찾았어요.",
+      "exampleEn": "I found a job posting online.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "채용 공고",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-iryeokseo",
+      "index": 870,
+      "chapter": 26,
+      "term": "이력서",
+      "rawTerm": "이력서",
+      "meaning": "resume; CV",
+      "partOfSpeech": "noun",
+      "exampleKo": "채용 공고를 보고 이력서를 냈어요.",
+      "exampleEn": "I saw the job posting and submitted my resume.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "이력서",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jogeon",
+      "index": 871,
+      "chapter": 26,
+      "term": "조건",
+      "rawTerm": "조건",
+      "meaning": "condition; requirement",
+      "partOfSpeech": "noun",
+      "exampleKo": "지원하기 전에 근무 조건을 자세히 확인했어요.",
+      "exampleEn": "I checked the working conditions carefully before applying.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "조건",
+          "group": "writing_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-eoya",
+      "index": 872,
+      "chapter": 26,
+      "term": "-아/어야",
+      "rawTerm": "들어가야",
+      "meaning": "must; need to; only if",
+      "partOfSpeech": "grammar",
+      "exampleKo": "어떤 회사에 들어가야 오래 일할 수 있어요?",
+      "exampleEn": "What kind of company do I need to join to be able to work there for a long time?",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "들어가야",
+          "group": "grammar"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-eulji",
+      "index": 873,
+      "chapter": 26,
+      "term": "-(으)ㄹ지",
+      "rawTerm": "있을지",
+      "meaning": "whether; if (an uncertain choice or possibility)",
+      "partOfSpeech": "grammar",
+      "exampleKo": "어떤 회사에서 오래 일할 수 있을지 생각하고 있어요.",
+      "exampleEn": "I am thinking about which company I might be able to work at for a long time.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "있을지",
+          "group": "grammar"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-company-sentence",
+      "index": 874,
+      "chapter": 26,
+      "term": "들어가야 ... 일할 수 있을지",
+      "rawTerm": "저는 어떤 회사에 들어가야 오래 일할 수 있을지 많이 생각하고 있어요.",
+      "meaning": "which company I need to join in order to be able to work there for a long time",
+      "partOfSpeech": "sentence pattern",
+      "exampleKo": "저는 어떤 회사에 들어가야 오래 일할 수 있을지 많이 생각하고 있어요.",
+      "exampleEn": "I am thinking a lot about what kind of company I need to join so that I can work there for a long time.",
+      "note": "들어가야 sets the necessary condition; 있을지 makes the question or uncertainty part of the larger sentence.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "저는 어떤 회사에 들어가야 오래 일할 수 있을지 많이 생각하고 있어요.",
+          "group": "grammar"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jasehada",
+      "index": 875,
+      "chapter": 26,
+      "term": "자세하다",
+      "rawTerm": "자세하다",
+      "meaning": "to be detailed; to be specific",
+      "partOfSpeech": "adjective",
+      "exampleKo": "안내문에 이용 방법이 자세하게 나와 있어요.",
+      "exampleEn": "The instructions explain how to use it in detail.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "자세하다",
+          "group": "reading_4"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-yeongeopsigan",
+      "index": 876,
+      "chapter": 26,
+      "term": "영업시간",
+      "rawTerm": "영업시간",
+      "meaning": "business hours; opening hours",
+      "partOfSpeech": "noun",
+      "exampleKo": "가기 전에 영업시간을 확인했어요.",
+      "exampleEn": "I checked the business hours before going.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "영업시간",
+          "group": "reading_4"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-dobo",
+      "index": 877,
+      "chapter": 26,
+      "term": "도보",
+      "rawTerm": "도보",
+      "meaning": "on foot; walking",
+      "partOfSpeech": "noun / adverbial expression",
+      "exampleKo": "역에서 카페까지 도보로 5분 걸려요.",
+      "exampleEn": "It takes five minutes on foot from the station to the cafe.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "도보",
+          "group": "reading_4"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-golmok",
+      "index": 878,
+      "chapter": 26,
+      "term": "골목",
+      "rawTerm": "골목",
+      "meaning": "alley; side street",
+      "partOfSpeech": "noun",
+      "exampleKo": "두 번째 골목에서 오른쪽으로 가세요.",
+      "exampleEn": "Turn right at the second alley.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "골목",
+          "group": "reading_4"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-hetgallida",
+      "index": 879,
+      "chapter": 26,
+      "term": "헷갈리다",
+      "rawTerm": "헷갈리다",
+      "meaning": "to be confusing; to get confused",
+      "partOfSpeech": "verb",
+      "exampleKo": "길이 비슷해서 자주 헷갈려요.",
+      "exampleEn": "The roads look similar, so I often get confused.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "헷갈리다",
+          "group": "reading_4"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-gijun",
+      "index": 880,
+      "chapter": 26,
+      "term": "기준",
+      "rawTerm": "기준",
+      "meaning": "standard; criterion; reference point",
+      "partOfSpeech": "noun",
+      "exampleKo": "역을 기준으로 길을 설명했어요.",
+      "exampleEn": "I explained the directions using the station as a reference point.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "기준",
+          "group": "reading_4"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-dansunhi",
+      "index": 881,
+      "chapter": 26,
+      "term": "단순히",
+      "rawTerm": "단순히",
+      "meaning": "simply; merely",
+      "partOfSpeech": "adverb",
+      "exampleKo": "편의점은 단순히 물건만 파는 곳이 아니에요.",
+      "exampleEn": "A convenience store is not simply a place that sells goods.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "단순히",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-dosirak",
+      "index": 882,
+      "chapter": 26,
+      "term": "도시락",
+      "rawTerm": "도시락",
+      "meaning": "packed meal; lunch box",
+      "partOfSpeech": "noun",
+      "exampleKo": "점심으로 편의점 도시락을 먹었어요.",
+      "exampleEn": "I ate a convenience-store lunch box for lunch.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "도시락",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-saenghwalyongpum",
+      "index": 883,
+      "chapter": 26,
+      "term": "생활용품",
+      "rawTerm": "생활용품",
+      "meaning": "household and daily necessities",
+      "partOfSpeech": "noun",
+      "exampleKo": "편의점에서 간단한 생활용품도 팔아요.",
+      "exampleEn": "Convenience stores also sell basic daily necessities.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "생활용품",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jeonjareinji",
+      "index": 884,
+      "chapter": 26,
+      "term": "전자레인지",
+      "rawTerm": "전자레인지",
+      "meaning": "microwave oven",
+      "partOfSpeech": "noun",
+      "exampleKo": "도시락을 전자레인지에 데웠어요.",
+      "exampleEn": "I heated the lunch box in the microwave.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "전자레인지",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jikjangin",
+      "index": 885,
+      "chapter": 26,
+      "term": "직장인",
+      "rawTerm": "직장인",
+      "meaning": "office worker; salaried worker",
+      "partOfSpeech": "noun",
+      "exampleKo": "바쁜 직장인들이 편의점을 자주 이용해요.",
+      "exampleEn": "Busy office workers often use convenience stores.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "직장인",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-haegyeolhada",
+      "index": 886,
+      "chapter": 26,
+      "term": "해결하다",
+      "rawTerm": "해결하다",
+      "meaning": "to solve; to resolve",
+      "partOfSpeech": "verb",
+      "exampleKo": "편의점에서 급한 문제를 해결할 수 있어요.",
+      "exampleEn": "You can solve an urgent problem at a convenience store.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "해결하다",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-sinsangpum",
+      "index": 887,
+      "chapter": 26,
+      "term": "신상품",
+      "rawTerm": "신상품",
+      "meaning": "new product",
+      "partOfSpeech": "noun",
+      "exampleKo": "가게에 신상품이 나왔어요.",
+      "exampleEn": "A new product has arrived at the store.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "신상품",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-sobimunhwa",
+      "index": 888,
+      "chapter": 26,
+      "term": "소비문화",
+      "rawTerm": "소비문화",
+      "meaning": "consumer culture; consumption culture",
+      "partOfSpeech": "noun",
+      "exampleKo": "편의점은 한국의 소비문화를 보여 줘요.",
+      "exampleEn": "Convenience stores show aspects of Korean consumer culture.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "소비문화",
+          "group": "reading_5"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jedaero",
+      "index": 889,
+      "chapter": 26,
+      "term": "제대로",
+      "rawTerm": "제대로",
+      "meaning": "properly; correctly",
+      "partOfSpeech": "adverb",
+      "exampleKo": "안내문을 제대로 읽고 들어갔어요.",
+      "exampleEn": "I read the notice properly before going in.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "제대로",
+          "group": "writing_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-jipjung",
+      "index": 890,
+      "chapter": 26,
+      "term": "집중",
+      "rawTerm": "집중",
+      "meaning": "concentration; focus",
+      "partOfSpeech": "noun",
+      "exampleKo": "조용한 곳에서 공부하면 집중이 잘돼요.",
+      "exampleEn": "I can concentrate well when I study in a quiet place.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "집중",
+          "group": "writing_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-ilsang",
+      "index": 891,
+      "chapter": 26,
+      "term": "일상",
+      "rawTerm": "일상",
+      "meaning": "daily life; everyday life",
+      "partOfSpeech": "noun",
+      "exampleKo": "무인점포는 이제 일상에서 자주 보여요.",
+      "exampleEn": "Unmanned stores are now common in everyday life.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "일상",
+          "group": "writing_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-muinjeompo",
+      "index": 892,
+      "chapter": 26,
+      "term": "무인점포",
+      "rawTerm": "무인점포",
+      "meaning": "unmanned store",
+      "partOfSpeech": "noun",
+      "exampleKo": "이 무인점포는 24시간 이용할 수 있어요.",
+      "exampleEn": "This unmanned store is open for use 24 hours a day.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "무인점포",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-manajida",
+      "index": 893,
+      "chapter": 26,
+      "term": "많아지다",
+      "rawTerm": "많아지다",
+      "meaning": "to increase; to become more numerous",
+      "partOfSpeech": "verb",
+      "exampleKo": "요즘 무인점포가 많아지고 있어요.",
+      "exampleEn": "Unmanned stores are becoming more common these days.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "많아지다",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-mungujeom",
+      "index": 894,
+      "chapter": 26,
+      "term": "문구점",
+      "rawTerm": "문구점",
+      "meaning": "stationery store",
+      "partOfSpeech": "noun",
+      "exampleKo": "문구점에서 공책과 펜을 샀어요.",
+      "exampleEn": "I bought a notebook and a pen at a stationery store.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "문구점",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-gyesandae",
+      "index": 895,
+      "chapter": 26,
+      "term": "계산대",
+      "rawTerm": "계산대",
+      "meaning": "checkout counter; cash register",
+      "partOfSpeech": "noun",
+      "exampleKo": "고른 상품을 계산대에 가져갔어요.",
+      "exampleEn": "I took the products I chose to the checkout counter.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "계산대",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-eosaekhada",
+      "index": 896,
+      "chapter": 26,
+      "term": "어색하다",
+      "rawTerm": "어색하다",
+      "meaning": "to be awkward; to feel unfamiliar",
+      "partOfSpeech": "adjective",
+      "exampleKo": "처음에는 직원이 없어서 조금 어색했어요.",
+      "exampleEn": "At first, it felt a little awkward because there were no staff members.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "어색하다",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-ingeonbi",
+      "index": 897,
+      "chapter": 26,
+      "term": "인건비",
+      "rawTerm": "인건비",
+      "meaning": "labor cost; personnel expenses",
+      "partOfSpeech": "noun",
+      "exampleKo": "무인점포는 인건비를 줄일 수 있어요.",
+      "exampleEn": "Unmanned stores can reduce labor costs.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "인건비",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-bangsik",
+      "index": 898,
+      "chapter": 26,
+      "term": "방식",
+      "rawTerm": "방식",
+      "meaning": "method; way; system",
+      "partOfSpeech": "noun",
+      "exampleKo": "이 가게는 결제 방식이 간단해요.",
+      "exampleEn": "This store's payment method is simple.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "방식",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-gwanryeon",
+      "index": 899,
+      "chapter": 26,
+      "term": "관련",
+      "rawTerm": "관련",
+      "meaning": "relation; connection; being related",
+      "partOfSpeech": "noun",
+      "exampleKo": "이 안내문은 결제 방식과 관련이 있어요.",
+      "exampleEn": "This notice is related to the payment method.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "관련",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-ipjangeseo",
+      "index": 900,
+      "chapter": 26,
+      "term": "입장에서",
+      "rawTerm": "입장에서",
+      "meaning": "from the perspective or position of",
+      "partOfSpeech": "expression",
+      "exampleKo": "손님 입장에서 이 방식은 편리해요.",
+      "exampleEn": "From the customer's perspective, this method is convenient.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "입장에서",
+          "group": "reading_6"
+        }
+      ]
+    },
+    {
+      "id": "unknown-2026-07-22-gyeongu",
+      "index": 901,
+      "chapter": 26,
+      "term": "경우",
+      "rawTerm": "경우",
+      "meaning": "case; situation; occasion",
+      "partOfSpeech": "noun",
+      "exampleKo": "문제가 생기는 경우에는 안내문을 확인하세요.",
+      "exampleEn": "If a problem occurs, check the instructions.",
+      "source": "student_unknown_words_2026_07_22",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_07_22",
+          "reportedDate": "2026-07-22",
+          "rawInput": "경우",
+          "group": "reading_6"
+        }
+      ]
     }
   ],
   "lastDiagnosticUpdate": {
@@ -20165,5 +21391,16 @@ window.VOCAB_REVIEW_DATA = {
   },
   "progressAliases": {
     "unknown-2026-07-08-sikida": "시키다"
+  },
+  "lastStudentReportUpdate": {
+    "runId": "kwd-kitty-flashcards-unknown-20260722-01",
+    "source": "student_unknown_words_2026_07_22",
+    "reportedDate": "2026-07-22",
+    "sourceItems": 64,
+    "existingCardsUpdated": 17,
+    "newCardsAdded": 47,
+    "totalCards": 900,
+    "localStoragePolicy": "Existing browser progress remains authoritative for existing card IDs; new cards default to unknown.",
+    "centralDatabasePolicy": "No learned event or central student database mutation is performed by this flashcard update."
   }
 };
