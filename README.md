@@ -34,11 +34,14 @@ The app uses browser localStorage keyed by stable card IDs. Progress stays on th
 
 2026-07-29.1 update: all learner-reported items from Reading 7-24 and Writing 7-9 were reviewed card by card. Thirty matching cards keep their existing IDs and receive the new report evidence; 196 contextual vocabulary, expression, and grammar cards are appended with stable IDs. Ambiguous forms such as `포장`, `편`, `밀다`, `들다`, `갖다`, and `붙이다` are separated into useful context phrases. Existing browser progress remains authoritative, and only newly appended cards start in `unknown`.
 
-The app now has three tabs:
+The app now has four tabs:
 
 - `New Words`: unchecked words.
 - `Known Words`: words known Korean-to-English but not yet mastered English-to-Korean.
 - `Unknown Words`: words marked `I don't know this`, including teacher-seeded unknown words.
+- `Mastered`: words recalled successfully in both directions, available for later self-checking.
+
+2026-07-29.3 update: every deck can be shuffled without changing saved progress. A fourth `Mastered` tab keeps fully learned words available for a bounded self-check in both directions and shows a clear completion state before another shuffled pass. A successful recap keeps the card mastered. A failed Korean-to-English recap returns the card to `unknown`; a failed English-to-Korean recap returns it to `known`, so the missing direction can be practiced again. Submission messages now show the generated submission ID and accurately distinguish a sent request from teacher-side receipt confirmation.
 
 ## Export Automation
 

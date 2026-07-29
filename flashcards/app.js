@@ -1,15 +1,23 @@
 const data = window.VOCAB_REVIEW_DATA;
 const storageKey = "simple-korean-flashcards-progress-v3";
 const deviceKey = "simple-korean-flashcards-device-v1";
-const appVersion = "2026-07-29.1";
+const appVersion = "2026-07-29.3";
 
 const state = {
   tab: "study",
   studyIndex: 0,
   knownIndex: 0,
   unknownIndex: 0,
+  masteredIndex: 0,
   revealed: false,
   progress: {},
+  deckOrders: {
+    study: [],
+    known: [],
+    unknown: [],
+    mastered: [],
+  },
+  masteredReviewedIds: new Set(),
 };
 
 function initialProgress() {
@@ -138,6 +146,10 @@ function unknownCards() {
   return data.cards.filter((card) => progressStatus(card.id) === "unknown");
 }
 
+function masteredCards() {
+  return data.cards.filter((card) => progressStatus(card.id) === "mastered");
+}
+
 function progressEntry(cardId) {
   const entry = state.progress[cardId];
   if (entry && typeof entry === "object") return entry;
@@ -151,20 +163,32 @@ function progressStatus(cardId) {
 }
 
 function currentDeck() {
-  if (state.tab === "known") return knownCards();
-  if (state.tab === "unknown") return unknownCards();
-  return uncheckedCards();
+  let cards = uncheckedCards();
+  if (state.tab === "known") cards = knownCards();
+  else if (state.tab === "unknown") cards = unknownCards();
+  else if (state.tab === "mastered") {
+    cards = masteredCards().filter((card) => !state.masteredReviewedIds.has(card.id));
+  }
+
+  const order = state.deckOrders[state.tab];
+  if (!order.length) return cards;
+  const cardsById = new Map(cards.map((card) => [card.id, card]));
+  const ordered = order.map((id) => cardsById.get(id)).filter(Boolean);
+  const orderedIds = new Set(order);
+  return ordered.concat(cards.filter((card) => !orderedIds.has(card.id)));
 }
 
 function currentIndex() {
   if (state.tab === "known") return state.knownIndex;
   if (state.tab === "unknown") return state.unknownIndex;
+  if (state.tab === "mastered") return state.masteredIndex;
   return state.studyIndex;
 }
 
 function setCurrentIndex(value) {
   if (state.tab === "known") state.knownIndex = value;
   else if (state.tab === "unknown") state.unknownIndex = value;
+  else if (state.tab === "mastered") state.masteredIndex = value;
   else state.studyIndex = value;
 }
 
@@ -180,6 +204,32 @@ function switchTab(tab) {
   render();
 }
 
+function shuffleCurrentDeck() {
+  if (state.tab === "mastered") {
+    state.masteredReviewedIds.clear();
+  }
+  const ids = currentDeck().map((card) => card.id);
+  const previousIds = [...ids];
+  for (let index = ids.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [ids[index], ids[swapIndex]] = [ids[swapIndex], ids[index]];
+  }
+  if (ids.length > 1 && ids[0] === previousIds[0]) {
+    ids.push(ids.shift());
+  }
+  state.deckOrders[state.tab] = ids;
+  setCurrentIndex(0);
+  state.revealed = false;
+  setExportStatus(
+    ids.length > 1
+      ? `Shuffled ${ids.length} cards.`
+      : state.tab === "mastered" && ids.length === 1
+        ? "Restarted 1 mastered card."
+        : "This deck has fewer than two cards."
+  );
+  render();
+}
+
 function flipCard() {
   if (!currentCard()) return;
   state.revealed = !state.revealed;
@@ -191,11 +241,21 @@ function mark(status) {
   if (!card) return;
   const oldIndex = currentIndex();
   state.progress[card.id] = nextProgressEntry(card.id, status);
+  if (state.tab === "mastered") {
+    state.masteredReviewedIds.add(card.id);
+  }
   saveProgress();
   const deck = currentDeck();
+  if (state.tab === "mastered") {
+    setCurrentIndex(Math.min(oldIndex, Math.max(deck.length - 1, 0)));
+    state.revealed = false;
+    render();
+    return;
+  }
   const shouldAdvanceWithinSameDeck =
     (state.tab === "known" && progressStatus(card.id) === "known") ||
-    (state.tab === "unknown" && progressStatus(card.id) === "unknown");
+    (state.tab === "unknown" && progressStatus(card.id) === "unknown") ||
+    (state.tab === "mastered" && progressStatus(card.id) === "mastered");
   const nextIndex = shouldAdvanceWithinSameDeck ? oldIndex + 1 : oldIndex;
   setCurrentIndex(Math.min(nextIndex, Math.max(deck.length - 1, 0)));
   state.revealed = false;
@@ -221,6 +281,30 @@ function nextProgressEntry(cardId, action) {
     return next;
   }
 
+  if (state.tab === "mastered") {
+    const direction = masteredDirection();
+    if (action === "known") {
+      next.koToEnKnown = true;
+      next.enToKoKnown = true;
+      next.status = "mastered";
+      next.lastAction = `mastered_recap_${direction.replaceAll("-", "_")}_known`;
+      return next;
+    }
+
+    if (direction === "en-to-ko") {
+      next.koToEnKnown = true;
+      next.enToKoKnown = false;
+      next.status = "known";
+      next.lastAction = "mastered_recap_en_to_ko_not_known";
+    } else {
+      next.koToEnKnown = false;
+      next.enToKoKnown = false;
+      next.status = "unknown";
+      next.lastAction = "mastered_recap_ko_to_en_not_known";
+    }
+    return next;
+  }
+
   if (action === "known") {
     next.koToEnKnown = true;
     next.lastAction = "ko_to_en_known";
@@ -233,6 +317,15 @@ function nextProgressEntry(cardId, action) {
   next.lastAction = "ko_to_en_not_known";
   next.status = "unknown";
   return next;
+}
+
+function masteredDirection(card = currentCard()) {
+  if (!card) return "ko-to-en";
+  const orderedIds = state.deckOrders.mastered.length
+    ? state.deckOrders.mastered
+    : masteredCards().map((item) => item.id);
+  const position = orderedIds.indexOf(card.id);
+  return Math.max(position, 0) % 2 === 0 ? "ko-to-en" : "en-to-ko";
 }
 
 function cardFace(card) {
@@ -249,6 +342,22 @@ function cardFace(card) {
       front: card.term,
       back: card.meaning,
       hiddenHint: "tap to review meaning",
+      shownHint: card.exampleKo,
+    };
+  }
+  if (state.tab === "mastered") {
+    if (masteredDirection() === "en-to-ko") {
+      return {
+        front: card.meaning,
+        back: card.term,
+        hiddenHint: "recall the Korean, then tap",
+        shownHint: card.exampleKo,
+      };
+    }
+    return {
+      front: card.term,
+      back: card.meaning,
+      hiddenHint: "recall the meaning, then tap",
       shownHint: card.exampleKo,
     };
   }
@@ -275,17 +384,61 @@ function renderTabs() {
   const unchecked = statusCount("unchecked");
   const known = statusCount("known");
   const unknown = statusCount("unknown");
+  const mastered = statusCount("mastered");
   const studyTab = document.getElementById("studyTab");
   const knownTab = document.getElementById("knownTab");
   const unknownTab = document.getElementById("unknownTab");
+  const masteredTab = document.getElementById("masteredTab");
 
   studyTab.textContent = `New Words (${unchecked})`;
   knownTab.textContent = `Known Words (${known})`;
   unknownTab.textContent = `Unknown Words (${unknown})`;
+  masteredTab.textContent = `Mastered (${mastered})`;
 
   studyTab.setAttribute("aria-pressed", state.tab === "study" ? "true" : "false");
   knownTab.setAttribute("aria-pressed", state.tab === "known" ? "true" : "false");
   unknownTab.setAttribute("aria-pressed", state.tab === "unknown" ? "true" : "false");
+  masteredTab.setAttribute("aria-pressed", state.tab === "mastered" ? "true" : "false");
+}
+
+function renderDeckControls() {
+  const deck = currentDeck();
+  const mastered = masteredCards();
+  const shuffleButton = document.getElementById("shuffle");
+  const directionStatus = document.getElementById("directionStatus");
+  shuffleButton.disabled =
+    state.tab === "mastered" ? mastered.length < 1 : deck.length < 2;
+  shuffleButton.textContent =
+    state.tab === "mastered" && !deck.length && mastered.length
+      ? "Restart shuffled"
+      : "Shuffle";
+  if (state.tab === "known") {
+    directionStatus.textContent = "English to Korean";
+  } else if (state.tab === "mastered") {
+    if (!deck.length && mastered.length) {
+      directionStatus.textContent = "Recap complete";
+    } else {
+      directionStatus.textContent =
+        masteredDirection() === "en-to-ko" ? "English to Korean recap" : "Korean to English recap";
+    }
+  } else {
+    directionStatus.textContent = "Korean to English";
+  }
+}
+
+function renderActionLabels() {
+  const knowButton = document.getElementById("know");
+  const unknownButton = document.getElementById("unknown");
+  if (state.tab === "known") {
+    knowButton.textContent = "I know the Korean";
+    unknownButton.textContent = "Review again";
+  } else if (state.tab === "mastered") {
+    knowButton.textContent = "Still know it";
+    unknownButton.textContent = "Review again";
+  } else {
+    knowButton.textContent = "I know this";
+    unknownButton.textContent = "I don't know this";
+  }
 }
 
 function renderCard() {
@@ -293,25 +446,40 @@ function renderCard() {
   const cardEl = document.getElementById("card");
   const actions = document.querySelector(".actions");
   if (!card) {
+    const actionHadFocus = actions.contains(document.activeElement);
     actions.hidden = true;
     actions.style.display = "none";
+    cardEl.removeAttribute("role");
+    cardEl.setAttribute("tabindex", "-1");
     if (state.tab === "study") {
       cardEl.innerHTML = '<div class="empty">All new words have been checked.<br>Review known words to finish the Korean recall step.</div>';
     } else if (state.tab === "unknown") {
       cardEl.innerHTML = '<div class="empty">No unknown words now.<br>Words marked as unknown will appear here.</div>';
+    } else if (state.tab === "mastered") {
+      cardEl.innerHTML = masteredCards().length
+        ? '<div class="empty">Mastered recap complete.<br>Use “Restart shuffled” for another pass.</div>'
+        : '<div class="empty">No mastered words yet.<br>Know a word in both directions to add it here.</div>';
     } else {
       cardEl.innerHTML = '<div class="empty">No known words waiting now.<br>Words become mastered after this step.</div>';
     }
+    if (actionHadFocus) document.getElementById("shuffle").focus();
     return;
   }
   actions.hidden = false;
   actions.style.display = "";
+  cardEl.setAttribute("role", "button");
+  cardEl.setAttribute("tabindex", "0");
   const face = cardFace(card);
+  const frontLang =
+    state.tab === "known" || (state.tab === "mastered" && masteredDirection(card) === "en-to-ko")
+      ? "en"
+      : "ko";
+  const backLang = frontLang === "ko" ? "en" : "ko";
   cardEl.innerHTML = `
     <div>
-      <div class="front">${escapeHtml(face.front)}</div>
-      ${state.revealed ? `<div class="back">${escapeHtml(face.back)}</div>` : ""}
-      <div class="hint">${escapeHtml(state.revealed ? face.shownHint : face.hiddenHint)}</div>
+      <div class="front" lang="${frontLang}">${escapeHtml(face.front)}</div>
+      ${state.revealed ? `<div class="back" lang="${backLang}">${escapeHtml(face.back)}</div>` : ""}
+      <div class="hint" ${state.revealed ? 'lang="ko"' : ""}>${escapeHtml(state.revealed ? face.shownHint : face.hiddenHint)}</div>
     </div>
   `;
 }
@@ -321,6 +489,8 @@ function render() {
   if (currentIndex() >= deck.length) setCurrentIndex(Math.max(deck.length - 1, 0));
   renderTabs();
   renderCounter();
+  renderDeckControls();
+  renderActionLabels();
   renderCard();
 }
 
@@ -405,12 +575,12 @@ function buildCsv() {
     row.central_topik_level,
     row.fly_level,
   ]);
-  return [header, ...rows].map((row) => row.map(csvCell).join(",")).join("\n") + "\n";
+  return [header, ...rows].map((row) => row.map(csvCell).join(",")).join("\r\n") + "\r\n";
 }
 
 function downloadCsv(message = "Progress file downloaded. Please send the CSV file to your teacher.") {
   const csv = buildCsv();
-  const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+  const blob = new Blob([`\uFEFF${csv}`], { type: "text/csv;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   const stamp = new Date().toISOString().slice(0, 10);
@@ -463,7 +633,7 @@ async function exportProgress() {
         },
         body: JSON.stringify(payload),
       });
-      setExportStatus("Progress submitted. Thank you!");
+      setExportStatus(`Submission sent (ID: ${payload.submissionId}). Your teacher will confirm receipt.`);
       return;
     } catch {
       downloadCsv("Progress could not be submitted, so a CSV file was downloaded. Please send it to your teacher.");
@@ -476,6 +646,8 @@ async function exportProgress() {
 document.getElementById("studyTab").addEventListener("click", () => switchTab("study"));
 document.getElementById("knownTab").addEventListener("click", () => switchTab("known"));
 document.getElementById("unknownTab").addEventListener("click", () => switchTab("unknown"));
+document.getElementById("masteredTab").addEventListener("click", () => switchTab("mastered"));
+document.getElementById("shuffle").addEventListener("click", shuffleCurrentDeck);
 document.getElementById("card").addEventListener("click", flipCard);
 document.getElementById("card").addEventListener("keydown", (event) => {
   if (event.key === "Enter" || event.key === " ") {

@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Korean Flashcards</title>
+    <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -21,7 +22,15 @@
         <button id="studyTab" type="button" aria-pressed="true">New Words</button>
         <button id="knownTab" type="button" aria-pressed="false">Known Words</button>
         <button id="unknownTab" type="button" aria-pressed="false">Unknown Words</button>
+        <button id="masteredTab" type="button" aria-pressed="false">Mastered</button>
       </nav>
+
+      <section class="deck-controls" aria-label="Deck controls">
+        <p id="directionStatus" class="direction-status" aria-live="polite"></p>
+        <button id="shuffle" class="shuffle-button" type="button" title="Shuffle this deck">
+          Shuffle
+        </button>
+      </section>
 
       <section id="card" class="card" role="button" tabindex="0" aria-live="polite"></section>
 
@@ -30,8 +39,8 @@
         <button id="unknown" type="button">I don't know this</button>
       </section>
     </main>
-    <script src="data/app_data.js?v=2026-07-29.1"></script>
-    <script src="config.js?v=2026-07-29.1"></script>
-    <script src="app.js?v=2026-07-29.1"></script>
+    <script src="data/app_data.js?v=2026-07-29.3"></script>
+    <script src="config.js?v=2026-07-29.3"></script>
+    <script src="app.js?v=2026-07-29.3"></script>
   </body>
 </html>
