@@ -1,0 +1,3536 @@
+{
+  "schemaVersion": "student-reported-review-items.v2",
+  "runId": "kwd-kitty-flashcards-unknown-20260729-01",
+  "canonicalSourceLocator": "workspace://Preply/output/kitty_student_materials/2026-07-29_kitty_feedback_flashcards_review_pack/source_evidence.json#sha256=c09093a36577ee1154712b9f0ecbcdfad26088a54c9ac02f5a6c8aea65614086",
+  "retentionClass": "student-learning-evidence-active",
+  "cleanupState": "retained",
+  "cleanupAfter": null,
+  "permanentDeleteProhibited": true,
+  "learnerKey": "kitty-001",
+  "reportedDate": "2026-07-29",
+  "sourceKey": "student_unknown_words_2026_07_29",
+  "appVersion": "2026-07-29.1",
+  "sourceProgress": {
+    "readingThemesCompletedThrough": 24,
+    "writingPackageCompletedThrough": 9
+  },
+  "finalReview": {
+    "file": "card_qa_final.json",
+    "sha256": "08cfa6d1ab8ac0ecaa1b639781d2dff8a45693db83099839c27d1e17fac70300",
+    "reviewedCount": 226,
+    "result": "pass"
+  },
+  "chapter": {
+    "number": 27,
+    "title": "Reading 7-24 Review",
+    "focus": "learner-reported vocabulary, contextual expressions, and grammar questions"
+  },
+  "cards": [
+    {
+      "id": "kitty-20260729-001",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "직접"
+      ],
+      "term": "직접",
+      "meaning": "directly; in person; personally",
+      "partOfSpeech": "adverb",
+      "exampleKo": "화면에서 직접 메뉴를 골라요.",
+      "exampleEn": "You choose the menu directly on the screen.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1206"
+      ]
+    },
+    {
+      "id": "kitty-20260729-002",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "화면"
+      ],
+      "term": "화면",
+      "meaning": "screen; display",
+      "partOfSpeech": "noun",
+      "exampleKo": "화면에 결제 순서가 나와요.",
+      "exampleEn": "The payment steps appear on the screen.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-003",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "기계"
+      ],
+      "term": "기계",
+      "meaning": "machine; device",
+      "partOfSpeech": "noun",
+      "exampleKo": "이 기계로 주문할 수 있어요.",
+      "exampleEn": "You can order with this machine.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-004",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "분식집"
+      ],
+      "term": "분식집",
+      "meaning": "Korean snack bar",
+      "partOfSpeech": "noun",
+      "exampleKo": "분식집에서 떡볶이와 김밥을 팔아요.",
+      "exampleEn": "A Korean snack bar sells spicy rice cakes and seaweed rice rolls.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-005",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "익숙하다"
+      ],
+      "term": "익숙하다",
+      "meaning": "to be familiar; to be used to",
+      "partOfSpeech": "adjective",
+      "exampleKo": "아직 이 기계를 사용하는 데 익숙하지 않아요.",
+      "exampleEn": "I am not used to using this machine yet.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0939"
+      ]
+    },
+    {
+      "id": "kitty-20260729-006",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "결제 순서"
+      ],
+      "term": "결제 순서",
+      "meaning": "payment steps; payment order",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "화면의 결제 순서를 따라 하세요.",
+      "exampleEn": "Follow the payment steps on the screen.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-007",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "진행되다"
+      ],
+      "term": "진행되다",
+      "meaning": "to proceed; to be carried out",
+      "partOfSpeech": "verb",
+      "exampleKo": "결제가 화면의 안내에 따라 진행돼요.",
+      "exampleEn": "The payment proceeds according to the on-screen instructions.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-008",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "곱빼기"
+      ],
+      "term": "곱빼기",
+      "meaning": "extra-large serving; double portion",
+      "partOfSpeech": "noun",
+      "exampleKo": "면을 곱빼기로 주문했어요.",
+      "exampleEn": "I ordered an extra-large serving of noodles.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-009a",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "포장"
+      ],
+      "term": "포장 상태",
+      "meaning": "condition of the packaging",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "상품을 받으면 포장 상태부터 확인해요.",
+      "exampleEn": "When you receive a product, check the condition of the packaging first.",
+      "note": "Reading 14 uses 포장 in the product-packaging context. The existing bare 포장 card is already marked unknown, so this contextual phrase remains separate.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-009b",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "포장"
+      ],
+      "term": "포장 주문",
+      "meaning": "takeout order; ordering food to go",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "식당에서 음식을 포장 주문했어요.",
+      "exampleEn": "I ordered the food for takeout at the restaurant.",
+      "note": "Reading 7 uses 포장 in the takeout-order sense.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-010",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "알아두다"
+      ],
+      "term": "알아두다",
+      "meaning": "to learn and remember; to keep in mind",
+      "partOfSpeech": "verb",
+      "exampleKo": "기계 사용법을 알아두면 편해요.",
+      "exampleEn": "It is convenient to learn and remember how to use the machine.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-011",
+      "groups": [
+        "reading_7"
+      ],
+      "rawInputs": [
+        "기술"
+      ],
+      "term": "생활 기술",
+      "meaning": "practical life skill",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "키오스크 사용은 중요한 생활 기술이에요.",
+      "exampleEn": "Using a kiosk is an important practical life skill.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-012",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "아파트 단지"
+      ],
+      "term": "아파트 단지",
+      "meaning": "apartment complex",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "아파트 단지 안에 놀이터가 있어요.",
+      "exampleEn": "There is a playground inside the apartment complex.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-013",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "여러 동"
+      ],
+      "term": "여러 동",
+      "meaning": "several apartment buildings; several buildings in a complex",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "이 아파트 단지는 여러 동으로 이루어져 있어요.",
+      "exampleEn": "This apartment complex consists of several buildings.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-014",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "이루어지다"
+      ],
+      "term": "이루어지다",
+      "meaning": "to consist of; to be composed of",
+      "partOfSpeech": "verb",
+      "exampleKo": "이 단지는 열 개의 동으로 이루어져 있어요.",
+      "exampleEn": "This complex consists of ten buildings.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-015",
+      "groups": [
+        "reading_8",
+        "reading_11"
+      ],
+      "rawInputs": [
+        "분리수거"
+      ],
+      "term": "분리수거",
+      "meaning": "waste sorting; separating recyclables",
+      "partOfSpeech": "noun",
+      "exampleKo": "정해진 날에 분리수거를 해야 해요.",
+      "exampleEn": "You must sort recyclables on the designated day.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-016",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "놀이터"
+      ],
+      "term": "놀이터",
+      "meaning": "playground",
+      "partOfSpeech": "noun",
+      "exampleKo": "아이들이 놀이터에서 놀아요.",
+      "exampleEn": "Children play at the playground.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-017",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "단순하다"
+      ],
+      "term": "단순한 집",
+      "meaning": "just or merely a home",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "아파트는 단순한 집이 아니라 작은 마을처럼 느껴지기도 해요.",
+      "exampleEn": "An apartment complex can feel like a small village rather than just a place to live.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-018",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "이웃"
+      ],
+      "term": "이웃",
+      "meaning": "neighbor; neighborhood",
+      "partOfSpeech": "noun",
+      "exampleKo": "이웃에게 먼저 인사했어요.",
+      "exampleEn": "I greeted the neighbor first.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-019",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "배려하다"
+      ],
+      "term": "배려하다",
+      "meaning": "to be considerate of; to show consideration for",
+      "partOfSpeech": "verb",
+      "exampleKo": "늦은 시간에는 이웃을 배려해야 해요.",
+      "exampleEn": "At a late hour, you should be considerate of your neighbors.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-020",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "층간소음"
+      ],
+      "term": "층간소음",
+      "meaning": "noise between floors",
+      "partOfSpeech": "noun",
+      "exampleKo": "층간소음 때문에 이웃과 갈등이 생길 수 있어요.",
+      "exampleEn": "Noise between floors can cause conflict with neighbors.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-021",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "소음"
+      ],
+      "term": "소음",
+      "meaning": "noise; unwanted sound",
+      "partOfSpeech": "noun",
+      "exampleKo": "밤에는 소음을 줄여야 해요.",
+      "exampleEn": "You should reduce noise at night.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-022",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "갈등"
+      ],
+      "term": "갈등",
+      "meaning": "conflict; disagreement",
+      "partOfSpeech": "noun",
+      "exampleKo": "작은 소음도 이웃 간 갈등으로 이어질 수 있어요.",
+      "exampleEn": "Even minor noise can lead to conflict between neighbors.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-023",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "정해지다"
+      ],
+      "term": "정해지다",
+      "meaning": "to be decided; to be set",
+      "partOfSpeech": "verb",
+      "exampleKo": "분리수거 날짜가 정해져 있어요.",
+      "exampleEn": "The recycling date is set.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-024",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "관리사무소"
+      ],
+      "term": "관리사무소",
+      "meaning": "apartment management office",
+      "partOfSpeech": "noun",
+      "exampleKo": "문제가 있으면 관리사무소에 연락하세요.",
+      "exampleEn": "Contact the management office if there is a problem.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-025",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "원룸"
+      ],
+      "term": "원룸",
+      "meaning": "studio apartment; one-room apartment",
+      "partOfSpeech": "noun",
+      "exampleKo": "혼자 살 원룸을 알아보고 있어요.",
+      "exampleEn": "I am looking for a studio apartment to live in alone.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-026",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "오피스텔"
+      ],
+      "term": "오피스텔",
+      "meaning": "compact apartment-style unit in a mixed-use building",
+      "partOfSpeech": "noun",
+      "exampleKo": "오피스텔은 보안과 관리가 편리한 경우가 많아요.",
+      "exampleEn": "These compact units often have convenient security and building management.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-027",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "머무르다"
+      ],
+      "term": "머무르다",
+      "meaning": "to stay; to remain",
+      "partOfSpeech": "verb",
+      "exampleKo": "이 집에서 일 년 동안 머무를 거예요.",
+      "exampleEn": "I will stay in this home for one year.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-028",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "형태"
+      ],
+      "term": "형태",
+      "meaning": "form; type; shape",
+      "partOfSpeech": "noun",
+      "exampleKo": "원룸은 방과 주방이 한 공간에 있는 형태예요.",
+      "exampleEn": "A studio is a type of home where the room and kitchen are in one space.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-029",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "관리"
+      ],
+      "term": "관리",
+      "meaning": "management; maintenance",
+      "partOfSpeech": "noun",
+      "exampleKo": "건물 관리가 잘되어 있어요.",
+      "exampleEn": "The building is well maintained.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-030",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "보안"
+      ],
+      "term": "보안",
+      "meaning": "security",
+      "partOfSpeech": "noun",
+      "exampleKo": "집을 구할 때 건물 보안도 확인하세요.",
+      "exampleEn": "When looking for a home, check the building security too.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-031",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "보증금"
+      ],
+      "term": "보증금",
+      "meaning": "security deposit; rental deposit",
+      "partOfSpeech": "noun",
+      "exampleKo": "계약하기 전에 보증금을 확인하세요.",
+      "exampleEn": "Check the security deposit before signing the contract.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-032",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "맡기다"
+      ],
+      "term": "맡기다",
+      "meaning": "to entrust; to leave something with someone",
+      "partOfSpeech": "verb",
+      "exampleKo": "계약 기간 동안 집주인에게 보증금을 맡겨요.",
+      "exampleEn": "You leave the deposit with the landlord during the contract period.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-033",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "자신"
+      ],
+      "term": "자신",
+      "meaning": "oneself; self",
+      "partOfSpeech": "pronoun / noun",
+      "exampleKo": "자신의 예산에 맞는 집을 찾아야 해요.",
+      "exampleEn": "You should find a home that fits your own budget.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-034",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "예산"
+      ],
+      "term": "예산",
+      "meaning": "budget",
+      "partOfSpeech": "noun",
+      "exampleKo": "집을 보기 전에 예산을 정했어요.",
+      "exampleEn": "I set a budget before viewing homes.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-035",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "비교하다"
+      ],
+      "term": "비교하다",
+      "meaning": "to compare",
+      "partOfSpeech": "verb",
+      "exampleKo": "여러 집의 보증금과 월세를 비교해 보세요.",
+      "exampleEn": "Compare the deposits and monthly rents for several homes.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-036",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "거리"
+      ],
+      "term": "거리",
+      "meaning": "distance",
+      "partOfSpeech": "noun",
+      "exampleKo": "집에서 회사까지의 거리를 확인했어요.",
+      "exampleEn": "I checked the distance from home to work.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-037",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "수압"
+      ],
+      "term": "수압",
+      "meaning": "water pressure",
+      "partOfSpeech": "noun",
+      "exampleKo": "계약하기 전에 화장실 수압을 확인하세요.",
+      "exampleEn": "Check the bathroom water pressure before signing the contract.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-038",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "계약하다"
+      ],
+      "term": "계약하다",
+      "meaning": "to sign a contract; to make an agreement",
+      "partOfSpeech": "verb",
+      "exampleKo": "집의 실제 상태를 본 뒤에 계약하세요.",
+      "exampleEn": "Sign the contract after seeing the home's actual condition.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-039",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "실제"
+      ],
+      "term": "실제",
+      "meaning": "actuality; actual; real",
+      "partOfSpeech": "noun / modifier",
+      "exampleKo": "사진과 실제 모습이 다를 수 있어요.",
+      "exampleEn": "The photos and the actual appearance may be different.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-040",
+      "groups": [
+        "reading_9"
+      ],
+      "rawInputs": [
+        "가능하다"
+      ],
+      "term": "가능하다",
+      "meaning": "to be possible; to be available",
+      "partOfSpeech": "adjective",
+      "exampleKo": "다음 달부터 입주가 가능해요.",
+      "exampleEn": "Moving in is possible starting next month.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-041",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "일정 기간"
+      ],
+      "term": "일정 기간",
+      "meaning": "a certain period; a set period",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "일정 기간 동안 계약을 유지해야 해요.",
+      "exampleEn": "You must keep the contract for a set period.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-042",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "제도"
+      ],
+      "term": "전세 제도",
+      "meaning": "the Korean lump-sum deposit rental system",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "외국인에게는 전세 제도가 낯설 수 있어요.",
+      "exampleEn": "The Korean lump-sum deposit rental system may be unfamiliar to foreigners.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-043",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "낯설"
+      ],
+      "term": "낯설다",
+      "meaning": "to be unfamiliar; to feel strange",
+      "partOfSpeech": "adjective",
+      "exampleKo": "한국의 주택 계약 제도가 처음에는 낯설 수 있어요.",
+      "exampleEn": "The Korean housing contract system may feel unfamiliar at first.",
+      "note": "Normalized from the reported form 낯설 using the supplied evidence.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-044",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "집주인"
+      ],
+      "term": "집주인",
+      "meaning": "landlord; homeowner",
+      "partOfSpeech": "noun",
+      "exampleKo": "계약 전에 집주인의 정보를 확인했어요.",
+      "exampleEn": "I checked the landlord's information before the contract.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-045",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "등기부등본"
+      ],
+      "term": "등기부등본",
+      "meaning": "certified copy of the real estate register",
+      "partOfSpeech": "noun",
+      "exampleKo": "계약 전에 등기부등본을 확인해야 해요.",
+      "exampleEn": "You should check a certified copy of the real estate register before signing.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-046",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "보증보험"
+      ],
+      "term": "보증보험",
+      "meaning": "deposit guarantee insurance",
+      "partOfSpeech": "noun",
+      "exampleKo": "보증금을 보호하려고 보증보험에 가입했어요.",
+      "exampleEn": "I took out deposit guarantee insurance to protect my deposit.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-047",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "적은 편"
+      ],
+      "term": "적은 편이다",
+      "meaning": "to be relatively low or small; to be on the low side",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "월세는 처음에 필요한 돈이 적은 편이에요.",
+      "exampleEn": "Renting monthly tends to require less money upfront.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-048",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "비용"
+      ],
+      "term": "비용",
+      "meaning": "cost; expense",
+      "partOfSpeech": "noun",
+      "exampleKo": "계약에 필요한 전체 비용을 계산했어요.",
+      "exampleEn": "I calculated the total cost required for the contract.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-049",
+      "groups": [
+        "reading_10"
+      ],
+      "rawInputs": [
+        "안전성"
+      ],
+      "term": "안전성",
+      "meaning": "safety; level of security",
+      "partOfSpeech": "noun",
+      "exampleKo": "비용뿐 아니라 계약의 안전성도 중요해요.",
+      "exampleEn": "Not only the cost but also the safety of the contract is important.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-050",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "교통수단"
+      ],
+      "term": "교통수단",
+      "meaning": "means of transportation; mode of transport",
+      "partOfSpeech": "noun",
+      "exampleKo": "여행 목적에 맞는 교통수단을 골라요.",
+      "exampleEn": "Choose a mode of transport that suits the purpose of the trip.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-051",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "좌석"
+      ],
+      "term": "좌석",
+      "meaning": "seat",
+      "partOfSpeech": "noun",
+      "exampleKo": "기차 좌석을 미리 예약했어요.",
+      "exampleEn": "I reserved a train seat in advance.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-052",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "이동하다"
+      ],
+      "term": "이동하다",
+      "meaning": "to move; to travel from one place to another",
+      "partOfSpeech": "verb",
+      "exampleKo": "버스로 다른 도시까지 이동했어요.",
+      "exampleEn": "I traveled to another city by bus.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-053",
+      "groups": [
+        "writing_7",
+        "writing_8"
+      ],
+      "rawInputs": [
+        "중간"
+      ],
+      "term": "중간",
+      "meaning": "middle; midpoint; during",
+      "partOfSpeech": "noun / adverbial noun",
+      "exampleKo": "자동차로 이동할 때 중간에 휴게소에 들를 수 있어요.",
+      "exampleEn": "When traveling by car, you can stop at a rest area along the way.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1068"
+      ]
+    },
+    {
+      "id": "kitty-20260729-054",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "명절"
+      ],
+      "term": "명절",
+      "meaning": "traditional Korean holiday; major traditional holiday",
+      "partOfSpeech": "noun",
+      "exampleKo": "명절에는 기차표를 구하기 어려워요.",
+      "exampleEn": "It is hard to get train tickets during traditional holidays.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-055",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "휴가철"
+      ],
+      "term": "휴가철",
+      "meaning": "vacation season; holiday season",
+      "partOfSpeech": "noun",
+      "exampleKo": "휴가철에는 도로가 많이 막혀요.",
+      "exampleEn": "Roads are very congested during vacation season.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-056",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "휴게소"
+      ],
+      "term": "휴게소",
+      "meaning": "highway rest area; service area",
+      "partOfSpeech": "noun",
+      "exampleKo": "고속도로 휴게소에서 잠깐 쉬었어요.",
+      "exampleEn": "We took a short break at a highway rest area.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-057",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "가까이에서"
+      ],
+      "term": "가까이에서",
+      "meaning": "from nearby; at close range",
+      "partOfSpeech": "adverbial phrase",
+      "exampleKo": "배를 타면 바다를 가까이에서 볼 수 있어요.",
+      "exampleEn": "On a boat, you can see the sea up close.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-058",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "운항하다"
+      ],
+      "term": "운항하다",
+      "meaning": "to operate; to run a transport service",
+      "partOfSpeech": "verb",
+      "exampleKo": "이 항공편은 매일 두 번 운항해요.",
+      "exampleEn": "This flight operates twice a day.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-059",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "장점"
+      ],
+      "term": "장점",
+      "meaning": "advantage; strong point",
+      "partOfSpeech": "noun",
+      "exampleKo": "기차의 장점은 이동이 편하다는 거예요.",
+      "exampleEn": "An advantage of the train is that travel is convenient.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-060",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "단점"
+      ],
+      "term": "단점",
+      "meaning": "disadvantage; weak point",
+      "partOfSpeech": "noun",
+      "exampleKo": "자동차의 단점은 길이 막힐 수 있다는 거예요.",
+      "exampleEn": "A disadvantage of cars is that roads can be congested.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-061",
+      "groups": [
+        "writing_7"
+      ],
+      "rawInputs": [
+        "자유롭다"
+      ],
+      "term": "자유롭다",
+      "meaning": "to be free; to be unrestricted",
+      "partOfSpeech": "adjective",
+      "exampleKo": "자동차로 가면 원하는 시간에 자유롭게 이동할 수 있어요.",
+      "exampleEn": "If you go by car, you can travel freely on your own schedule.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-062",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "일반"
+      ],
+      "term": "일반",
+      "meaning": "general; ordinary; regular",
+      "partOfSpeech": "noun / modifier",
+      "exampleKo": "음식물 쓰레기는 일반 쓰레기와 다르게 버려요.",
+      "exampleEn": "Food waste is disposed of differently from general waste.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-063",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "따로"
+      ],
+      "term": "따로",
+      "meaning": "separately; apart",
+      "partOfSpeech": "adverb",
+      "exampleKo": "재활용품은 종류별로 따로 버려요.",
+      "exampleEn": "Recyclables are disposed of separately by type.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1218"
+      ]
+    },
+    {
+      "id": "kitty-20260729-064",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "종량제"
+      ],
+      "term": "종량제",
+      "meaning": "volume-based waste fee system",
+      "partOfSpeech": "noun",
+      "exampleKo": "일반 쓰레기는 종량제 봉투에 버려요.",
+      "exampleEn": "General waste is put in a volume-based fee bag.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-065",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "지역"
+      ],
+      "term": "지역",
+      "meaning": "area; region; locality",
+      "partOfSpeech": "noun",
+      "exampleKo": "쓰레기 배출 규칙은 지역마다 달라요.",
+      "exampleEn": "Waste disposal rules differ by area.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-066",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "경고"
+      ],
+      "term": "경고",
+      "meaning": "warning",
+      "partOfSpeech": "noun",
+      "exampleKo": "규칙을 지키지 않으면 경고를 받을 수 있어요.",
+      "exampleEn": "You may receive a warning if you do not follow the rules.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-067",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "벌금"
+      ],
+      "term": "벌금",
+      "meaning": "fine; monetary penalty",
+      "partOfSpeech": "noun",
+      "exampleKo": "쓰레기를 잘못 버리면 벌금을 낼 수 있어요.",
+      "exampleEn": "You may have to pay a fine if you dispose of waste incorrectly.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-068",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "용기"
+      ],
+      "term": "전용 용기",
+      "meaning": "designated container",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "음식물 쓰레기는 전용 용기에 버려요.",
+      "exampleEn": "Food waste is disposed of in a designated container.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-069",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "과일 껍질"
+      ],
+      "term": "과일 껍질",
+      "meaning": "fruit peel; fruit skin",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "과일 껍질은 종류에 따라 다르게 분류돼요.",
+      "exampleEn": "Fruit peels are classified differently depending on the type.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-070",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "남다"
+      ],
+      "term": "남다",
+      "meaning": "to remain; to be left",
+      "partOfSpeech": "verb",
+      "exampleKo": "먹고 남은 음식은 물기를 빼요.",
+      "exampleEn": "Drain the liquid from food that is left after eating.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0744"
+      ]
+    },
+    {
+      "id": "kitty-20260729-071",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "분류되다"
+      ],
+      "term": "분류되다",
+      "meaning": "to be classified; to be categorized",
+      "partOfSpeech": "verb",
+      "exampleKo": "뼈는 일반 쓰레기로 분류돼요.",
+      "exampleEn": "Bones are classified as general waste.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-072",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "뼈"
+      ],
+      "term": "뼈",
+      "meaning": "bone",
+      "partOfSpeech": "noun",
+      "exampleKo": "동물 뼈는 음식물 쓰레기가 아니에요.",
+      "exampleEn": "Animal bones are not food waste.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-073",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "조개껍데기"
+      ],
+      "term": "조개껍데기",
+      "meaning": "seashell; shellfish shell",
+      "partOfSpeech": "noun",
+      "exampleKo": "조개껍데기는 일반 쓰레기로 버려요.",
+      "exampleEn": "Shellfish shells are disposed of as general waste.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-074",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "달걀 껍데기"
+      ],
+      "term": "달걀 껍데기",
+      "meaning": "eggshell",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "달걀 껍데기는 음식물 쓰레기가 아니에요.",
+      "exampleEn": "Eggshells are not food waste.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-075",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "전용"
+      ],
+      "term": "전용",
+      "meaning": "exclusive use; designated for a specific use",
+      "partOfSpeech": "noun / modifier",
+      "exampleKo": "음식물 쓰레기는 전용 용기에 넣어요.",
+      "exampleEn": "Food waste goes into a designated container.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-076",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "무게"
+      ],
+      "term": "무게",
+      "meaning": "weight",
+      "partOfSpeech": "noun",
+      "exampleKo": "음식물 쓰레기의 무게를 줄여야 해요.",
+      "exampleEn": "You should reduce the weight of food waste.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1003"
+      ]
+    },
+    {
+      "id": "kitty-20260729-077",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "줄이다"
+      ],
+      "term": "줄이다",
+      "meaning": "to reduce; to decrease",
+      "partOfSpeech": "verb",
+      "exampleKo": "물기를 빼면 쓰레기 무게를 줄일 수 있어요.",
+      "exampleEn": "Draining the liquid can reduce the weight of the waste.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0836"
+      ]
+    },
+    {
+      "id": "kitty-20260729-078",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "물기"
+      ],
+      "term": "물기",
+      "meaning": "moisture; liquid on a surface or in food",
+      "partOfSpeech": "noun",
+      "exampleKo": "음식물 쓰레기의 물기를 빼고 버려요.",
+      "exampleEn": "Drain the moisture from food waste before disposing of it.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-079",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "처리 방법"
+      ],
+      "term": "처리 방법",
+      "meaning": "method of disposal; way of handling",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "쓰레기마다 처리 방법이 달라요.",
+      "exampleEn": "Each type of waste has a different disposal method.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-080",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "습관"
+      ],
+      "term": "습관",
+      "meaning": "habit",
+      "partOfSpeech": "noun",
+      "exampleKo": "쓰레기를 줄이는 습관이 필요해요.",
+      "exampleEn": "A habit of reducing waste is necessary.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1341"
+      ]
+    },
+    {
+      "id": "kitty-20260729-081",
+      "groups": [
+        "reading_13"
+      ],
+      "rawInputs": [
+        "건조기"
+      ],
+      "term": "건조기",
+      "meaning": "dryer; drying machine",
+      "partOfSpeech": "noun",
+      "exampleKo": "빨래를 건조기에 넣었어요.",
+      "exampleEn": "I put the laundry in the dryer.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-082",
+      "groups": [
+        "reading_13"
+      ],
+      "rawInputs": [
+        "세제"
+      ],
+      "term": "세제",
+      "meaning": "detergent; cleaning agent",
+      "partOfSpeech": "noun",
+      "exampleKo": "세제를 너무 많이 넣지 마세요.",
+      "exampleEn": "Do not use too much detergent.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-083",
+      "groups": [
+        "reading_13"
+      ],
+      "rawInputs": [
+        "세탁"
+      ],
+      "term": "세탁",
+      "meaning": "laundry; washing clothes",
+      "partOfSpeech": "noun",
+      "exampleKo": "옷의 세탁 방법을 먼저 확인하세요.",
+      "exampleEn": "Check the washing instructions for the clothes first.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0966"
+      ]
+    },
+    {
+      "id": "kitty-20260729-084",
+      "groups": [
+        "reading_13"
+      ],
+      "rawInputs": [
+        "말리다"
+      ],
+      "term": "빨래를 말리다",
+      "meaning": "to dry laundry",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "세탁이 끝나면 건조기로 빨래를 말려요.",
+      "exampleEn": "When the wash is finished, dry the laundry in the dryer.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-085",
+      "groups": [
+        "reading_13"
+      ],
+      "rawInputs": [
+        "함부로"
+      ],
+      "term": "함부로",
+      "meaning": "carelessly; thoughtlessly; without permission",
+      "partOfSpeech": "adverb",
+      "exampleKo": "다른 사람의 빨래를 함부로 옮기면 안 돼요.",
+      "exampleEn": "You should not move another person's laundry without permission.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-086",
+      "groups": [
+        "reading_13"
+      ],
+      "rawInputs": [
+        "예의"
+      ],
+      "term": "예의",
+      "meaning": "manners; courtesy; etiquette",
+      "partOfSpeech": "noun",
+      "exampleKo": "공용 세탁실에서는 예의를 지켜야 해요.",
+      "exampleEn": "You should observe proper etiquette in a shared laundry room.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-087",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "택배"
+      ],
+      "term": "택배",
+      "meaning": "parcel delivery; courier service",
+      "partOfSpeech": "noun",
+      "exampleKo": "주문한 상품이 택배로 왔어요.",
+      "exampleEn": "The product I ordered arrived by parcel delivery.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-088",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "편"
+      ],
+      "term": "빠른 편이다",
+      "meaning": "to be relatively fast; to be on the fast side",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "한국의 택배는 비교적 빠른 편이에요.",
+      "exampleEn": "Parcel delivery in Korea tends to be relatively fast.",
+      "note": "This is the tendency pattern -(으)ㄴ/는 편이다 and is kept separate from 편 meaning side.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-089",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "생활용품"
+      ],
+      "term": "생활용품",
+      "meaning": "household goods; daily necessities",
+      "partOfSpeech": "noun",
+      "exampleKo": "생활용품을 온라인으로 주문했어요.",
+      "exampleEn": "I ordered household goods online.",
+      "note": "This is new reading_14 evidence for a card already integrated on 2026-07-22.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "unknown-2026-07-22-saenghwalyongpum"
+      ]
+    },
+    {
+      "id": "kitty-20260729-090",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "식재료"
+      ],
+      "term": "식재료",
+      "meaning": "food ingredient; cooking ingredient",
+      "partOfSpeech": "noun",
+      "exampleKo": "필요한 식재료를 택배로 받았어요.",
+      "exampleEn": "I received the necessary cooking ingredients by delivery.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-091",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "보관함"
+      ],
+      "term": "보관함",
+      "meaning": "storage box; locker",
+      "partOfSpeech": "noun",
+      "exampleKo": "택배를 무인 보관함에 넣어 두었어요.",
+      "exampleEn": "The parcel was left in an unattended locker.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-092",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "문자"
+      ],
+      "term": "택배 도착 문자",
+      "meaning": "parcel-delivery text notification",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "택배가 도착했다는 문자를 받았어요.",
+      "exampleEn": "I received a text saying that the parcel had arrived.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-093",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "반품"
+      ],
+      "term": "반품",
+      "meaning": "return of a purchased item",
+      "partOfSpeech": "noun",
+      "exampleKo": "상품에 문제가 있어서 반품을 신청했어요.",
+      "exampleEn": "I requested a return because there was a problem with the product.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-094",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "교환"
+      ],
+      "term": "교환",
+      "meaning": "exchange; replacement",
+      "partOfSpeech": "noun",
+      "exampleKo": "크기가 맞지 않아서 교환을 요청했어요.",
+      "exampleEn": "I requested an exchange because the size did not fit.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0978"
+      ]
+    },
+    {
+      "id": "kitty-20260729-095",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "비교적"
+      ],
+      "term": "비교적",
+      "meaning": "relatively; comparatively",
+      "partOfSpeech": "adverb",
+      "exampleKo": "택배가 비교적 빨리 도착했어요.",
+      "exampleEn": "The parcel arrived relatively quickly.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-096",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "상품"
+      ],
+      "term": "상품",
+      "meaning": "product; merchandise",
+      "partOfSpeech": "noun",
+      "exampleKo": "받은 상품의 상태를 확인했어요.",
+      "exampleEn": "I checked the condition of the product I received.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1389"
+      ]
+    },
+    {
+      "id": "kitty-20260729-097",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "상태"
+      ],
+      "term": "상태",
+      "meaning": "condition; state",
+      "partOfSpeech": "noun",
+      "exampleKo": "포장을 열고 상품의 상태를 확인하세요.",
+      "exampleEn": "Open the packaging and check the condition of the product.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-098",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "불필요하다"
+      ],
+      "term": "불필요하다",
+      "meaning": "to be unnecessary; to be needless",
+      "partOfSpeech": "adjective",
+      "exampleKo": "불필요한 상품은 사지 않는 게 좋아요.",
+      "exampleEn": "It is better not to buy unnecessary products.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-099",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "소비"
+      ],
+      "term": "소비",
+      "meaning": "consumption; spending",
+      "partOfSpeech": "noun",
+      "exampleKo": "온라인 쇼핑으로 불필요한 소비가 늘 수 있어요.",
+      "exampleEn": "Online shopping can increase unnecessary consumption.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-100",
+      "groups": [
+        "reading_14"
+      ],
+      "rawInputs": [
+        "늘어나다"
+      ],
+      "term": "늘어나다",
+      "meaning": "to increase; to grow",
+      "partOfSpeech": "verb",
+      "exampleKo": "택배 이용이 계속 늘어나고 있어요.",
+      "exampleEn": "The use of parcel delivery continues to increase.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-101",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "중고거래"
+      ],
+      "term": "중고거래",
+      "meaning": "secondhand transaction; buying and selling used goods",
+      "partOfSpeech": "noun",
+      "exampleKo": "중고거래로 사용하지 않는 물건을 팔았어요.",
+      "exampleEn": "I sold an unused item through a secondhand transaction.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-102",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "저렴하다"
+      ],
+      "term": "저렴하다",
+      "meaning": "to be inexpensive; to be affordable",
+      "partOfSpeech": "adjective",
+      "exampleKo": "중고 제품은 새 제품보다 저렴해요.",
+      "exampleEn": "Used products are less expensive than new ones.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-103",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "전자제품"
+      ],
+      "term": "전자제품",
+      "meaning": "electronic product; electronic device",
+      "partOfSpeech": "noun",
+      "exampleKo": "중고 전자제품의 작동 상태를 확인했어요.",
+      "exampleEn": "I checked whether the used electronic device worked properly.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-104",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "운동용품"
+      ],
+      "term": "운동용품",
+      "meaning": "sports equipment; exercise gear",
+      "partOfSpeech": "noun",
+      "exampleKo": "사용하지 않는 운동용품을 팔았어요.",
+      "exampleEn": "I sold exercise gear that I did not use.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-105",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "거래되다"
+      ],
+      "term": "거래되다",
+      "meaning": "to be traded; to be bought and sold",
+      "partOfSpeech": "verb",
+      "exampleKo": "다양한 물건이 중고로 거래돼요.",
+      "exampleEn": "Various items are traded secondhand.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-106",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "직거래"
+      ],
+      "term": "직거래",
+      "meaning": "in-person transaction; direct transaction",
+      "partOfSpeech": "noun",
+      "exampleKo": "판매자와 만나서 직거래를 했어요.",
+      "exampleEn": "I met the seller and completed an in-person transaction.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-107",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "사기"
+      ],
+      "term": "중고거래 사기",
+      "meaning": "secondhand-market scam",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "중고거래 사기를 조심해야 해요.",
+      "exampleEn": "You should watch out for scams in secondhand transactions.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-108",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "판매자"
+      ],
+      "term": "판매자",
+      "meaning": "seller",
+      "partOfSpeech": "noun",
+      "exampleKo": "거래 전에 판매자의 정보를 확인하세요.",
+      "exampleEn": "Check the seller's information before the transaction.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-109",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "후기"
+      ],
+      "term": "거래 후기",
+      "meaning": "transaction review; feedback from a previous transaction",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "거래 전에 판매자의 후기를 읽어 봤어요.",
+      "exampleEn": "I read the seller's reviews before the transaction.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-110",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "기록"
+      ],
+      "term": "기록",
+      "meaning": "record; history",
+      "partOfSpeech": "noun",
+      "exampleKo": "판매자의 이전 거래 기록을 확인했어요.",
+      "exampleEn": "I checked the seller's previous transaction history.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-111",
+      "groups": [
+        "reading_15"
+      ],
+      "rawInputs": [
+        "아끼다"
+      ],
+      "term": "아끼다",
+      "meaning": "to save; to use sparingly; to cherish",
+      "partOfSpeech": "verb",
+      "exampleKo": "중고 제품을 사면 돈을 아낄 수 있어요.",
+      "exampleEn": "Buying used products can save money.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-112",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "소화 문제"
+      ],
+      "term": "소화 문제",
+      "meaning": "digestive problem",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "소화 문제가 계속되면 병원에 가세요.",
+      "exampleEn": "Go to a hospital if the digestive problem continues.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-113",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "피부"
+      ],
+      "term": "피부",
+      "meaning": "skin",
+      "partOfSpeech": "noun",
+      "exampleKo": "피부에 이상한 증상이 생겼어요.",
+      "exampleEn": "An unusual symptom appeared on the skin.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-114",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "증상"
+      ],
+      "term": "증상",
+      "meaning": "symptom",
+      "partOfSpeech": "noun",
+      "exampleKo": "의사에게 증상을 자세히 설명했어요.",
+      "exampleEn": "I explained the symptoms to the doctor in detail.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-115",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "진료"
+      ],
+      "term": "진료",
+      "meaning": "medical examination; medical treatment",
+      "partOfSpeech": "noun",
+      "exampleKo": "병원에서 의사에게 진료를 받았어요.",
+      "exampleEn": "I received medical care from a doctor at the hospital.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "진료"
+      ]
+    },
+    {
+      "id": "kitty-20260729-116",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "접수하다"
+      ],
+      "term": "접수하다",
+      "meaning": "to register; to check in; to submit",
+      "partOfSpeech": "verb",
+      "exampleKo": "병원 안내 데스크에서 먼저 접수했어요.",
+      "exampleEn": "I checked in at the hospital reception desk first.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-117",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "처방전"
+      ],
+      "term": "처방전",
+      "meaning": "prescription",
+      "partOfSpeech": "noun",
+      "exampleKo": "진료 후에 의사에게 처방전을 받았어요.",
+      "exampleEn": "I received a prescription from the doctor after the examination.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-118",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "신분증"
+      ],
+      "term": "신분증",
+      "meaning": "identification card; ID",
+      "partOfSpeech": "noun",
+      "exampleKo": "병원에 갈 때 신분증을 가져가세요.",
+      "exampleEn": "Take your ID when you go to the hospital.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1044"
+      ]
+    },
+    {
+      "id": "kitty-20260729-119",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "건강보험"
+      ],
+      "term": "건강보험",
+      "meaning": "health insurance",
+      "partOfSpeech": "noun",
+      "exampleKo": "건강보험이 있으면 진료비가 달라질 수 있어요.",
+      "exampleEn": "Medical fees may differ if you have health insurance.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-120",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "관련"
+      ],
+      "term": "관련",
+      "meaning": "relation; connection; being related",
+      "partOfSpeech": "noun",
+      "exampleKo": "건강보험 관련 정보를 확인했어요.",
+      "exampleEn": "I checked information related to health insurance.",
+      "note": "This is new reading_16 evidence for a card already integrated on 2026-07-22.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "unknown-2026-07-22-gwanryeon"
+      ]
+    },
+    {
+      "id": "kitty-20260729-121",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "정보"
+      ],
+      "term": "정보",
+      "meaning": "information",
+      "partOfSpeech": "noun",
+      "exampleKo": "접수 전에 필요한 정보를 확인하세요.",
+      "exampleEn": "Check the necessary information before registration.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-122",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "보험이 되다"
+      ],
+      "term": "보험이 되다",
+      "meaning": "to be covered by insurance",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "이 진료는 건강보험이 돼요.",
+      "exampleEn": "This medical treatment is covered by health insurance.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-123",
+      "groups": [
+        "writing_8"
+      ],
+      "rawInputs": [
+        "자세히"
+      ],
+      "term": "자세히",
+      "meaning": "in detail; closely",
+      "partOfSpeech": "adverb",
+      "exampleKo": "가는 방법을 자세히 알아봤어요.",
+      "exampleEn": "I looked into how to get there in detail.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1216"
+      ]
+    },
+    {
+      "id": "kitty-20260729-124",
+      "groups": [
+        "writing_8"
+      ],
+      "rawInputs": [
+        "그럴 때"
+      ],
+      "term": "그럴 때",
+      "meaning": "at such a time; when that happens",
+      "partOfSpeech": "adverbial phrase",
+      "exampleKo": "처음 가는 길에서는 길을 잃을 수 있어요. 그럴 때는 지도 앱을 봐요.",
+      "exampleEn": "You may get lost on an unfamiliar route. When that happens, you can check a map app.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-125",
+      "groups": [
+        "writing_8"
+      ],
+      "rawInputs": [
+        "두다"
+      ],
+      "term": "-아/어 두다",
+      "meaning": "to do something in advance and leave the result ready",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "길을 잃지 않도록 친구가 보낸 메시지를 메모해 두었어요.",
+      "exampleEn": "I wrote down my friend's message in advance so that I would not get lost.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-126",
+      "groups": [
+        "reading_17"
+      ],
+      "rawInputs": [
+        "소화제"
+      ],
+      "term": "소화제",
+      "meaning": "digestive medicine; indigestion medicine",
+      "partOfSpeech": "noun",
+      "exampleKo": "소화가 안 돼서 소화제를 샀어요.",
+      "exampleEn": "I bought digestive medicine because I had indigestion.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1035"
+      ]
+    },
+    {
+      "id": "kitty-20260729-127",
+      "groups": [
+        "reading_17"
+      ],
+      "rawInputs": [
+        "진통제"
+      ],
+      "term": "진통제",
+      "meaning": "painkiller; pain reliever",
+      "partOfSpeech": "noun",
+      "exampleKo": "두통이 있어서 진통제를 찾았어요.",
+      "exampleEn": "I looked for a painkiller because I had a headache.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-128",
+      "groups": [
+        "reading_17"
+      ],
+      "rawInputs": [
+        "반드시"
+      ],
+      "term": "반드시",
+      "meaning": "without fail; necessarily; definitely",
+      "partOfSpeech": "adverb",
+      "exampleKo": "약을 먹기 전에 설명을 반드시 읽으세요.",
+      "exampleEn": "Be sure to read the instructions before taking the medicine.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1213"
+      ]
+    },
+    {
+      "id": "kitty-20260729-129",
+      "groups": [
+        "reading_17"
+      ],
+      "rawInputs": [
+        "약사"
+      ],
+      "term": "약사",
+      "meaning": "pharmacist",
+      "partOfSpeech": "noun",
+      "exampleKo": "약사에게 복용 방법을 물어봤어요.",
+      "exampleEn": "I asked the pharmacist how to take the medicine.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-130",
+      "groups": [
+        "reading_17"
+      ],
+      "rawInputs": [
+        "나누어지다"
+      ],
+      "term": "나누어지다",
+      "meaning": "to be divided; to be separated into groups",
+      "partOfSpeech": "verb",
+      "exampleKo": "약이 아침, 점심, 저녁에 먹을 수 있도록 봉투별로 나누어져 있어요.",
+      "exampleEn": "The medicine is divided into separate packets for morning, midday, and evening doses.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-131",
+      "groups": [
+        "reading_17"
+      ],
+      "rawInputs": [
+        "위치"
+      ],
+      "term": "위치",
+      "meaning": "location; position",
+      "partOfSpeech": "noun",
+      "exampleKo": "가까운 약국의 위치를 확인했어요.",
+      "exampleEn": "I checked the location of a nearby pharmacy.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-132",
+      "groups": [
+        "writing_9"
+      ],
+      "rawInputs": [
+        "꽤"
+      ],
+      "term": "꽤",
+      "meaning": "quite; fairly; rather",
+      "partOfSpeech": "adverb",
+      "exampleKo": "음식의 양이 꽤 많았어요.",
+      "exampleEn": "The amount of food was quite large.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-133",
+      "groups": [
+        "writing_9"
+      ],
+      "rawInputs": [
+        "가져다주다"
+      ],
+      "term": "가져다주다",
+      "meaning": "to bring something to someone; to deliver",
+      "partOfSpeech": "verb",
+      "exampleKo": "직원이 음식을 자리로 가져다줬어요.",
+      "exampleEn": "The staff member brought the food to the table.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-134",
+      "groups": [
+        "writing_9"
+      ],
+      "rawInputs": [
+        "결국"
+      ],
+      "term": "결국",
+      "meaning": "eventually; in the end",
+      "partOfSpeech": "adverb",
+      "exampleKo": "양이 많아서 결국 음식을 남겼어요.",
+      "exampleEn": "There was so much food that we eventually left some.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-135",
+      "groups": [
+        "writing_9"
+      ],
+      "rawInputs": [
+        "양"
+      ],
+      "term": "음식의 양",
+      "meaning": "amount or portion of food",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "주문하기 전에 음식의 양을 물어봤어요.",
+      "exampleEn": "I asked about the portion size before ordering.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-136",
+      "groups": [
+        "writing_9"
+      ],
+      "rawInputs": [
+        "조금씩"
+      ],
+      "term": "조금씩",
+      "meaning": "little by little; in small amounts",
+      "partOfSpeech": "adverb",
+      "exampleKo": "여러 음식을 조금씩 나누어 먹었어요.",
+      "exampleEn": "We shared small amounts of several dishes.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1214"
+      ]
+    },
+    {
+      "id": "kitty-20260729-137",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "독특하다"
+      ],
+      "term": "독특하다",
+      "meaning": "to be unique; to be distinctive",
+      "partOfSpeech": "adjective",
+      "exampleKo": "한국의 목욕탕 문화는 독특해요.",
+      "exampleEn": "Korean bathhouse culture is distinctive.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-138",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "휴식 공간"
+      ],
+      "term": "휴식 공간",
+      "meaning": "rest area; relaxation space",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "찜질방에는 넓은 휴식 공간이 있어요.",
+      "exampleEn": "A Korean sauna complex has a large relaxation area.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-139",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "흘리다"
+      ],
+      "term": "땀을 흘리다",
+      "meaning": "to sweat; to perspire",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "뜨거운 방에서 땀을 흘렸어요.",
+      "exampleEn": "I sweated in the heated room.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-140",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "연인"
+      ],
+      "term": "연인",
+      "meaning": "romantic partner; couple",
+      "partOfSpeech": "noun",
+      "exampleKo": "친구나 연인과 함께 찜질방에 가기도 해요.",
+      "exampleEn": "People also go to a Korean sauna complex with friends or romantic partners.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-141",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "수건"
+      ],
+      "term": "수건",
+      "meaning": "towel",
+      "partOfSpeech": "noun",
+      "exampleKo": "목욕을 마치고 수건으로 몸을 닦았어요.",
+      "exampleEn": "I dried my body with a towel after bathing.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0961"
+      ]
+    },
+    {
+      "id": "kitty-20260729-142",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "목욕탕"
+      ],
+      "term": "목욕탕",
+      "meaning": "public bathhouse",
+      "partOfSpeech": "noun",
+      "exampleKo": "목욕탕에는 온탕과 냉탕이 있어요.",
+      "exampleEn": "A public bathhouse has hot and cold baths.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0623"
+      ]
+    },
+    {
+      "id": "kitty-20260729-143",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "찜질"
+      ],
+      "term": "찜질",
+      "meaning": "heat treatment; resting in a heated room",
+      "partOfSpeech": "noun",
+      "exampleKo": "따뜻한 방에서 찜질을 하며 쉬었어요.",
+      "exampleEn": "I rested while enjoying the heat in a warm room.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-144",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "즐기다"
+      ],
+      "term": "즐기다",
+      "meaning": "to enjoy",
+      "partOfSpeech": "verb",
+      "exampleKo": "목욕과 찜질을 함께 즐길 수 있어요.",
+      "exampleEn": "You can enjoy bathing and heated rooms together.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0879"
+      ]
+    },
+    {
+      "id": "kitty-20260729-145",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "삶다"
+      ],
+      "term": "삶다",
+      "meaning": "to boil; to cook in boiling water",
+      "partOfSpeech": "verb",
+      "exampleKo": "목욕탕에서 삶은 달걀을 먹기도 해요.",
+      "exampleEn": "People sometimes eat boiled eggs at a bathhouse.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-146",
+      "groups": [
+        "reading_18"
+      ],
+      "rawInputs": [
+        "한국식"
+      ],
+      "term": "한국식",
+      "meaning": "Korean style; Korean-style",
+      "partOfSpeech": "noun / modifier",
+      "exampleKo": "찜질방은 한국식 휴식 공간이에요.",
+      "exampleEn": "This sauna complex is a Korean-style relaxation space.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-147",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "여전히"
+      ],
+      "term": "여전히",
+      "meaning": "still; as before",
+      "partOfSpeech": "adverb",
+      "exampleKo": "목욕탕은 여전히 많은 사람이 이용해요.",
+      "exampleEn": "Many people still use public bathhouses.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-148",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "탕"
+      ],
+      "term": "목욕탕의 탕",
+      "meaning": "a bath or pool of water in a public bathhouse",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "몸을 깨끗이 씻은 뒤 탕에 들어가요.",
+      "exampleEn": "After washing your body thoroughly, you enter the bath.",
+      "note": "Here 탕 refers to a bath or pool of water, not a soup or stew.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-149",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "밀다"
+      ],
+      "term": "때를 밀다",
+      "meaning": "to scrub off dead skin",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "탕 안에서는 때를 밀면 안 돼요.",
+      "exampleEn": "You should not scrub off dead skin while you are in the bath.",
+      "note": "This bathhouse expression is kept distinct from 밀다 meaning to push.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-150",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "위생"
+      ],
+      "term": "위생",
+      "meaning": "hygiene; sanitation",
+      "partOfSpeech": "noun",
+      "exampleKo": "공공 목욕탕에서는 위생 규칙을 지켜야 해요.",
+      "exampleEn": "You should follow hygiene rules at a public bathhouse.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-151",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "온탕"
+      ],
+      "term": "온탕",
+      "meaning": "hot bath; warm-water pool",
+      "partOfSpeech": "noun",
+      "exampleKo": "온탕에서 몸을 따뜻하게 했어요.",
+      "exampleEn": "I warmed my body in the hot bath.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-152",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "냉탕"
+      ],
+      "term": "냉탕",
+      "meaning": "cold bath; cold-water pool",
+      "partOfSpeech": "noun",
+      "exampleKo": "온탕에서 나온 뒤 냉탕에 들어갔어요.",
+      "exampleEn": "After leaving the hot bath, I entered the cold bath.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-153",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "동시에"
+      ],
+      "term": "동시에",
+      "meaning": "at the same time; simultaneously",
+      "partOfSpeech": "adverb",
+      "exampleKo": "여러 사람이 동시에 탕에 들어가요.",
+      "exampleEn": "Several people enter the bath at the same time.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-154",
+      "groups": [
+        "reading_19"
+      ],
+      "rawInputs": [
+        "오래된 생활문화"
+      ],
+      "term": "오래된 생활문화",
+      "meaning": "long-standing way of life; long-established everyday culture",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "목욕탕은 한국의 오래된 생활문화 중 하나예요.",
+      "exampleEn": "Public bathhouses are one part of Korea's long-established everyday culture.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-155",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "전골"
+      ],
+      "term": "전골",
+      "meaning": "Korean hot pot",
+      "partOfSpeech": "noun",
+      "exampleKo": "전골은 식탁 가운데 놓고 같이 먹어요.",
+      "exampleEn": "Korean hot pot is placed in the middle of the table and shared.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-156",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "접시"
+      ],
+      "term": "접시",
+      "meaning": "plate; dish",
+      "partOfSpeech": "noun",
+      "exampleKo": "음식을 각자의 접시에 덜어 먹어요.",
+      "exampleEn": "Each person serves the food onto their own plate.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1435"
+      ]
+    },
+    {
+      "id": "kitty-20260729-157",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "신경 쓰다"
+      ],
+      "term": "신경 쓰다",
+      "meaning": "to pay attention to; to care about",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "함께 먹을 때 다른 사람도 신경 써야 해요.",
+      "exampleEn": "When sharing food, you should pay attention to other people too.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-158",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "들다"
+      ],
+      "term": "수저를 들다",
+      "meaning": "to pick up one's spoon and chopsticks and begin eating",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "어른이 먼저 수저를 들면 식사를 시작해요.",
+      "exampleEn": "The meal begins when the older person picks up their spoon and chopsticks first.",
+      "note": "This meal expression is kept distinct from other senses of 들다.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-159",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "주고받다"
+      ],
+      "term": "주고받다",
+      "meaning": "to give and receive; to exchange",
+      "partOfSpeech": "verb",
+      "exampleKo": "어른과 물건을 주고받을 때는 두 손을 사용해요.",
+      "exampleEn": "Use both hands when giving or receiving something from an older person.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-160",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "공손하다"
+      ],
+      "term": "공손하다",
+      "meaning": "to be polite; to be courteous",
+      "partOfSpeech": "adjective",
+      "exampleKo": "어른에게 음식을 권할 때 공손하게 말해요.",
+      "exampleEn": "Speak politely when offering food to an older person.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-161",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "남에게"
+      ],
+      "term": "남에게",
+      "meaning": "to another person; to others",
+      "partOfSpeech": "adverbial phrase",
+      "exampleKo": "먹던 수저로 남에게 음식을 주지 않아요.",
+      "exampleEn": "Do not give food to someone else with utensils you have used.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-162",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "권하다"
+      ],
+      "term": "권하다",
+      "meaning": "to offer; to recommend; to encourage",
+      "partOfSpeech": "verb",
+      "exampleKo": "옆 사람에게 음식을 권했어요.",
+      "exampleEn": "I offered food to the person next to me.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-163",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "남기다"
+      ],
+      "term": "남기다",
+      "meaning": "to leave something uneaten or behind",
+      "partOfSpeech": "verb",
+      "exampleKo": "먹을 만큼만 덜어서 음식을 남기지 않아요.",
+      "exampleEn": "Take only as much as you can eat so that you do not leave food.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0743"
+      ]
+    },
+    {
+      "id": "kitty-20260729-164",
+      "groups": [
+        "reading_20"
+      ],
+      "rawInputs": [
+        "기본적인"
+      ],
+      "term": "기본적인",
+      "meaning": "basic; fundamental",
+      "partOfSpeech": "modifier",
+      "exampleKo": "함께 식사할 때 기본적인 예의를 지켜요.",
+      "exampleEn": "Observe basic manners when eating together.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-165",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "술자리"
+      ],
+      "term": "술자리",
+      "meaning": "drinking gathering; social occasion involving alcohol",
+      "partOfSpeech": "noun",
+      "exampleKo": "직장 동료들과 술자리를 가졌어요.",
+      "exampleEn": "I went to a drinking get-together with my coworkers.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-166",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "갖다"
+      ],
+      "term": "술자리를 갖다",
+      "meaning": "to have or hold a drinking get-together",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "회사나 친구 모임에서 술자리를 갖는 경우가 있어요.",
+      "exampleEn": "People sometimes have a drinking get-together with coworkers or friends.",
+      "note": "This contextual expression is kept separate from the general verb 갖다.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-167",
+      "groups": [
+        "reading_21",
+        "reading_22"
+      ],
+      "rawInputs": [
+        "친해지다"
+      ],
+      "term": "친해지다",
+      "meaning": "to become close; to become friendly",
+      "partOfSpeech": "verb",
+      "exampleKo": "함께 이야기하면서 동료들과 친해졌어요.",
+      "exampleEn": "I became closer to my coworkers while talking together.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-168",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "이야기를 나누다"
+      ],
+      "term": "이야기를 나누다",
+      "meaning": "to talk; to share a conversation",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "식사하면서 서로 이야기를 나눴어요.",
+      "exampleEn": "We talked with one another over the meal.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-169",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "줄어들다"
+      ],
+      "term": "줄어들다",
+      "meaning": "to decrease; to become smaller",
+      "partOfSpeech": "verb",
+      "exampleKo": "편하게 이야기하면 어색함이 줄어들어요.",
+      "exampleEn": "Talking comfortably reduces the awkwardness.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-170",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "직장 상사"
+      ],
+      "term": "직장 상사",
+      "meaning": "supervisor at work; workplace superior",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "직장 상사에게 술을 따를 때 예의를 지켜요.",
+      "exampleEn": "Observe proper manners when pouring a drink for a workplace superior.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-171",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "행동하다"
+      ],
+      "term": "행동하다",
+      "meaning": "to act; to behave",
+      "partOfSpeech": "verb",
+      "exampleKo": "상대방을 존중하며 행동해야 해요.",
+      "exampleEn": "You should behave with respect for the other person.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-172",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "고개"
+      ],
+      "term": "고개",
+      "meaning": "head; the head and neck area",
+      "partOfSpeech": "noun",
+      "exampleKo": "술을 마실 때 고개를 살짝 돌렸어요.",
+      "exampleEn": "I turned my head slightly while taking a drink.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0885"
+      ]
+    },
+    {
+      "id": "kitty-20260729-173",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "살짝"
+      ],
+      "term": "살짝",
+      "meaning": "slightly; gently; briefly",
+      "partOfSpeech": "adverb",
+      "exampleKo": "고개를 살짝 옆으로 돌렸어요.",
+      "exampleEn": "I turned my head slightly to the side.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-174",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "돌리다"
+      ],
+      "term": "돌리다",
+      "meaning": "to turn something; to rotate",
+      "partOfSpeech": "verb",
+      "exampleKo": "상사 앞에서 술을 마실 때 고개를 옆으로 돌려요.",
+      "exampleEn": "When drinking in front of a superior, people turn their head to the side.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0767"
+      ]
+    },
+    {
+      "id": "kitty-20260729-175",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "상대방"
+      ],
+      "term": "상대방",
+      "meaning": "the other person; the person one is dealing with",
+      "partOfSpeech": "noun",
+      "exampleKo": "상대방이 술을 마시고 싶지 않으면 그 선택을 존중해야 해요.",
+      "exampleEn": "If the other person does not want to drink, you should respect their choice.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-176",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "존중하다"
+      ],
+      "term": "존중하다",
+      "meaning": "to respect",
+      "partOfSpeech": "verb",
+      "exampleKo": "술자리에서도 상대방의 선택을 존중해야 해요.",
+      "exampleEn": "Even at a drinking gathering, you should respect the other person's choice.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-177",
+      "groups": [
+        "reading_21"
+      ],
+      "rawInputs": [
+        "분명하다"
+      ],
+      "term": "분명하다",
+      "meaning": "to be clear; to be definite",
+      "partOfSpeech": "adjective",
+      "exampleKo": "마시고 싶지 않다는 뜻을 분명하게 말했어요.",
+      "exampleEn": "I clearly said that I did not want to drink.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1178"
+      ]
+    },
+    {
+      "id": "kitty-20260729-178",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "의무"
+      ],
+      "term": "의무",
+      "meaning": "duty; obligation",
+      "partOfSpeech": "noun",
+      "exampleKo": "회식 참석이 의무는 아니에요.",
+      "exampleEn": "Attending a company dinner is not an obligation.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-179",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "고깃집"
+      ],
+      "term": "고깃집",
+      "meaning": "Korean barbecue restaurant; meat restaurant",
+      "partOfSpeech": "noun",
+      "exampleKo": "회식을 고깃집에서 했어요.",
+      "exampleEn": "We had the company dinner at a Korean barbecue restaurant.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-180",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "횟집"
+      ],
+      "term": "횟집",
+      "meaning": "raw fish restaurant",
+      "partOfSpeech": "noun",
+      "exampleKo": "팀 회식 장소로 횟집을 정했어요.",
+      "exampleEn": "We chose a raw fish restaurant for the team dinner.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-181",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "회식 자리"
+      ],
+      "term": "회식 자리",
+      "meaning": "company dinner gathering; work social gathering",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "회식 자리에서 동료들과 이야기를 나눴어요.",
+      "exampleEn": "I talked with coworkers at the company dinner.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-182",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "직장 생활"
+      ],
+      "term": "직장 생활",
+      "meaning": "working life; life in the workplace",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "회식은 오랫동안 직장 생활의 한 부분이었어요.",
+      "exampleEn": "Company dinners were long a part of working life.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-183",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "부분"
+      ],
+      "term": "부분",
+      "meaning": "part; portion; aspect",
+      "partOfSpeech": "noun",
+      "exampleKo": "회식은 직장 생활의 한 부분으로 여겨졌어요.",
+      "exampleEn": "Company dinners were regarded as one part of working life.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1272"
+      ]
+    },
+    {
+      "id": "kitty-20260729-184",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "여겨지다"
+      ],
+      "term": "여겨지다",
+      "meaning": "to be regarded as; to be considered",
+      "partOfSpeech": "verb",
+      "exampleKo": "회식이 친해지는 기회로 여겨지기도 해요.",
+      "exampleEn": "A company dinner is sometimes regarded as a chance to become closer.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-185",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "강요하다"
+      ],
+      "term": "강요하다",
+      "meaning": "to force; to pressure someone",
+      "partOfSpeech": "verb",
+      "exampleKo": "회식 참석이나 음주를 강요하면 안 돼요.",
+      "exampleEn": "You should not force anyone to attend a company dinner or drink alcohol.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-186",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "변화하다"
+      ],
+      "term": "변화하다",
+      "meaning": "to change; to transform",
+      "partOfSpeech": "verb",
+      "exampleKo": "직장의 회식 문화가 변화하고 있어요.",
+      "exampleEn": "Workplace dinner culture is changing.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-187",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "말투"
+      ],
+      "term": "말투",
+      "meaning": "way of speaking; tone of speech",
+      "partOfSpeech": "noun",
+      "exampleKo": "직장에서는 상황에 따라 말투가 달라져요.",
+      "exampleEn": "At work, the way people speak changes depending on the situation.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-188",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "호칭"
+      ],
+      "term": "호칭",
+      "meaning": "form of address; title used to address someone",
+      "partOfSpeech": "noun",
+      "exampleKo": "직장에서는 알맞은 호칭을 사용해야 해요.",
+      "exampleEn": "At work, you should use an appropriate form of address.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-189",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "직급"
+      ],
+      "term": "직급",
+      "meaning": "job rank; position level",
+      "partOfSpeech": "noun",
+      "exampleKo": "이름 뒤에 직급을 붙여서 불러요.",
+      "exampleEn": "People address someone by adding the job rank after the name.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-190",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "부이다"
+      ],
+      "term": "직급을 붙이다",
+      "meaning": "to add a job title to a person's name when addressing them",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "직장에서는 이름보다 직급을 붙여서 불러요.",
+      "exampleEn": "At work, people usually address someone by adding their job title rather than using only their name.",
+      "note": "The reported form 부이다 was normalized from the source sentence. This job-title expression is kept distinct from physical senses of 붙이다.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-191",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "대리님"
+      ],
+      "term": "대리님",
+      "meaning": "Assistant Manager, used as a respectful form of address",
+      "partOfSpeech": "title",
+      "exampleKo": "대리님, 이 자료를 확인해 주세요.",
+      "exampleEn": "Assistant Manager, please check this document.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-192",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "과장님"
+      ],
+      "term": "과장님",
+      "meaning": "Manager, used as a respectful form of address",
+      "partOfSpeech": "title",
+      "exampleKo": "과장님께 의견을 말씀드렸어요.",
+      "exampleEn": "I shared my opinion with the manager.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-193",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "의견"
+      ],
+      "term": "의견",
+      "meaning": "opinion; view",
+      "partOfSpeech": "noun",
+      "exampleKo": "회의에서 자신의 의견을 말했어요.",
+      "exampleEn": "I expressed my opinion at the meeting.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-194",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "살피"
+      ],
+      "term": "살피다",
+      "meaning": "to examine; to observe carefully; to consider",
+      "partOfSpeech": "verb",
+      "exampleKo": "말하기 전에 회의 분위기를 살폈어요.",
+      "exampleEn": "I observed the atmosphere of the meeting before speaking.",
+      "note": "Normalized from the reported form 살피 using the supplied source phrase 분위기를 살피는 능력.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-195",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "직접적"
+      ],
+      "term": "직접적",
+      "meaning": "direct; explicit",
+      "partOfSpeech": "noun / modifier",
+      "exampleKo": "너무 직접적인 말투는 피하는 경우가 있어요.",
+      "exampleEn": "People sometimes avoid an overly direct way of speaking.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-196",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "세대"
+      ],
+      "term": "세대",
+      "meaning": "generation",
+      "partOfSpeech": "noun",
+      "exampleKo": "세대에 따라 선호하는 말투가 다를 수 있어요.",
+      "exampleEn": "Preferred ways of speaking may differ by generation.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-197",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "수평적인"
+      ],
+      "term": "수평적인",
+      "meaning": "horizontal; non-hierarchical; egalitarian",
+      "partOfSpeech": "modifier",
+      "exampleKo": "수평적인 조직에서는 이름을 편하게 부르기도 해요.",
+      "exampleEn": "In a non-hierarchical organization, people may address one another more casually by name.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-198",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "선호하다"
+      ],
+      "term": "선호하다",
+      "meaning": "to prefer",
+      "partOfSpeech": "verb",
+      "exampleKo": "일부 회사는 수평적인 문화를 선호해요.",
+      "exampleEn": "Some companies prefer a non-hierarchical culture.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-199",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "일부"
+      ],
+      "term": "일부",
+      "meaning": "some; part; a portion",
+      "partOfSpeech": "noun / determiner",
+      "exampleKo": "일부 회사에서는 영어 이름을 사용해요.",
+      "exampleEn": "Some companies use English names.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1273"
+      ]
+    },
+    {
+      "id": "kitty-20260729-200",
+      "groups": [
+        "reading_23"
+      ],
+      "rawInputs": [
+        "관찰하다"
+      ],
+      "term": "관찰하다",
+      "meaning": "to observe; to watch carefully",
+      "partOfSpeech": "verb",
+      "exampleKo": "동료들이 서로 어떻게 부르는지 관찰했어요.",
+      "exampleEn": "I observed how coworkers addressed one another.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-201",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "동아리"
+      ],
+      "term": "동아리",
+      "meaning": "club; student organization",
+      "partOfSpeech": "noun",
+      "exampleKo": "관심 있는 대학 동아리에 가입했어요.",
+      "exampleEn": "I joined a university club that interested me.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-202",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "과제"
+      ],
+      "term": "과제",
+      "meaning": "assignment; task",
+      "partOfSpeech": "noun",
+      "exampleKo": "수업이 끝난 뒤 과제를 했어요.",
+      "exampleEn": "I did the assignment after class.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-203",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "취업"
+      ],
+      "term": "취업",
+      "meaning": "employment; getting a job",
+      "partOfSpeech": "noun",
+      "exampleKo": "졸업하기 전에 취업을 준비해요.",
+      "exampleEn": "Students prepare to get a job before graduating.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-204",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "지유"
+      ],
+      "term": "자유 시간",
+      "meaning": "free time",
+      "partOfSpeech": "noun phrase",
+      "exampleKo": "대학생은 자유 시간이 많아 보이지만 실제로는 바쁠 수 있어요.",
+      "exampleEn": "University students may seem to have a lot of free time, but they can actually be busy.",
+      "note": "The reported spelling 지유 was normalized to the source phrase 자유 시간.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-205",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "실제로"
+      ],
+      "term": "실제로",
+      "meaning": "actually; in reality",
+      "partOfSpeech": "adverb",
+      "exampleKo": "자유 시간이 많아 보이지만 실제로는 바쁠 수 있어요.",
+      "exampleEn": "They may seem to have a lot of free time, but in reality they can be busy.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-206",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "관리하다"
+      ],
+      "term": "관리하다",
+      "meaning": "to manage; to take care of",
+      "partOfSpeech": "verb",
+      "exampleKo": "수업과 과제 일정을 잘 관리해야 해요.",
+      "exampleEn": "You should manage your class and assignment schedule well.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-207",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "출석"
+      ],
+      "term": "출석",
+      "meaning": "attendance",
+      "partOfSpeech": "noun",
+      "exampleKo": "수업 출석이 성적에 포함돼요.",
+      "exampleEn": "Class attendance is included in the grade.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-208",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "발표"
+      ],
+      "term": "발표",
+      "meaning": "presentation; announcement",
+      "partOfSpeech": "noun",
+      "exampleKo": "수업에서 팀 발표를 준비했어요.",
+      "exampleEn": "We prepared a team presentation for class.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-209",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "팀플"
+      ],
+      "term": "팀플",
+      "meaning": "team project; group assignment",
+      "partOfSpeech": "noun",
+      "exampleKo": "팀플을 하려면 역할을 나눠야 해요.",
+      "exampleEn": "For a team project, the roles need to be divided.",
+      "note": "팀플 is an informal shortened form of 팀 프로젝트 or 팀 플레이 used for a group assignment.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-210",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "챙기다"
+      ],
+      "term": "챙기다",
+      "meaning": "to take care of; to make sure not to miss; to pack",
+      "partOfSpeech": "verb",
+      "exampleKo": "출석과 과제 마감일을 꼼꼼히 챙겨요.",
+      "exampleEn": "Keep careful track of attendance and assignment deadlines.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-211",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "보고서"
+      ],
+      "term": "보고서",
+      "meaning": "report; written report",
+      "partOfSpeech": "noun",
+      "exampleKo": "조사한 내용을 보고서로 제출했어요.",
+      "exampleEn": "I submitted the research findings as a report.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-212",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "활동"
+      ],
+      "term": "활동",
+      "meaning": "activity",
+      "partOfSpeech": "noun",
+      "exampleKo": "수업 외에도 다양한 동아리 활동을 해요.",
+      "exampleEn": "Students do various club activities outside class as well.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-213",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "축제"
+      ],
+      "term": "축제",
+      "meaning": "festival",
+      "partOfSpeech": "noun",
+      "exampleKo": "학교 축제 기간에 행사가 많이 열려요.",
+      "exampleEn": "Many events are held during the school festival.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-214",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "주점"
+      ],
+      "term": "주점",
+      "meaning": "bar; drinking establishment; festival pub",
+      "partOfSpeech": "noun",
+      "exampleKo": "축제 때 학생들이 주점을 운영하기도 해요.",
+      "exampleEn": "During a festival, students sometimes run a pub booth.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-215",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "기간"
+      ],
+      "term": "기간",
+      "meaning": "period; duration",
+      "partOfSpeech": "noun",
+      "exampleKo": "축제 기간에는 학교가 매우 붐벼요.",
+      "exampleEn": "The campus is very crowded during the festival period.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0636"
+      ]
+    },
+    {
+      "id": "kitty-20260729-216",
+      "groups": [
+        "reading_24"
+      ],
+      "rawInputs": [
+        "인간관계"
+      ],
+      "term": "인간관계",
+      "meaning": "interpersonal relationships; human relations",
+      "partOfSpeech": "noun",
+      "exampleKo": "대학 생활에서는 인간관계도 중요해요.",
+      "exampleEn": "Interpersonal relationships are also important in university life.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-217",
+      "groups": [
+        "reading_8"
+      ],
+      "rawInputs": [
+        "-기도 해요"
+      ],
+      "term": "-기도 하다",
+      "meaning": "also do; sometimes do; marks an additional or occasional action or state",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "아파트 단지에는 놀이터가 있기도 해요.",
+      "exampleEn": "Some apartment complexes also have playgrounds.",
+      "note": "Attach -기도 하다 to a verb or adjective stem to add another case or say that something sometimes happens.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-218",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "-려면"
+      ],
+      "term": "-(으)려면",
+      "meaning": "if one intends to; if one wants to; in order to",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "분리수거를 하려면 쓰레기를 종류별로 나눠야 해요.",
+      "exampleEn": "To sort recyclables, you need to separate the waste by type.",
+      "note": "Use -려면 after a vowel or ㄹ and -으려면 after most consonants.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-219",
+      "groups": [
+        "reading_11"
+      ],
+      "rawInputs": [
+        "음식물 쓰레기는 일반 쓰레기와 다르게 버려야 해요. (왜 쓰레기는이고 쓰레기가 아닌가요?)"
+      ],
+      "term": "은/는 vs 이/가 in an explicit comparison",
+      "meaning": "은/는 marks 음식물 쓰레기 as the contrastive topic against 일반 쓰레기 in this explicit comparison. 이/가 can mark it as the focused subject in another context, but it does not express the same contrast as clearly.",
+      "partOfSpeech": "particle contrast",
+      "exampleKo": "음식물 쓰레기는 일반 쓰레기와 다르게 버려야 해요.",
+      "exampleEn": "Food waste must be disposed of differently from general waste.",
+      "note": "는 is natural here because 음식물 쓰레기 is explicitly contrasted with 일반 쓰레기. 가 would instead place focus on identifying food waste as the subject.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-220",
+      "groups": [
+        "reading_12"
+      ],
+      "rawInputs": [
+        "-한다면"
+      ],
+      "term": "-ㄴ/는다면",
+      "meaning": "if or supposing that; sets up a deliberate or hypothetical assumption and is more marked than neutral -(으)면",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "한국에서 요리를 자주 한다면 음식물 쓰레기 처리 방법을 꼭 알아야 해요.",
+      "exampleEn": "If you cook often in Korea, you need to know how to dispose of food waste.",
+      "note": "Action verbs use -ㄴ다면 after a vowel or ㄹ and -는다면 after another consonant. Adjectives use -다면, and nouns use (이)라면.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-221",
+      "groups": [
+        "reading_16"
+      ],
+      "rawInputs": [
+        "-이라면"
+      ],
+      "term": "N(이)라면",
+      "meaning": "if it is N; if someone or something is N; supposes a noun identity or condition, often with a more hypothetical or contrastive feel than N이면",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "응급 상황이라면 바로 병원에 가세요.",
+      "exampleEn": "If it is an emergency, go to the hospital immediately.",
+      "note": "Use 이라면 after a consonant and 라면 after a vowel.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-222",
+      "groups": [
+        "writing_8"
+      ],
+      "rawInputs": [
+        "-이라"
+      ],
+      "term": "N(이)라(서)",
+      "meaning": "because it is N or because someone or something is N; gives a noun-based reason or background",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "처음 가는 곳이라 조금 걱정됐어요.",
+      "exampleEn": "I was a little worried because it was a place I was visiting for the first time.",
+      "note": "Use 이라(서) after a consonant and 라(서) after a vowel. 서 is often omitted when the reason-result relationship is clear, but not every N(이)라 form is causal.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-223",
+      "groups": [
+        "writing_9"
+      ],
+      "rawInputs": [
+        "-하다 보니"
+      ],
+      "term": "-다 보니",
+      "meaning": "as one keeps doing; after doing and then realizing or reaching a result",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "조금씩 먹다 보니 결국 다 먹었어요.",
+      "exampleEn": "As I kept eating little by little, I eventually ate it all.",
+      "note": "The pattern links a continuing or repeated action with a later realization or result.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-224",
+      "groups": [
+        "writing_9"
+      ],
+      "rawInputs": [
+        "-시키기로 했어요"
+      ],
+      "term": "음식을 시키기로 하다",
+      "meaning": "to decide to order food",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "우리는 닭갈비 2인분을 시키기로 했어요.",
+      "exampleEn": "We decided to order two portions of spicy stir-fried chicken.",
+      "note": "Here 시키다 means to order food. The broader causative meaning belongs to a separate context.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260729-225",
+      "groups": [
+        "reading_22"
+      ],
+      "rawInputs": [
+        "-(았/었)던"
+      ],
+      "term": "-(았/었)던",
+      "meaning": "modifies a noun while recalling a completed past action or state; context may imply that it is no longer current. Compare -던, which often focuses on an ongoing or repeated past situation.",
+      "partOfSpeech": "grammar pattern",
+      "exampleKo": "작년에 다녔던 회사는 회식이 많았어요.",
+      "exampleEn": "The company I worked at last year had many company dinners.",
+      "note": "The context decides whether the past situation is still true. Do not treat no-longer-current as an absolute rule.",
+      "mergeHint": "new"
+    }
+  ]
+}
