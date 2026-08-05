@@ -138,6 +138,11 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 27,
       "title": "Reading 7-24 Review",
       "focus": "learner-reported vocabulary, contextual expressions, and grammar questions"
+    },
+    {
+      "chapter": 28,
+      "title": "Reading 25-30 and Writing 10-12 Review",
+      "focus": "learner-reported vocabulary in academy, holiday, kimjang, market, Hangang, hiking, housework, and morning-routine contexts"
     }
   ],
   "cards": [
@@ -1467,17 +1472,27 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 6,
       "term": "건조하다",
       "rawTerm": "건조하다",
-      "meaning": "To be dry",
+      "meaning": "to be dry; to be arid",
       "partOfSpeech": "adjective",
-      "exampleKo": "비가 오지 않아서 건조해요.",
-      "exampleEn": "It's dry because it doesn't rain.",
+      "exampleKo": "겨울에는 공기가 건조해서 로션을 발라야 해요.",
+      "exampleEn": "In winter, the air is dry, so I need to apply lotion.",
       "source": "curated_korean_vocab_review_early_chapters",
-      "trackingAction": "diagnostic_check_only_no_learned_event_written",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 17272,
       "centralEnglish": "to be dry (climate)",
       "centralTopikLevel": null,
       "krdictHeadword": "건조하다",
-      "flyLevel": "L4"
+      "flyLevel": "L4",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "건조하다",
+          "group": "writing_12"
+        }
+      ]
     },
     {
       "id": "습도가_높다",
@@ -7392,12 +7407,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 20,
       "term": "깨다",
       "rawTerm": "깨다",
-      "meaning": "To wake up",
+      "meaning": "to wake up; to become awake",
       "partOfSpeech": "verb",
-      "exampleKo": "잠에서 깨면 세수해요.",
-      "exampleEn": "",
+      "exampleKo": "아침에 머리를 감으면 잠이 깨요.",
+      "exampleEn": "Washing my hair in the morning helps me wake up.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 787,
       "centralEnglish": "To wake up",
       "centralTopikLevel": 2,
@@ -7409,7 +7424,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0601-0750",
       "diagnostic1500SheetRow": 135,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "깨다",
+          "group": "writing_12"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0735",
@@ -7908,12 +7931,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 21,
       "term": "닦다",
       "rawTerm": "닦다",
-      "meaning": "To wipe / To polish",
+      "meaning": "to wipe; to clean; to brush",
       "partOfSpeech": "verb",
-      "exampleKo": "닦으면 깨끗해요.",
-      "exampleEn": "",
+      "exampleKo": "수건으로 머리의 물기를 닦아요.",
+      "exampleEn": "I wipe the water from my hair with a towel.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 813,
       "centralEnglish": "To wipe / To polish",
       "centralTopikLevel": 2,
@@ -7925,7 +7948,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0751-0900",
       "diagnostic1500SheetRow": 11,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "닦다",
+          "group": "writing_12"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0761",
@@ -8591,12 +8622,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 21,
       "term": "변하다",
       "rawTerm": "변하다",
-      "meaning": "To change",
+      "meaning": "to change",
       "partOfSpeech": "verb",
-      "exampleKo": "변하면 달라요.",
-      "exampleEn": "",
+      "exampleKo": "시간이 지나면 김치의 맛이 조금씩 변해요.",
+      "exampleEn": "The taste of kimchi changes little by little over time.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 845,
       "centralEnglish": "To change",
       "centralTopikLevel": 2,
@@ -8608,7 +8639,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0751-0900",
       "diagnostic1500SheetRow": 43,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "변하다",
+          "group": "reading_27"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0794",
@@ -9857,12 +9896,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 21,
       "term": "틀다",
       "rawTerm": "틀다",
-      "meaning": "To turn on (TV/water)",
+      "meaning": "to turn on or run; to play music or media",
       "partOfSpeech": "verb",
-      "exampleKo": "틀면 작동해요.",
-      "exampleEn": "",
+      "exampleKo": "산에서 큰 소리로 음악을 틀면 다른 사람에게 불편할 수 있어요.",
+      "exampleEn": "Playing music loudly in the mountains can bother other people.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 912,
       "centralEnglish": "To turn on (TV/water)",
       "centralTopikLevel": 2,
@@ -9874,7 +9913,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0751-0900",
       "diagnostic1500SheetRow": 102,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "틀다",
+          "group": "reading_30"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0852",
@@ -9907,12 +9954,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 21,
       "term": "펴다",
       "rawTerm": "펴다",
-      "meaning": "To open / To unfold",
+      "meaning": "to unfold; to spread out; to open",
       "partOfSpeech": "verb",
-      "exampleKo": "펴면 넓어요.",
-      "exampleEn": "",
+      "exampleKo": "공원 잔디에 돗자리를 펴고 앉았어요.",
+      "exampleEn": "We spread a mat on the park lawn and sat down.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 914,
       "centralEnglish": "To open / To unfold",
       "centralTopikLevel": 2,
@@ -9924,7 +9971,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0751-0900",
       "diagnostic1500SheetRow": 104,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "펴다",
+          "group": "reading_29"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0854",
@@ -10357,12 +10412,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 21,
       "term": "익다",
       "rawTerm": "익다",
-      "meaning": "To ripen",
+      "meaning": "to ripen; to ferment or become aged",
       "partOfSpeech": "verb",
-      "exampleKo": "익으면 맛있어요.",
-      "exampleEn": "",
+      "exampleKo": "김치가 오래 익으면 찌개에 넣기 좋아요.",
+      "exampleEn": "When kimchi has fermented for a long time, it is good for stew.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 933,
       "centralEnglish": "To ripen",
       "centralTopikLevel": 2,
@@ -10374,7 +10429,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0751-0900",
       "diagnostic1500SheetRow": 123,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "익다",
+          "group": "reading_27"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0873",
@@ -10565,12 +10628,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 21,
       "term": "마치다",
       "rawTerm": "마치다",
-      "meaning": "To finish / To end",
+      "meaning": "to finish; to complete",
       "partOfSpeech": "verb",
-      "exampleKo": "마치면 집에 가요.",
-      "exampleEn": "",
+      "exampleKo": "아침 식사를 마친 후에 가방을 챙겨요.",
+      "exampleEn": "After finishing breakfast, I pack my bag.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 943,
       "centralEnglish": "To finish / To end",
       "centralTopikLevel": 2,
@@ -10582,7 +10645,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0751-0900",
       "diagnostic1500SheetRow": 133,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "마치다",
+          "group": "writing_12"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0883",
@@ -11398,12 +11469,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 22,
       "term": "젊다",
       "rawTerm": "젊다",
-      "meaning": "Young",
+      "meaning": "to be young",
       "partOfSpeech": "adjective",
-      "exampleKo": "젊으면 열심히 하세요.",
-      "exampleEn": "",
+      "exampleKo": "요즘은 젊은 사람들도 전통시장을 많이 찾아요.",
+      "exampleEn": "These days, young people also visit traditional markets often.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 990,
       "centralEnglish": "Young",
       "centralTopikLevel": 2,
@@ -11415,7 +11486,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "0901-1050",
       "diagnostic1500SheetRow": 27,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "젊다",
+          "group": "reading_28"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-0928",
@@ -15542,12 +15621,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 23,
       "term": "깊다",
       "rawTerm": "깊다",
-      "meaning": "Deep",
+      "meaning": "to be deep; to be close or strong in degree",
       "partOfSpeech": "adjective",
-      "exampleKo": "깊으면 조심하세요.",
-      "exampleEn": "",
+      "exampleKo": "한국의 학원 문화는 교육열과 관련이 깊어요.",
+      "exampleEn": "Academy culture in Korea is closely related to enthusiasm for education.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1233,
       "centralEnglish": "Deep",
       "centralTopikLevel": 2,
@@ -15559,7 +15638,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1051-1200",
       "diagnostic1500SheetRow": 114,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "깊다",
+          "group": "reading_25"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1164",
@@ -15900,12 +15987,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 23,
       "term": "신선하다",
       "rawTerm": "신선하다",
-      "meaning": "Fresh",
+      "meaning": "to be fresh",
       "partOfSpeech": "adjective",
-      "exampleKo": "신선하면 맛있어요.",
-      "exampleEn": "",
+      "exampleKo": "신선한 채소로 김치를 담가요.",
+      "exampleEn": "We make kimchi with fresh vegetables.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1252,
       "centralEnglish": "Fresh",
       "centralTopikLevel": 2,
@@ -15917,7 +16004,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1051-1200",
       "diagnostic1500SheetRow": 132,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "신선하다",
+          "group": "reading_27"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1182",
@@ -16798,12 +16893,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 24,
       "term": "그대로",
       "rawTerm": "그대로",
-      "meaning": "Just as it is",
+      "meaning": "as it is; unchanged; just like that",
       "partOfSpeech": "adverb",
-      "exampleKo": "그대로 두면 괜찮아요.",
-      "exampleEn": "",
+      "exampleKo": "책상 위의 영수증을 그대로 두면 공부하기가 어려워요.",
+      "exampleEn": "If you leave receipts on the desk as they are, it is hard to study.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1299,
       "centralEnglish": "Just as it is",
       "centralTopikLevel": 2,
@@ -16815,7 +16910,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1201-1350",
       "diagnostic1500SheetRow": 28,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "그대로",
+          "group": "writing_11"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1232",
@@ -17703,12 +17806,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 24,
       "term": "성적",
       "rawTerm": "성적",
-      "meaning": "Grade / Academic result",
+      "meaning": "grade; academic result",
       "partOfSpeech": "noun",
-      "exampleKo": "성적이 좋으면 기뻐요.",
-      "exampleEn": "",
+      "exampleKo": "부모님들은 자녀가 좋은 성적을 받기를 바라요.",
+      "exampleEn": "Parents hope their children get good grades.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1358,
       "centralEnglish": "Grade / Academic result",
       "centralTopikLevel": 2,
@@ -17720,7 +17823,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1201-1350",
       "diagnostic1500SheetRow": 84,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "성적",
+          "group": "reading_25"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1285",
@@ -18136,12 +18247,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 24,
       "term": "귀찮다",
       "rawTerm": "귀찮다",
-      "meaning": "Annoying / Troublesome",
+      "meaning": "to be bothersome; to be troublesome",
       "partOfSpeech": "adjective",
-      "exampleKo": "귀찮으면 안 해도 돼요.",
-      "exampleEn": "",
+      "exampleKo": "집안일은 귀찮지만 끝내고 나면 마음이 편해요.",
+      "exampleEn": "Housework is bothersome, but I feel at ease after finishing it.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1383,
       "centralEnglish": "Annoying / Troublesome",
       "centralTopikLevel": 2,
@@ -18153,7 +18264,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1201-1350",
       "diagnostic1500SheetRow": 109,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "귀찮다",
+          "group": "writing_11"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1309",
@@ -18912,8 +19031,8 @@ window.VOCAB_REVIEW_DATA = {
       "rawTerm": "바라다",
       "meaning": "to hope; to wish",
       "partOfSpeech": "verb",
-      "exampleKo": "좋은 기회가 오기를 바라요.",
-      "exampleEn": "I hope a good opportunity comes.",
+      "exampleKo": "부모님은 자녀가 건강하고 행복하기를 바라요.",
+      "exampleEn": "Parents hope their children are healthy and happy.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
       "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1435,
@@ -18934,6 +19053,12 @@ window.VOCAB_REVIEW_DATA = {
           "reportedDate": "2026-07-22",
           "rawInput": "바라다",
           "group": "writing_5"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "바라다",
+          "group": "reading_25"
         }
       ]
     },
@@ -19043,12 +19168,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "배추",
       "rawTerm": "배추",
-      "meaning": "Cabbage (Napa)",
+      "meaning": "napa cabbage",
       "partOfSpeech": "noun",
-      "exampleKo": "배추가 있으면 김치를 담가요.",
-      "exampleEn": "",
+      "exampleKo": "김장을 하려고 배추를 소금물에 절여요.",
+      "exampleEn": "To make kimjang, people salt napa cabbage in salt water.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1459,
       "centralEnglish": "Cabbage (Napa)",
       "centralTopikLevel": 2,
@@ -19060,7 +19185,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 35,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "배추",
+          "group": "reading_27"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1387",
@@ -19307,12 +19440,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "채소",
       "rawTerm": "채소",
-      "meaning": "Vegetables",
+      "meaning": "vegetable; vegetables",
       "partOfSpeech": "noun",
-      "exampleKo": "채소가 있으면 샐러드를 만들어요.",
-      "exampleEn": "",
+      "exampleKo": "김장에는 신선한 채소와 양념이 필요해요.",
+      "exampleEn": "Fresh vegetables and seasoning are needed for kimjang.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1485,
       "centralEnglish": "Vegetables",
       "centralTopikLevel": 2,
@@ -19324,7 +19457,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 61,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "채소",
+          "group": "reading_27"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1415",
@@ -20015,12 +20156,12 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 25,
       "term": "자연",
       "rawTerm": "자연",
-      "meaning": "Nature",
+      "meaning": "nature",
       "partOfSpeech": "noun",
-      "exampleKo": "자연에 가면 공기가 좋아요.",
-      "exampleEn": "",
+      "exampleKo": "등산을 하면 가까운 곳에서 자연을 즐길 수 있어요.",
+      "exampleEn": "Hiking lets you enjoy nature close by.",
       "source": "central_vocab_diagnostic_1500_v2_unchecked_2026_07_09",
-      "trackingAction": "sheet_unchecked_default_unknown_local_review",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "centralVocabId": 1548,
       "centralEnglish": "Nature",
       "centralTopikLevel": 2,
@@ -20032,7 +20173,15 @@ window.VOCAB_REVIEW_DATA = {
       "diagnostic1500Sheet": "1351-1500",
       "diagnostic1500SheetRow": 121,
       "studentReportedStatus": "unknown",
-      "defaultStatus": "unknown"
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "자연",
+          "group": "reading_30"
+        }
+      ]
     },
     {
       "id": "diagnostic-1500-1471",
@@ -21552,10 +21701,10 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 26,
       "term": "관련",
       "rawTerm": "관련",
-      "meaning": "relation; connection; being related",
+      "meaning": "relation; connection; relevance",
       "partOfSpeech": "noun",
-      "exampleKo": "건강보험 관련 정보를 확인했어요.",
-      "exampleEn": "I checked information related to health insurance.",
+      "exampleKo": "한국의 학원 문화는 교육열과 관련이 깊어요.",
+      "exampleEn": "Academy culture in Korea is closely related to enthusiasm for education.",
       "source": "student_unknown_words_2026_07_22",
       "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "studentReportedStatus": "unknown",
@@ -21572,6 +21721,12 @@ window.VOCAB_REVIEW_DATA = {
           "reportedDate": "2026-07-29",
           "rawInput": "관련",
           "group": "reading_16"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "관련",
+          "group": "reading_25"
         }
       ],
       "note": "This is new reading_16 evidence for a card already integrated on 2026-07-22."
@@ -22029,8 +22184,8 @@ window.VOCAB_REVIEW_DATA = {
       "rawTerm": "배려하다",
       "meaning": "to be considerate of; to show consideration for",
       "partOfSpeech": "verb",
-      "exampleKo": "늦은 시간에는 이웃을 배려해야 해요.",
-      "exampleEn": "At a late hour, you should be considerate of your neighbors.",
+      "exampleKo": "좁은 등산로에서는 다른 사람을 배려해야 해요.",
+      "exampleEn": "On a narrow hiking trail, you should be considerate of others.",
       "source": "student_unknown_words_2026_07_29",
       "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "studentReportedStatus": "unknown",
@@ -22041,6 +22196,12 @@ window.VOCAB_REVIEW_DATA = {
           "reportedDate": "2026-07-29",
           "rawInput": "배려하다",
           "group": "reading_8"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "배려하다",
+          "group": "reading_30"
         }
       ]
     },
@@ -22121,8 +22282,8 @@ window.VOCAB_REVIEW_DATA = {
       "rawTerm": "정해지다",
       "meaning": "to be decided; to be set",
       "partOfSpeech": "verb",
-      "exampleKo": "분리수거 날짜가 정해져 있어요.",
-      "exampleEn": "The recycling date is set.",
+      "exampleKo": "수업 시간이 정해져 있어서 공부 습관을 만들기 좋아요.",
+      "exampleEn": "Because the class time is set, it is easy to build a study habit.",
       "source": "student_unknown_words_2026_07_29",
       "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "studentReportedStatus": "unknown",
@@ -22133,6 +22294,12 @@ window.VOCAB_REVIEW_DATA = {
           "reportedDate": "2026-07-29",
           "rawInput": "정해지다",
           "group": "reading_8"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "정해지다",
+          "group": "reading_25"
         }
       ]
     },
@@ -22927,8 +23094,8 @@ window.VOCAB_REVIEW_DATA = {
       "rawTerm": "장점",
       "meaning": "advantage; strong point",
       "partOfSpeech": "noun",
-      "exampleKo": "기차의 장점은 이동이 편하다는 거예요.",
-      "exampleEn": "An advantage of the train is that travel is convenient.",
+      "exampleKo": "학원은 선생님께 바로 질문할 수 있다는 장점이 있어요.",
+      "exampleEn": "An advantage of an academy is that you can ask the teacher questions right away.",
       "source": "student_unknown_words_2026_07_29",
       "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "studentReportedStatus": "unknown",
@@ -22939,6 +23106,12 @@ window.VOCAB_REVIEW_DATA = {
           "reportedDate": "2026-07-29",
           "rawInput": "장점",
           "group": "writing_7"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "장점",
+          "group": "reading_25"
         }
       ]
     },
@@ -23270,10 +23443,10 @@ window.VOCAB_REVIEW_DATA = {
       "chapter": 27,
       "term": "물기",
       "rawTerm": "물기",
-      "meaning": "moisture; liquid on a surface or in food",
+      "meaning": "moisture; water on a surface",
       "partOfSpeech": "noun",
-      "exampleKo": "음식물 쓰레기의 물기를 빼고 버려요.",
-      "exampleEn": "Drain the moisture from food waste before disposing of it.",
+      "exampleKo": "머리를 감은 후 수건으로 물기를 닦아요.",
+      "exampleEn": "After washing my hair, I wipe off the moisture with a towel.",
       "source": "student_unknown_words_2026_07_29",
       "trackingAction": "student_reported_unknown_local_review_no_learned_event",
       "studentReportedStatus": "unknown",
@@ -23284,6 +23457,12 @@ window.VOCAB_REVIEW_DATA = {
           "reportedDate": "2026-07-29",
           "rawInput": "물기",
           "group": "reading_12"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "물기",
+          "group": "writing_12"
         }
       ]
     },
@@ -26162,6 +26341,1012 @@ window.VOCAB_REVIEW_DATA = {
           "group": "reading_22"
         }
       ]
+    },
+    {
+      "id": "kitty-20260805-001",
+      "index": 1098,
+      "chapter": 28,
+      "term": "자격증",
+      "rawTerm": "자격증",
+      "meaning": "certificate; professional qualification",
+      "partOfSpeech": "noun",
+      "exampleKo": "성인도 자격증을 따기 위해 학원에 다녀요.",
+      "exampleEn": "Adults also attend academies to earn professional qualifications.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "자격증",
+          "group": "reading_25"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-004",
+      "index": 1099,
+      "chapter": 28,
+      "term": "교육열",
+      "rawTerm": "교육열",
+      "meaning": "enthusiasm for education; strong educational drive",
+      "partOfSpeech": "noun",
+      "exampleKo": "한국의 학원 문화는 높은 교육열과 관련이 있어요.",
+      "exampleEn": "Academy culture in Korea is connected to a strong enthusiasm for education.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "교육열",
+          "group": "reading_25"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-007",
+      "index": 1100,
+      "chapter": 28,
+      "term": "자녀",
+      "rawTerm": "자녀",
+      "meaning": "one's children; sons and daughters",
+      "partOfSpeech": "noun",
+      "exampleKo": "부모님들은 자녀가 좋은 성적을 받기를 바라요.",
+      "exampleEn": "Parents hope their children get good grades.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "자녀",
+          "group": "reading_25"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-010",
+      "index": 1101,
+      "chapter": 28,
+      "term": "흥미",
+      "rawTerm": "흥미",
+      "meaning": "interest",
+      "partOfSpeech": "noun",
+      "exampleKo": "아이의 흥미와 건강도 중요해요.",
+      "exampleEn": "A child's interests and health are also important.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "흥미",
+          "group": "reading_25"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-011",
+      "index": 1102,
+      "chapter": 28,
+      "term": "커지다",
+      "rawTerm": "커지다",
+      "meaning": "to grow; to become bigger or stronger",
+      "partOfSpeech": "verb",
+      "exampleKo": "성적보다 흥미를 중요하게 생각하는 분위기가 커지고 있어요.",
+      "exampleEn": "The trend of valuing interest over grades is growing.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "커지다",
+          "group": "reading_25"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-012",
+      "index": 1103,
+      "chapter": 28,
+      "term": "맞이하다",
+      "rawTerm": "맞이하는",
+      "meaning": "to welcome; to greet; to mark the arrival of",
+      "partOfSpeech": "verb",
+      "exampleKo": "새해를 맞이하기 위해 가족들이 모여요.",
+      "exampleEn": "Families gather to welcome the New Year.",
+      "note": "맞이하는 is an inflected form of 맞이하다.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "맞이하는",
+          "group": "reading_26"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "맞이하다",
+          "group": "writing_10"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-013",
+      "index": 1104,
+      "chapter": 28,
+      "term": "이때",
+      "rawTerm": "이때",
+      "meaning": "at this time; then",
+      "partOfSpeech": "adverb",
+      "exampleKo": "명절이 되면 가족들이 모여요. 이때 특별한 음식을 먹어요.",
+      "exampleEn": "Families gather for a holiday. At this time, they eat special food.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "이때",
+          "group": "reading_26"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "이때",
+          "group": "writing_10"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-014",
+      "index": 1105,
+      "chapter": 28,
+      "term": "친척",
+      "rawTerm": "친척",
+      "meaning": "relative",
+      "partOfSpeech": "noun",
+      "exampleKo": "명절에 고향에 가서 친척들을 만나요.",
+      "exampleEn": "During holidays, people go to their hometowns and meet relatives.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "친척",
+          "group": "reading_26"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "친척",
+          "group": "writing_10"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-015",
+      "index": 1106,
+      "chapter": 28,
+      "term": "송편",
+      "rawTerm": "송편",
+      "meaning": "songpyeon; a half-moon-shaped rice cake",
+      "partOfSpeech": "noun",
+      "exampleKo": "추석에는 가족과 함께 송편을 먹어요.",
+      "exampleEn": "At Chuseok, families eat songpyeon together.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "송편",
+          "group": "reading_26"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "송편",
+          "group": "writing_10"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-016",
+      "index": 1107,
+      "chapter": 28,
+      "term": "전을 부치다",
+      "rawTerm": "부치다",
+      "meaning": "to pan-fry jeon; to make Korean savory pancakes",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "명절에는 가족들이 함께 전을 부쳐요.",
+      "exampleEn": "During holidays, families pan-fry jeon together.",
+      "note": "Here 부치다 means to pan-fry, not to send something by mail.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "부치다",
+          "group": "reading_26"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "부치다",
+          "group": "writing_10"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-017",
+      "index": 1108,
+      "chapter": 28,
+      "term": "덕담",
+      "rawTerm": "덕담",
+      "meaning": "words of blessing; well-wishing remarks",
+      "partOfSpeech": "noun",
+      "exampleKo": "설날에는 어른들께 세배하고 덕담을 들어요.",
+      "exampleEn": "At Seollal, people bow to elders and hear words of blessing.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "덕담",
+          "group": "reading_26"
+        },
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "덕담",
+          "group": "writing_10"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-018",
+      "index": 1109,
+      "chapter": 28,
+      "term": "김장",
+      "rawTerm": "김장",
+      "meaning": "kimjang; making and storing kimchi for winter",
+      "partOfSpeech": "noun",
+      "exampleKo": "겨울이 오기 전에 가족과 함께 김장을 해요.",
+      "exampleEn": "Before winter comes, the family makes kimchi together.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "김장",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-019",
+      "index": 1110,
+      "chapter": 28,
+      "term": "담그다",
+      "rawTerm": "담그다",
+      "meaning": "to make or pickle food; to soak",
+      "partOfSpeech": "verb",
+      "exampleKo": "김장을 할 때 배추김치를 많이 담가요.",
+      "exampleEn": "When making kimjang, people make a large amount of napa cabbage kimchi.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "담그다",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-022",
+      "index": 1111,
+      "chapter": 28,
+      "term": "구하다",
+      "rawTerm": "구하다",
+      "meaning": "to obtain; to get; to find",
+      "partOfSpeech": "verb",
+      "exampleKo": "예전에는 겨울에 신선한 채소를 구하기 어려웠어요.",
+      "exampleEn": "In the past, it was hard to get fresh vegetables in winter.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "구하다",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-024",
+      "index": 1112,
+      "chapter": 28,
+      "term": "젓갈",
+      "rawTerm": "젓갈",
+      "meaning": "salted and fermented seafood",
+      "partOfSpeech": "noun",
+      "exampleKo": "김치 양념에 젓갈을 넣기도 해요.",
+      "exampleEn": "Some people add salted fermented seafood to the kimchi seasoning.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "젓갈",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-025",
+      "index": 1113,
+      "chapter": 28,
+      "term": "절이다",
+      "rawTerm": "절이다",
+      "meaning": "to salt or pickle; to soak in brine",
+      "partOfSpeech": "verb",
+      "exampleKo": "배추를 소금에 절인 다음 양념을 넣어요.",
+      "exampleEn": "Salt the napa cabbage and then add the seasoning.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "절이다",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-026",
+      "index": 1114,
+      "chapter": 28,
+      "term": "양념",
+      "rawTerm": "양념",
+      "meaning": "seasoning; sauce or marinade mixture",
+      "partOfSpeech": "noun",
+      "exampleKo": "배추 사이에 양념을 골고루 넣어요.",
+      "exampleEn": "Put the seasoning evenly between the cabbage leaves.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "양념",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-027",
+      "index": 1115,
+      "chapter": 28,
+      "term": "과정",
+      "rawTerm": "과정",
+      "meaning": "process; procedure",
+      "partOfSpeech": "noun",
+      "exampleKo": "김장을 하는 과정은 오래 걸리지만 함께하면 재미있어요.",
+      "exampleEn": "The kimjang process takes a long time, but it is fun when done together.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "과정",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-028",
+      "index": 1116,
+      "chapter": 28,
+      "term": "보관하다",
+      "rawTerm": "보관하다",
+      "meaning": "to store; to keep",
+      "partOfSpeech": "verb",
+      "exampleKo": "김치는 김치냉장고에 보관해요.",
+      "exampleEn": "Kimchi is stored in a kimchi refrigerator.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "보관하다",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-030",
+      "index": 1117,
+      "chapter": 28,
+      "term": "막",
+      "rawTerm": "막",
+      "meaning": "just; freshly; right after",
+      "partOfSpeech": "adverb",
+      "exampleKo": "막 담근 김치는 아삭하고 신선해요.",
+      "exampleEn": "Freshly made kimchi is crisp and fresh.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "막",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-032",
+      "index": 1118,
+      "chapter": 28,
+      "term": "공동체",
+      "rawTerm": "공동체",
+      "meaning": "community",
+      "partOfSpeech": "noun",
+      "exampleKo": "김장은 가족과 공동체의 기억이 담긴 문화예요.",
+      "exampleEn": "Kimjang is a culture that contains the memories of family and community.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "공동체",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-033",
+      "index": 1119,
+      "chapter": 28,
+      "term": "담기다",
+      "rawTerm": "담기다",
+      "meaning": "to be contained; to be included or embedded",
+      "partOfSpeech": "verb",
+      "exampleKo": "김장 문화에는 가족과 공동체의 기억이 담겨 있어요.",
+      "exampleEn": "Memories of family and community are embedded in kimjang culture.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "담기다",
+          "group": "reading_27"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-034",
+      "index": 1120,
+      "chapter": 28,
+      "term": "달리",
+      "rawTerm": "달리",
+      "meaning": "differently; unlike",
+      "partOfSpeech": "adverb",
+      "exampleKo": "전통시장은 마트와 달리 사장님과 짧게 이야기할 수 있어요.",
+      "exampleEn": "Unlike at a supermarket, you can have a short conversation with shop owners at a traditional market.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "달리",
+          "group": "reading_28"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-035",
+      "index": 1121,
+      "chapter": 28,
+      "term": "가득하다",
+      "rawTerm": "가득하다",
+      "meaning": "to be full; to be filled",
+      "partOfSpeech": "adjective",
+      "exampleKo": "시장은 사람들의 목소리와 음식 냄새로 가득해요.",
+      "exampleEn": "The market is full of people's voices and the smell of food.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "가득하다",
+          "group": "reading_28"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-036",
+      "index": 1122,
+      "chapter": 28,
+      "term": "흥정",
+      "rawTerm": "흥정",
+      "meaning": "bargaining; negotiation over price",
+      "partOfSpeech": "noun",
+      "exampleKo": "전통시장에서 물건값을 흥정할 수도 있어요.",
+      "exampleEn": "You can bargain over prices at a traditional market.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "흥정",
+          "group": "reading_28"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-038",
+      "index": 1123,
+      "chapter": 28,
+      "term": "돗자리",
+      "rawTerm": "돗자리",
+      "meaning": "mat; picnic mat",
+      "partOfSpeech": "noun",
+      "exampleKo": "한강공원에서 돗자리를 펴고 피크닉을 해요.",
+      "exampleEn": "We spread out a picnic mat and have a picnic at Hangang Park.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "돗자리",
+          "group": "reading_29"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-040",
+      "index": 1124,
+      "chapter": 28,
+      "term": "즉석",
+      "rawTerm": "즉석",
+      "meaning": "on the spot; instant; made to order",
+      "partOfSpeech": "noun",
+      "exampleKo": "편의점에서 즉석 라면을 끓여 먹을 수 있어요.",
+      "exampleEn": "You can cook and eat instant ramyeon at the convenience store.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "즉석",
+          "group": "reading_29"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-041",
+      "index": 1125,
+      "chapter": 28,
+      "term": "불빛",
+      "rawTerm": "불빛",
+      "meaning": "light; glow",
+      "partOfSpeech": "noun",
+      "exampleKo": "밤에는 도시의 불빛이 강물에 비쳐요.",
+      "exampleEn": "At night, the city lights reflect on the river.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "불빛",
+          "group": "reading_29"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-042",
+      "index": 1126,
+      "chapter": 28,
+      "term": "질서",
+      "rawTerm": "질서",
+      "meaning": "order; public order",
+      "partOfSpeech": "noun",
+      "exampleKo": "사람이 많은 곳에서는 질서를 지켜야 해요.",
+      "exampleEn": "In crowded places, you need to keep order.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "질서",
+          "group": "reading_29"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-043",
+      "index": 1127,
+      "chapter": 28,
+      "term": "등산로",
+      "rawTerm": "등산로",
+      "meaning": "hiking trail",
+      "partOfSpeech": "noun",
+      "exampleKo": "등산로에서는 천천히 걷고 쓰레기를 가지고 내려와야 해요.",
+      "exampleEn": "On a hiking trail, walk slowly and carry your trash back down.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "등산로",
+          "group": "reading_30"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-047",
+      "index": 1128,
+      "chapter": 28,
+      "term": "교류",
+      "rawTerm": "교류",
+      "meaning": "exchange; interaction",
+      "partOfSpeech": "noun",
+      "exampleKo": "한국의 등산 문화에는 건강, 자연, 사람들과의 교류가 함께 있어요.",
+      "exampleEn": "Korea's hiking culture brings together health, nature, and interaction with others.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "교류",
+          "group": "reading_30"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-048",
+      "index": 1129,
+      "chapter": 28,
+      "term": "한꺼번에",
+      "rawTerm": "한꺼번에",
+      "meaning": "all at once; at the same time",
+      "partOfSpeech": "adverb",
+      "exampleKo": "주말에 필요한 집안일을 한꺼번에 해요.",
+      "exampleEn": "I do the necessary housework all at once on the weekend.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "한꺼번에",
+          "group": "writing_11"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-049",
+      "index": 1130,
+      "chapter": 28,
+      "term": "곧장",
+      "rawTerm": "곧장",
+      "meaning": "straight; directly; immediately",
+      "partOfSpeech": "adverb",
+      "exampleKo": "장을 보고 곧장 집으로 돌아왔어요.",
+      "exampleEn": "After grocery shopping, I went straight home.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "곧장",
+          "group": "writing_11"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-051",
+      "index": 1131,
+      "chapter": 28,
+      "term": "바닥",
+      "rawTerm": "바닥",
+      "meaning": "floor; ground; bottom",
+      "partOfSpeech": "noun",
+      "exampleKo": "책상을 정리한 뒤 바닥을 청소해요.",
+      "exampleEn": "After organizing the desk, I clean the floor.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "바닥",
+          "group": "writing_11"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-052",
+      "index": 1132,
+      "chapter": 28,
+      "term": "쌓이다",
+      "rawTerm": "쌓이다",
+      "meaning": "to pile up; to accumulate",
+      "partOfSpeech": "verb",
+      "exampleKo": "설거지를 미루면 그릇이 많이 쌓여요.",
+      "exampleEn": "If you put off washing dishes, many dishes pile up.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "쌓이다",
+          "group": "writing_11"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-054",
+      "index": 1133,
+      "chapter": 28,
+      "term": "두다",
+      "rawTerm": "두리다",
+      "meaning": "to put; to leave; to keep",
+      "partOfSpeech": "verb",
+      "exampleKo": "책과 영수증을 책상 위에 그대로 두지 마세요.",
+      "exampleEn": "Do not leave books and receipts on the desk.",
+      "note": "The reported form 두리다 is corrected to 두다 from the source sentence 그대로 두면.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "두리다",
+          "group": "writing_11"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-055",
+      "index": 1134,
+      "chapter": 28,
+      "term": "순서대로",
+      "rawTerm": "순서대로",
+      "meaning": "in order; in sequence",
+      "partOfSpeech": "adverb",
+      "exampleKo": "집안일을 순서대로 하면 시간을 아낄 수 있어요.",
+      "exampleEn": "Doing housework in order can save time.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "순서대로",
+          "group": "writing_11"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-057",
+      "index": 1135,
+      "chapter": 28,
+      "term": "상쾌하다",
+      "rawTerm": "상쾌하다",
+      "meaning": "to feel refreshed; to be refreshing",
+      "partOfSpeech": "adjective",
+      "exampleKo": "아침에 머리를 감으면 기분이 상쾌해져요.",
+      "exampleEn": "Washing my hair in the morning makes me feel refreshed.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "상쾌하다",
+          "group": "writing_12"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-058",
+      "index": 1136,
+      "chapter": 28,
+      "term": "공기",
+      "rawTerm": "공기",
+      "meaning": "air",
+      "partOfSpeech": "noun",
+      "exampleKo": "겨울에는 공기가 건조해요.",
+      "exampleEn": "The air is dry in winter.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "공기",
+          "group": "writing_12"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-060",
+      "index": 1137,
+      "chapter": 28,
+      "term": "얼굴이 당기다",
+      "rawTerm": "당기다",
+      "meaning": "for one's skin to feel tight or dry",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "로션을 바르지 않으면 얼굴이 당겨요.",
+      "exampleEn": "My face feels tight if I do not apply lotion.",
+      "note": "Here 당기다 describes the tight feeling of dry skin.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "당기다",
+          "group": "writing_12"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-061",
+      "index": 1138,
+      "chapter": 28,
+      "term": "깔끔하다",
+      "rawTerm": "깔끔하다",
+      "meaning": "to be neat; tidy; clean-cut",
+      "partOfSpeech": "adjective",
+      "exampleKo": "중요한 회의가 있는 날에는 더 깔끔하게 준비해요.",
+      "exampleEn": "I prepare more neatly on days when I have an important meeting.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "깔끔하다",
+          "group": "writing_12"
+        }
+      ]
+    },
+    {
+      "id": "kitty-20260805-063",
+      "index": 1139,
+      "chapter": 28,
+      "term": "당황하다",
+      "rawTerm": "당황하다",
+      "meaning": "to be flustered; to be taken aback",
+      "partOfSpeech": "verb",
+      "exampleKo": "전날에 준비하지 않으면 바쁜 아침에 당황할 수 있어요.",
+      "exampleEn": "If I do not prepare the night before, I may get flustered on a busy morning.",
+      "source": "student_unknown_words_2026_08_05",
+      "trackingAction": "student_reported_unknown_local_review_no_learned_event",
+      "studentReportedStatus": "unknown",
+      "defaultStatus": "unknown",
+      "studentReportEvidence": [
+        {
+          "source": "student_unknown_words_2026_08_05",
+          "reportedDate": "2026-08-04",
+          "rawInput": "당황하다",
+          "group": "writing_12"
+        }
+      ]
     }
   ],
   "lastDiagnosticUpdate": {
@@ -26181,1597 +27366,470 @@ window.VOCAB_REVIEW_DATA = {
     "unknown-2026-07-08-sikida": "시키다"
   },
   "lastStudentReportUpdate": {
-    "runId": "kwd-kitty-flashcards-unknown-20260729-01",
-    "source": "student_unknown_words_2026_07_29",
-    "reportedDate": "2026-07-29",
-    "sourceItems": 226,
-    "existingCardsUpdated": 30,
-    "newCardsAdded": 196,
-    "totalCards": 1096,
-    "appVersion": "2026-07-29.1",
+    "runId": "kwd-kitty-flashcards-new-words-20260805-01",
+    "source": "student_unknown_words_2026_08_05",
+    "reportedDate": "2026-08-04",
+    "sourceItems": 65,
+    "existingCardsUpdated": 23,
+    "newCardsAdded": 42,
+    "totalCards": 1138,
+    "appVersion": "2026-08-05.1",
     "localStoragePolicy": "Existing browser progress remains authoritative for existing card IDs; new cards default to unknown.",
     "centralDatabasePolicy": "No learned event or central student database mutation is performed by this flashcard update.",
     "resolutions": [
       {
-        "sourceCardId": "kitty-20260729-001",
+        "sourceCardId": "kitty-20260805-001",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-001"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-002",
         "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-1206"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-002",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-002"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-003",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-003"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-004",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-004"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-005",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-0939"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-006",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-006"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-007",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-007"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-008",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-008"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-009a",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-009a"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-009b",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-009b"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-010",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-010"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-011",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-011"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-012",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-012"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-013",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-013"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-014",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-014"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-015",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-015"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-016",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-016"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-017",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-017"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-018",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-018"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-019",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-019"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-020",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-020"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-021",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-021"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-022",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-022"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-023",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-023"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-024",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-024"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-025",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-025"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-026",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-026"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-027",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-027"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-028",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-028"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-029",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-029"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-030",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-030"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-031",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-031"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-032",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-032"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-033",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-033"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-034",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-034"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-035",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-035"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-036",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-036"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-037",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-037"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-038",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-038"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-039",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-039"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-040",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-040"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-041",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-041"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-042",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-042"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-043",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-043"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-044",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-044"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-045",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-045"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-046",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-046"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-047",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-047"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-048",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-048"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-049",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-049"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-050",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-050"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-051",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-051"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-052",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-052"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-053",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-1068"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-054",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-054"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-055",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-055"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-056",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-056"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-057",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-057"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-058",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-058"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-059",
-        "action": "added_new",
         "cardIds": [
           "kitty-20260729-059"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-060",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-060"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-061",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-061"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-062",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-062"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-063",
+        "sourceCardId": "kitty-20260805-003",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1218"
+          "kitty-20260729-023"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-064",
+        "sourceCardId": "kitty-20260805-004",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-064"
+          "kitty-20260805-004"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-065",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-065"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-066",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-066"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-067",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-067"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-068",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-068"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-069",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-069"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-070",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-0744"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-071",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-071"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-072",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-072"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-073",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-073"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-074",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-074"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-075",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-075"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-076",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-1003"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-077",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-0836"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-078",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-078"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-079",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-079"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-080",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-1341"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-081",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-081"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-082",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-082"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-083",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-0966"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-084",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-084"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-085",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-085"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-086",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-086"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-087",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-087"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-088",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-088"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-089",
-        "action": "updated_existing",
-        "cardIds": [
-          "unknown-2026-07-22-saenghwalyongpum"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-090",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-090"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-091",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-091"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-092",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-092"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-093",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-093"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-094",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-0978"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-095",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-095"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-096",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-1389"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-097",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-097"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-098",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-098"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-099",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-099"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-100",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-100"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-101",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-101"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-102",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-102"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-103",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-103"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-104",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-104"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-105",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-105"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-106",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-106"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-107",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-107"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-108",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-108"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-109",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-109"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-110",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-110"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-111",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-111"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-112",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-112"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-113",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-113"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-114",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-114"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-115",
-        "action": "updated_existing",
-        "cardIds": [
-          "진료"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-116",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-116"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-117",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-117"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-118",
-        "action": "updated_existing",
-        "cardIds": [
-          "diagnostic-1500-1044"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-119",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-119"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-120",
+        "sourceCardId": "kitty-20260805-005",
         "action": "updated_existing",
         "cardIds": [
           "unknown-2026-07-22-gwanryeon"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-121",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-121"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-122",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-122"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-123",
+        "sourceCardId": "kitty-20260805-006",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1216"
+          "diagnostic-1500-1163"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-124",
+        "sourceCardId": "kitty-20260805-007",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-124"
+          "kitty-20260805-007"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-125",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-125"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-126",
+        "sourceCardId": "kitty-20260805-008",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1035"
+          "diagnostic-1500-1283"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-127",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-127"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-128",
+        "sourceCardId": "kitty-20260805-009",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1213"
+          "diagnostic-1500-1360"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-129",
+        "sourceCardId": "kitty-20260805-010",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-129"
+          "kitty-20260805-010"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-130",
+        "sourceCardId": "kitty-20260805-011",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-130"
+          "kitty-20260805-011"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-131",
+        "sourceCardId": "kitty-20260805-012",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-131"
+          "kitty-20260805-012"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-132",
+        "sourceCardId": "kitty-20260805-013",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-132"
+          "kitty-20260805-013"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-133",
+        "sourceCardId": "kitty-20260805-014",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-133"
+          "kitty-20260805-014"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-134",
+        "sourceCardId": "kitty-20260805-015",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-134"
+          "kitty-20260805-015"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-135",
+        "sourceCardId": "kitty-20260805-016",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-135"
+          "kitty-20260805-016"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-136",
+        "sourceCardId": "kitty-20260805-017",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-017"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-018",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-018"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-019",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-019"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-020",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1214"
+          "diagnostic-1500-1181"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-137",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-137"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-138",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-138"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-139",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-139"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-140",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-140"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-141",
+        "sourceCardId": "kitty-20260805-021",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-0961"
+          "diagnostic-1500-1410"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-142",
+        "sourceCardId": "kitty-20260805-022",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-022"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-023",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-0623"
+          "diagnostic-1500-1384"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-143",
+        "sourceCardId": "kitty-20260805-024",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-143"
+          "kitty-20260805-024"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-144",
+        "sourceCardId": "kitty-20260805-025",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-025"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-026",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-026"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-027",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-027"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-028",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-028"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-029",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-0879"
+          "diagnostic-1500-0792"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-145",
+        "sourceCardId": "kitty-20260805-030",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-145"
+          "kitty-20260805-030"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-146",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-146"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-147",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-147"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-148",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-148"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-149",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-149"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-150",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-150"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-151",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-151"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-152",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-152"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-153",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-153"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-154",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-154"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-155",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-155"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-156",
+        "sourceCardId": "kitty-20260805-031",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1435"
+          "diagnostic-1500-0872"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-157",
+        "sourceCardId": "kitty-20260805-032",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-157"
+          "kitty-20260805-032"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-158",
+        "sourceCardId": "kitty-20260805-033",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-158"
+          "kitty-20260805-033"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-159",
+        "sourceCardId": "kitty-20260805-034",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-159"
+          "kitty-20260805-034"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-160",
+        "sourceCardId": "kitty-20260805-035",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-160"
+          "kitty-20260805-035"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-161",
+        "sourceCardId": "kitty-20260805-036",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-161"
+          "kitty-20260805-036"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-162",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-162"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-163",
+        "sourceCardId": "kitty-20260805-037",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-0743"
+          "diagnostic-1500-0926"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-164",
+        "sourceCardId": "kitty-20260805-038",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-164"
+          "kitty-20260805-038"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-165",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-165"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-166",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-166"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-167",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-167"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-168",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-168"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-169",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-169"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-170",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-170"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-171",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-171"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-172",
+        "sourceCardId": "kitty-20260805-039",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-0885"
+          "diagnostic-1500-0853"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-173",
+        "sourceCardId": "kitty-20260805-040",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-173"
+          "kitty-20260805-040"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-174",
+        "sourceCardId": "kitty-20260805-041",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-041"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-042",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-042"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-043",
+        "action": "added_new",
+        "cardIds": [
+          "kitty-20260805-043"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-044",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-0767"
+          "kitty-20260729-019"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-175",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-175"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-176",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-176"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-177",
+        "sourceCardId": "kitty-20260805-045",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1178"
+          "diagnostic-1500-0851"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-178",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-178"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-179",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-179"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-180",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-180"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-181",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-181"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-182",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-182"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-183",
+        "sourceCardId": "kitty-20260805-046",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1272"
+          "diagnostic-1500-1470"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-184",
+        "sourceCardId": "kitty-20260805-047",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-184"
+          "kitty-20260805-047"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-185",
+        "sourceCardId": "kitty-20260805-048",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-185"
+          "kitty-20260805-048"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-186",
+        "sourceCardId": "kitty-20260805-049",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-186"
+          "kitty-20260805-049"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-187",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-187"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-188",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-188"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-189",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-189"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-190",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-190"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-191",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-191"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-192",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-192"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-193",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-193"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-194",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-194"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-195",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-195"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-196",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-196"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-197",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-197"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-198",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-198"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-199",
+        "sourceCardId": "kitty-20260805-050",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-1273"
+          "diagnostic-1500-1227"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-200",
+        "sourceCardId": "kitty-20260805-051",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-200"
+          "kitty-20260805-051"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-201",
+        "sourceCardId": "kitty-20260805-052",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-201"
+          "kitty-20260805-052"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-202",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-202"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-203",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-203"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-204",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-204"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-205",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-205"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-206",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-206"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-207",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-207"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-208",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-208"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-209",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-209"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-210",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-210"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-211",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-211"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-212",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-212"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-213",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-213"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-214",
-        "action": "added_new",
-        "cardIds": [
-          "kitty-20260729-214"
-        ]
-      },
-      {
-        "sourceCardId": "kitty-20260729-215",
+        "sourceCardId": "kitty-20260805-053",
         "action": "updated_existing",
         "cardIds": [
-          "diagnostic-1500-0636"
+          "diagnostic-1500-1308"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-216",
+        "sourceCardId": "kitty-20260805-054",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-216"
+          "kitty-20260805-054"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-217",
+        "sourceCardId": "kitty-20260805-055",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-217"
+          "kitty-20260805-055"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-218",
-        "action": "added_new",
+        "sourceCardId": "kitty-20260805-056",
+        "action": "updated_existing",
         "cardIds": [
-          "kitty-20260729-218"
+          "diagnostic-1500-0734"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-219",
+        "sourceCardId": "kitty-20260805-057",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-219"
+          "kitty-20260805-057"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-220",
+        "sourceCardId": "kitty-20260805-058",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-220"
+          "kitty-20260805-058"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-221",
-        "action": "added_new",
+        "sourceCardId": "kitty-20260805-059",
+        "action": "updated_existing",
         "cardIds": [
-          "kitty-20260729-221"
+          "건조하다"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-222",
+        "sourceCardId": "kitty-20260805-060",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-222"
+          "kitty-20260805-060"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-223",
+        "sourceCardId": "kitty-20260805-061",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-223"
+          "kitty-20260805-061"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-224",
-        "action": "added_new",
+        "sourceCardId": "kitty-20260805-062",
+        "action": "updated_existing",
         "cardIds": [
-          "kitty-20260729-224"
+          "diagnostic-1500-0882"
         ]
       },
       {
-        "sourceCardId": "kitty-20260729-225",
+        "sourceCardId": "kitty-20260805-063",
         "action": "added_new",
         "cardIds": [
-          "kitty-20260729-225"
+          "kitty-20260805-063"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-064",
+        "action": "updated_existing",
+        "cardIds": [
+          "kitty-20260729-078"
+        ]
+      },
+      {
+        "sourceCardId": "kitty-20260805-065",
+        "action": "updated_existing",
+        "cardIds": [
+          "diagnostic-1500-0760"
         ]
       }
     ]
@@ -29380,6 +29438,475 @@ window.VOCAB_REVIEW_DATA = {
           "action": "added_new",
           "cardIds": [
             "kitty-20260729-225"
+          ]
+        }
+      ]
+    },
+    {
+      "runId": "kwd-kitty-flashcards-new-words-20260805-01",
+      "source": "student_unknown_words_2026_08_05",
+      "reportedDate": "2026-08-04",
+      "sourceItems": 65,
+      "existingCardsUpdated": 23,
+      "newCardsAdded": 42,
+      "totalCards": 1138,
+      "appVersion": "2026-08-05.1",
+      "localStoragePolicy": "Existing browser progress remains authoritative for existing card IDs; new cards default to unknown.",
+      "centralDatabasePolicy": "No learned event or central student database mutation is performed by this flashcard update.",
+      "resolutions": [
+        {
+          "sourceCardId": "kitty-20260805-001",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-001"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-002",
+          "action": "updated_existing",
+          "cardIds": [
+            "kitty-20260729-059"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-003",
+          "action": "updated_existing",
+          "cardIds": [
+            "kitty-20260729-023"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-004",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-004"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-005",
+          "action": "updated_existing",
+          "cardIds": [
+            "unknown-2026-07-22-gwanryeon"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-006",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1163"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-007",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-007"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-008",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1283"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-009",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1360"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-010",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-010"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-011",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-011"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-012",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-012"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-013",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-013"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-014",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-014"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-015",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-015"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-016",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-016"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-017",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-017"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-018",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-018"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-019",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-019"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-020",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1181"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-021",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1410"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-022",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-022"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-023",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1384"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-024",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-024"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-025",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-025"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-026",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-026"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-027",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-027"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-028",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-028"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-029",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0792"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-030",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-030"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-031",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0872"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-032",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-032"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-033",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-033"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-034",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-034"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-035",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-035"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-036",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-036"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-037",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0926"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-038",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-038"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-039",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0853"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-040",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-040"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-041",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-041"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-042",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-042"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-043",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-043"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-044",
+          "action": "updated_existing",
+          "cardIds": [
+            "kitty-20260729-019"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-045",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0851"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-046",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1470"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-047",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-047"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-048",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-048"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-049",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-049"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-050",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1227"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-051",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-051"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-052",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-052"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-053",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-1308"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-054",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-054"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-055",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-055"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-056",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0734"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-057",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-057"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-058",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-058"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-059",
+          "action": "updated_existing",
+          "cardIds": [
+            "건조하다"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-060",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-060"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-061",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-061"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-062",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0882"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-063",
+          "action": "added_new",
+          "cardIds": [
+            "kitty-20260805-063"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-064",
+          "action": "updated_existing",
+          "cardIds": [
+            "kitty-20260729-078"
+          ]
+        },
+        {
+          "sourceCardId": "kitty-20260805-065",
+          "action": "updated_existing",
+          "cardIds": [
+            "diagnostic-1500-0760"
           ]
         }
       ]

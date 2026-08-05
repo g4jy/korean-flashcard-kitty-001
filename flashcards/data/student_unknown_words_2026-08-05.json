@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": "student-reported-review-items.v2",
+  "runId": "kwd-kitty-flashcards-new-words-20260805-01",
+  "canonicalSourceLocator": "workspace://Preply/output/kitty_student_materials/2026-08-05_kitty_flashcard_new_words_update/source/source_evidence.json#sha256=039dc84b1c47c7f639619bcd526356092cb87494d4c6df5ac798ef1c07b5eb0a",
+  "retentionClass": "student-learning-evidence-active",
+  "cleanupState": "retained",
+  "cleanupAfter": null,
+  "permanentDeleteProhibited": true,
+  "learnerKey": "kitty-001",
+  "reportedDate": "2026-08-04",
+  "sourceKey": "student_unknown_words_2026_08_05",
+  "appVersion": "2026-08-05.1",
+  "sourceProgress": {
+    "readingThemesCompletedThrough": 30,
+    "writingPackageCompletedThrough": 12
+  },
+  "reviewStatus": {
+    "reviewedCount": 65,
+    "result": "pass",
+    "evidence": "workspace://Preply/output/kitty_student_materials/2026-08-05_kitty_flashcard_new_words_update/qc/card_qa_final.json"
+  },
+  "chapter": {
+    "number": 28,
+    "title": "Reading 25-30 and Writing 10-12 Review",
+    "focus": "learner-reported vocabulary in academy, holiday, kimjang, market, Hangang, hiking, housework, and morning-routine contexts"
+  },
+  "cards": [
+    {
+      "id": "kitty-20260805-001",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "자격증"
+      ],
+      "term": "자격증",
+      "meaning": "certificate; professional qualification",
+      "partOfSpeech": "noun",
+      "exampleKo": "성인도 자격증을 따기 위해 학원에 다녀요.",
+      "exampleEn": "Adults also attend academies to earn professional qualifications.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-002",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "장점"
+      ],
+      "term": "장점",
+      "meaning": "advantage; strong point",
+      "partOfSpeech": "noun",
+      "exampleKo": "학원은 선생님께 바로 질문할 수 있다는 장점이 있어요.",
+      "exampleEn": "An advantage of an academy is that you can ask the teacher questions right away.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "kitty-20260729-059"
+      ]
+    },
+    {
+      "id": "kitty-20260805-003",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "정해지다"
+      ],
+      "term": "정해지다",
+      "meaning": "to be decided; to be set",
+      "partOfSpeech": "verb",
+      "exampleKo": "수업 시간이 정해져 있어서 공부 습관을 만들기 좋아요.",
+      "exampleEn": "Because the class time is set, it is easy to build a study habit.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "kitty-20260729-023"
+      ]
+    },
+    {
+      "id": "kitty-20260805-004",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "교육열"
+      ],
+      "term": "교육열",
+      "meaning": "enthusiasm for education; strong educational drive",
+      "partOfSpeech": "noun",
+      "exampleKo": "한국의 학원 문화는 높은 교육열과 관련이 있어요.",
+      "exampleEn": "Academy culture in Korea is connected to a strong enthusiasm for education.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-005",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "관련"
+      ],
+      "term": "관련",
+      "meaning": "relation; connection; relevance",
+      "partOfSpeech": "noun",
+      "exampleKo": "한국의 학원 문화는 교육열과 관련이 깊어요.",
+      "exampleEn": "Academy culture in Korea is closely related to enthusiasm for education.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "unknown-2026-07-22-gwanryeon"
+      ]
+    },
+    {
+      "id": "kitty-20260805-006",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "깊다"
+      ],
+      "term": "깊다",
+      "meaning": "to be deep; to be close or strong in degree",
+      "partOfSpeech": "adjective",
+      "exampleKo": "한국의 학원 문화는 교육열과 관련이 깊어요.",
+      "exampleEn": "Academy culture in Korea is closely related to enthusiasm for education.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1163"
+      ]
+    },
+    {
+      "id": "kitty-20260805-007",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "자녀"
+      ],
+      "term": "자녀",
+      "meaning": "one's children; sons and daughters",
+      "partOfSpeech": "noun",
+      "exampleKo": "부모님들은 자녀가 좋은 성적을 받기를 바라요.",
+      "exampleEn": "Parents hope their children get good grades.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-008",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "성적"
+      ],
+      "term": "성적",
+      "meaning": "grade; academic result",
+      "partOfSpeech": "noun",
+      "exampleKo": "부모님들은 자녀가 좋은 성적을 받기를 바라요.",
+      "exampleEn": "Parents hope their children get good grades.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1283"
+      ]
+    },
+    {
+      "id": "kitty-20260805-009",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "바라다"
+      ],
+      "term": "바라다",
+      "meaning": "to hope; to wish",
+      "partOfSpeech": "verb",
+      "exampleKo": "부모님은 자녀가 건강하고 행복하기를 바라요.",
+      "exampleEn": "Parents hope their children are healthy and happy.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1360"
+      ]
+    },
+    {
+      "id": "kitty-20260805-010",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "흥미"
+      ],
+      "term": "흥미",
+      "meaning": "interest",
+      "partOfSpeech": "noun",
+      "exampleKo": "아이의 흥미와 건강도 중요해요.",
+      "exampleEn": "A child's interests and health are also important.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-011",
+      "groups": [
+        "reading_25"
+      ],
+      "rawInputs": [
+        "커지다"
+      ],
+      "term": "커지다",
+      "meaning": "to grow; to become bigger or stronger",
+      "partOfSpeech": "verb",
+      "exampleKo": "성적보다 흥미를 중요하게 생각하는 분위기가 커지고 있어요.",
+      "exampleEn": "The trend of valuing interest over grades is growing.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-012",
+      "groups": [
+        "reading_26",
+        "writing_10"
+      ],
+      "rawInputs": [
+        "맞이하는",
+        "맞이하다"
+      ],
+      "term": "맞이하다",
+      "meaning": "to welcome; to greet; to mark the arrival of",
+      "partOfSpeech": "verb",
+      "exampleKo": "새해를 맞이하기 위해 가족들이 모여요.",
+      "exampleEn": "Families gather to welcome the New Year.",
+      "mergeHint": "new",
+      "note": "맞이하는 is an inflected form of 맞이하다."
+    },
+    {
+      "id": "kitty-20260805-013",
+      "groups": [
+        "reading_26",
+        "writing_10"
+      ],
+      "rawInputs": [
+        "이때",
+        "이때"
+      ],
+      "term": "이때",
+      "meaning": "at this time; then",
+      "partOfSpeech": "adverb",
+      "exampleKo": "명절이 되면 가족들이 모여요. 이때 특별한 음식을 먹어요.",
+      "exampleEn": "Families gather for a holiday. At this time, they eat special food.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-014",
+      "groups": [
+        "reading_26",
+        "writing_10"
+      ],
+      "rawInputs": [
+        "친척",
+        "친척"
+      ],
+      "term": "친척",
+      "meaning": "relative",
+      "partOfSpeech": "noun",
+      "exampleKo": "명절에 고향에 가서 친척들을 만나요.",
+      "exampleEn": "During holidays, people go to their hometowns and meet relatives.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-015",
+      "groups": [
+        "reading_26",
+        "writing_10"
+      ],
+      "rawInputs": [
+        "송편",
+        "송편"
+      ],
+      "term": "송편",
+      "meaning": "songpyeon; a half-moon-shaped rice cake",
+      "partOfSpeech": "noun",
+      "exampleKo": "추석에는 가족과 함께 송편을 먹어요.",
+      "exampleEn": "At Chuseok, families eat songpyeon together.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-016",
+      "groups": [
+        "reading_26",
+        "writing_10"
+      ],
+      "rawInputs": [
+        "부치다",
+        "부치다"
+      ],
+      "term": "전을 부치다",
+      "meaning": "to pan-fry jeon; to make Korean savory pancakes",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "명절에는 가족들이 함께 전을 부쳐요.",
+      "exampleEn": "During holidays, families pan-fry jeon together.",
+      "mergeHint": "append_new_sense",
+      "note": "Here 부치다 means to pan-fry, not to send something by mail."
+    },
+    {
+      "id": "kitty-20260805-017",
+      "groups": [
+        "reading_26",
+        "writing_10"
+      ],
+      "rawInputs": [
+        "덕담",
+        "덕담"
+      ],
+      "term": "덕담",
+      "meaning": "words of blessing; well-wishing remarks",
+      "partOfSpeech": "noun",
+      "exampleKo": "설날에는 어른들께 세배하고 덕담을 들어요.",
+      "exampleEn": "At Seollal, people bow to elders and hear words of blessing.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-018",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "김장"
+      ],
+      "term": "김장",
+      "meaning": "kimjang; making and storing kimchi for winter",
+      "partOfSpeech": "noun",
+      "exampleKo": "겨울이 오기 전에 가족과 함께 김장을 해요.",
+      "exampleEn": "Before winter comes, the family makes kimchi together.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-019",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "담그다"
+      ],
+      "term": "담그다",
+      "meaning": "to make or pickle food; to soak",
+      "partOfSpeech": "verb",
+      "exampleKo": "김장을 할 때 배추김치를 많이 담가요.",
+      "exampleEn": "When making kimjang, people make a large amount of napa cabbage kimchi.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-020",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "신선하다"
+      ],
+      "term": "신선하다",
+      "meaning": "to be fresh",
+      "partOfSpeech": "adjective",
+      "exampleKo": "신선한 채소로 김치를 담가요.",
+      "exampleEn": "We make kimchi with fresh vegetables.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1181"
+      ]
+    },
+    {
+      "id": "kitty-20260805-021",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "채소"
+      ],
+      "term": "채소",
+      "meaning": "vegetable; vegetables",
+      "partOfSpeech": "noun",
+      "exampleKo": "김장에는 신선한 채소와 양념이 필요해요.",
+      "exampleEn": "Fresh vegetables and seasoning are needed for kimjang.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1410"
+      ]
+    },
+    {
+      "id": "kitty-20260805-022",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "구하다"
+      ],
+      "term": "구하다",
+      "meaning": "to obtain; to get; to find",
+      "partOfSpeech": "verb",
+      "exampleKo": "예전에는 겨울에 신선한 채소를 구하기 어려웠어요.",
+      "exampleEn": "In the past, it was hard to get fresh vegetables in winter.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-023",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "배추"
+      ],
+      "term": "배추",
+      "meaning": "napa cabbage",
+      "partOfSpeech": "noun",
+      "exampleKo": "김장을 하려고 배추를 소금물에 절여요.",
+      "exampleEn": "To make kimjang, people salt napa cabbage in salt water.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1384"
+      ]
+    },
+    {
+      "id": "kitty-20260805-024",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "젓갈"
+      ],
+      "term": "젓갈",
+      "meaning": "salted and fermented seafood",
+      "partOfSpeech": "noun",
+      "exampleKo": "김치 양념에 젓갈을 넣기도 해요.",
+      "exampleEn": "Some people add salted fermented seafood to the kimchi seasoning.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-025",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "절이다"
+      ],
+      "term": "절이다",
+      "meaning": "to salt or pickle; to soak in brine",
+      "partOfSpeech": "verb",
+      "exampleKo": "배추를 소금에 절인 다음 양념을 넣어요.",
+      "exampleEn": "Salt the napa cabbage and then add the seasoning.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-026",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "양념"
+      ],
+      "term": "양념",
+      "meaning": "seasoning; sauce or marinade mixture",
+      "partOfSpeech": "noun",
+      "exampleKo": "배추 사이에 양념을 골고루 넣어요.",
+      "exampleEn": "Put the seasoning evenly between the cabbage leaves.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-027",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "과정"
+      ],
+      "term": "과정",
+      "meaning": "process; procedure",
+      "partOfSpeech": "noun",
+      "exampleKo": "김장을 하는 과정은 오래 걸리지만 함께하면 재미있어요.",
+      "exampleEn": "The kimjang process takes a long time, but it is fun when done together.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-028",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "보관하다"
+      ],
+      "term": "보관하다",
+      "meaning": "to store; to keep",
+      "partOfSpeech": "verb",
+      "exampleKo": "김치는 김치냉장고에 보관해요.",
+      "exampleEn": "Kimchi is stored in a kimchi refrigerator.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-029",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "변하다"
+      ],
+      "term": "변하다",
+      "meaning": "to change",
+      "partOfSpeech": "verb",
+      "exampleKo": "시간이 지나면 김치의 맛이 조금씩 변해요.",
+      "exampleEn": "The taste of kimchi changes little by little over time.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0792"
+      ]
+    },
+    {
+      "id": "kitty-20260805-030",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "막"
+      ],
+      "term": "막",
+      "meaning": "just; freshly; right after",
+      "partOfSpeech": "adverb",
+      "exampleKo": "막 담근 김치는 아삭하고 신선해요.",
+      "exampleEn": "Freshly made kimchi is crisp and fresh.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-031",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "익다"
+      ],
+      "term": "익다",
+      "meaning": "to ripen; to ferment or become aged",
+      "partOfSpeech": "verb",
+      "exampleKo": "김치가 오래 익으면 찌개에 넣기 좋아요.",
+      "exampleEn": "When kimchi has fermented for a long time, it is good for stew.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0872"
+      ]
+    },
+    {
+      "id": "kitty-20260805-032",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "공동체"
+      ],
+      "term": "공동체",
+      "meaning": "community",
+      "partOfSpeech": "noun",
+      "exampleKo": "김장은 가족과 공동체의 기억이 담긴 문화예요.",
+      "exampleEn": "Kimjang is a culture that contains the memories of family and community.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-033",
+      "groups": [
+        "reading_27"
+      ],
+      "rawInputs": [
+        "담기다"
+      ],
+      "term": "담기다",
+      "meaning": "to be contained; to be included or embedded",
+      "partOfSpeech": "verb",
+      "exampleKo": "김장 문화에는 가족과 공동체의 기억이 담겨 있어요.",
+      "exampleEn": "Memories of family and community are embedded in kimjang culture.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-034",
+      "groups": [
+        "reading_28"
+      ],
+      "rawInputs": [
+        "달리"
+      ],
+      "term": "달리",
+      "meaning": "differently; unlike",
+      "partOfSpeech": "adverb",
+      "exampleKo": "전통시장은 마트와 달리 사장님과 짧게 이야기할 수 있어요.",
+      "exampleEn": "Unlike at a supermarket, you can have a short conversation with shop owners at a traditional market.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-035",
+      "groups": [
+        "reading_28"
+      ],
+      "rawInputs": [
+        "가득하다"
+      ],
+      "term": "가득하다",
+      "meaning": "to be full; to be filled",
+      "partOfSpeech": "adjective",
+      "exampleKo": "시장은 사람들의 목소리와 음식 냄새로 가득해요.",
+      "exampleEn": "The market is full of people's voices and the smell of food.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-036",
+      "groups": [
+        "reading_28"
+      ],
+      "rawInputs": [
+        "흥정"
+      ],
+      "term": "흥정",
+      "meaning": "bargaining; negotiation over price",
+      "partOfSpeech": "noun",
+      "exampleKo": "전통시장에서 물건값을 흥정할 수도 있어요.",
+      "exampleEn": "You can bargain over prices at a traditional market.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-037",
+      "groups": [
+        "reading_28"
+      ],
+      "rawInputs": [
+        "젊다"
+      ],
+      "term": "젊다",
+      "meaning": "to be young",
+      "partOfSpeech": "adjective",
+      "exampleKo": "요즘은 젊은 사람들도 전통시장을 많이 찾아요.",
+      "exampleEn": "These days, young people also visit traditional markets often.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0926"
+      ]
+    },
+    {
+      "id": "kitty-20260805-038",
+      "groups": [
+        "reading_29"
+      ],
+      "rawInputs": [
+        "돗자리"
+      ],
+      "term": "돗자리",
+      "meaning": "mat; picnic mat",
+      "partOfSpeech": "noun",
+      "exampleKo": "한강공원에서 돗자리를 펴고 피크닉을 해요.",
+      "exampleEn": "We spread out a picnic mat and have a picnic at Hangang Park.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-039",
+      "groups": [
+        "reading_29"
+      ],
+      "rawInputs": [
+        "펴다"
+      ],
+      "term": "펴다",
+      "meaning": "to unfold; to spread out; to open",
+      "partOfSpeech": "verb",
+      "exampleKo": "공원 잔디에 돗자리를 펴고 앉았어요.",
+      "exampleEn": "We spread a mat on the park lawn and sat down.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0853"
+      ]
+    },
+    {
+      "id": "kitty-20260805-040",
+      "groups": [
+        "reading_29"
+      ],
+      "rawInputs": [
+        "즉석"
+      ],
+      "term": "즉석",
+      "meaning": "on the spot; instant; made to order",
+      "partOfSpeech": "noun",
+      "exampleKo": "편의점에서 즉석 라면을 끓여 먹을 수 있어요.",
+      "exampleEn": "You can cook and eat instant ramyeon at the convenience store.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-041",
+      "groups": [
+        "reading_29"
+      ],
+      "rawInputs": [
+        "불빛"
+      ],
+      "term": "불빛",
+      "meaning": "light; glow",
+      "partOfSpeech": "noun",
+      "exampleKo": "밤에는 도시의 불빛이 강물에 비쳐요.",
+      "exampleEn": "At night, the city lights reflect on the river.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-042",
+      "groups": [
+        "reading_29"
+      ],
+      "rawInputs": [
+        "질서"
+      ],
+      "term": "질서",
+      "meaning": "order; public order",
+      "partOfSpeech": "noun",
+      "exampleKo": "사람이 많은 곳에서는 질서를 지켜야 해요.",
+      "exampleEn": "In crowded places, you need to keep order.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-043",
+      "groups": [
+        "reading_30"
+      ],
+      "rawInputs": [
+        "등산로"
+      ],
+      "term": "등산로",
+      "meaning": "hiking trail",
+      "partOfSpeech": "noun",
+      "exampleKo": "등산로에서는 천천히 걷고 쓰레기를 가지고 내려와야 해요.",
+      "exampleEn": "On a hiking trail, walk slowly and carry your trash back down.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-044",
+      "groups": [
+        "reading_30"
+      ],
+      "rawInputs": [
+        "배려하다"
+      ],
+      "term": "배려하다",
+      "meaning": "to be considerate of; to show consideration for",
+      "partOfSpeech": "verb",
+      "exampleKo": "좁은 등산로에서는 다른 사람을 배려해야 해요.",
+      "exampleEn": "On a narrow hiking trail, you should be considerate of others.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "kitty-20260729-019"
+      ]
+    },
+    {
+      "id": "kitty-20260805-045",
+      "groups": [
+        "reading_30"
+      ],
+      "rawInputs": [
+        "틀다"
+      ],
+      "term": "틀다",
+      "meaning": "to turn on or run; to play music or media",
+      "partOfSpeech": "verb",
+      "exampleKo": "산에서 큰 소리로 음악을 틀면 다른 사람에게 불편할 수 있어요.",
+      "exampleEn": "Playing music loudly in the mountains can bother other people.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0851"
+      ]
+    },
+    {
+      "id": "kitty-20260805-046",
+      "groups": [
+        "reading_30"
+      ],
+      "rawInputs": [
+        "자연"
+      ],
+      "term": "자연",
+      "meaning": "nature",
+      "partOfSpeech": "noun",
+      "exampleKo": "등산을 하면 가까운 곳에서 자연을 즐길 수 있어요.",
+      "exampleEn": "Hiking lets you enjoy nature close by.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1470"
+      ]
+    },
+    {
+      "id": "kitty-20260805-047",
+      "groups": [
+        "reading_30"
+      ],
+      "rawInputs": [
+        "교류"
+      ],
+      "term": "교류",
+      "meaning": "exchange; interaction",
+      "partOfSpeech": "noun",
+      "exampleKo": "한국의 등산 문화에는 건강, 자연, 사람들과의 교류가 함께 있어요.",
+      "exampleEn": "Korea's hiking culture brings together health, nature, and interaction with others.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-048",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "한꺼번에"
+      ],
+      "term": "한꺼번에",
+      "meaning": "all at once; at the same time",
+      "partOfSpeech": "adverb",
+      "exampleKo": "주말에 필요한 집안일을 한꺼번에 해요.",
+      "exampleEn": "I do the necessary housework all at once on the weekend.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-049",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "곧장"
+      ],
+      "term": "곧장",
+      "meaning": "straight; directly; immediately",
+      "partOfSpeech": "adverb",
+      "exampleKo": "장을 보고 곧장 집으로 돌아왔어요.",
+      "exampleEn": "After grocery shopping, I went straight home.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-050",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "그대로"
+      ],
+      "term": "그대로",
+      "meaning": "as it is; unchanged; just like that",
+      "partOfSpeech": "adverb",
+      "exampleKo": "책상 위의 영수증을 그대로 두면 공부하기가 어려워요.",
+      "exampleEn": "If you leave receipts on the desk as they are, it is hard to study.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1227"
+      ]
+    },
+    {
+      "id": "kitty-20260805-051",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "바닥"
+      ],
+      "term": "바닥",
+      "meaning": "floor; ground; bottom",
+      "partOfSpeech": "noun",
+      "exampleKo": "책상을 정리한 뒤 바닥을 청소해요.",
+      "exampleEn": "After organizing the desk, I clean the floor.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-052",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "쌓이다"
+      ],
+      "term": "쌓이다",
+      "meaning": "to pile up; to accumulate",
+      "partOfSpeech": "verb",
+      "exampleKo": "설거지를 미루면 그릇이 많이 쌓여요.",
+      "exampleEn": "If you put off washing dishes, many dishes pile up.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-053",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "귀찮다"
+      ],
+      "term": "귀찮다",
+      "meaning": "to be bothersome; to be troublesome",
+      "partOfSpeech": "adjective",
+      "exampleKo": "집안일은 귀찮지만 끝내고 나면 마음이 편해요.",
+      "exampleEn": "Housework is bothersome, but I feel at ease after finishing it.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-1308"
+      ]
+    },
+    {
+      "id": "kitty-20260805-054",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "두리다"
+      ],
+      "term": "두다",
+      "meaning": "to put; to leave; to keep",
+      "partOfSpeech": "verb",
+      "exampleKo": "책과 영수증을 책상 위에 그대로 두지 마세요.",
+      "exampleEn": "Do not leave books and receipts on the desk.",
+      "mergeHint": "new",
+      "note": "The reported form 두리다 is corrected to 두다 from the source sentence 그대로 두면."
+    },
+    {
+      "id": "kitty-20260805-055",
+      "groups": [
+        "writing_11"
+      ],
+      "rawInputs": [
+        "순서대로"
+      ],
+      "term": "순서대로",
+      "meaning": "in order; in sequence",
+      "partOfSpeech": "adverb",
+      "exampleKo": "집안일을 순서대로 하면 시간을 아낄 수 있어요.",
+      "exampleEn": "Doing housework in order can save time.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-056",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "깨다"
+      ],
+      "term": "깨다",
+      "meaning": "to wake up; to become awake",
+      "partOfSpeech": "verb",
+      "exampleKo": "아침에 머리를 감으면 잠이 깨요.",
+      "exampleEn": "Washing my hair in the morning helps me wake up.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0734"
+      ]
+    },
+    {
+      "id": "kitty-20260805-057",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "상쾌하다"
+      ],
+      "term": "상쾌하다",
+      "meaning": "to feel refreshed; to be refreshing",
+      "partOfSpeech": "adjective",
+      "exampleKo": "아침에 머리를 감으면 기분이 상쾌해져요.",
+      "exampleEn": "Washing my hair in the morning makes me feel refreshed.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-058",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "공기"
+      ],
+      "term": "공기",
+      "meaning": "air",
+      "partOfSpeech": "noun",
+      "exampleKo": "겨울에는 공기가 건조해요.",
+      "exampleEn": "The air is dry in winter.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-059",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "건조하다"
+      ],
+      "term": "건조하다",
+      "meaning": "to be dry; to be arid",
+      "partOfSpeech": "adjective",
+      "exampleKo": "겨울에는 공기가 건조해서 로션을 발라야 해요.",
+      "exampleEn": "In winter, the air is dry, so I need to apply lotion.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "건조하다"
+      ]
+    },
+    {
+      "id": "kitty-20260805-060",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "당기다"
+      ],
+      "term": "얼굴이 당기다",
+      "meaning": "for one's skin to feel tight or dry",
+      "partOfSpeech": "verb phrase",
+      "exampleKo": "로션을 바르지 않으면 얼굴이 당겨요.",
+      "exampleEn": "My face feels tight if I do not apply lotion.",
+      "mergeHint": "append_new_sense",
+      "note": "Here 당기다 describes the tight feeling of dry skin."
+    },
+    {
+      "id": "kitty-20260805-061",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "깔끔하다"
+      ],
+      "term": "깔끔하다",
+      "meaning": "to be neat; tidy; clean-cut",
+      "partOfSpeech": "adjective",
+      "exampleKo": "중요한 회의가 있는 날에는 더 깔끔하게 준비해요.",
+      "exampleEn": "I prepare more neatly on days when I have an important meeting.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-062",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "마치다"
+      ],
+      "term": "마치다",
+      "meaning": "to finish; to complete",
+      "partOfSpeech": "verb",
+      "exampleKo": "아침 식사를 마친 후에 가방을 챙겨요.",
+      "exampleEn": "After finishing breakfast, I pack my bag.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0882"
+      ]
+    },
+    {
+      "id": "kitty-20260805-063",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "당황하다"
+      ],
+      "term": "당황하다",
+      "meaning": "to be flustered; to be taken aback",
+      "partOfSpeech": "verb",
+      "exampleKo": "전날에 준비하지 않으면 바쁜 아침에 당황할 수 있어요.",
+      "exampleEn": "If I do not prepare the night before, I may get flustered on a busy morning.",
+      "mergeHint": "new"
+    },
+    {
+      "id": "kitty-20260805-064",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "물기"
+      ],
+      "term": "물기",
+      "meaning": "moisture; water on a surface",
+      "partOfSpeech": "noun",
+      "exampleKo": "머리를 감은 후 수건으로 물기를 닦아요.",
+      "exampleEn": "After washing my hair, I wipe off the moisture with a towel.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "kitty-20260729-078"
+      ]
+    },
+    {
+      "id": "kitty-20260805-065",
+      "groups": [
+        "writing_12"
+      ],
+      "rawInputs": [
+        "닦다"
+      ],
+      "term": "닦다",
+      "meaning": "to wipe; to clean; to brush",
+      "partOfSpeech": "verb",
+      "exampleKo": "수건으로 머리의 물기를 닦아요.",
+      "exampleEn": "I wipe the water from my hair with a towel.",
+      "mergeHint": "update_existing",
+      "targetCardIds": [
+        "diagnostic-1500-0760"
+      ]
+    }
+  ]
+}

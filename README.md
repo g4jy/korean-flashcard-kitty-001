@@ -34,6 +34,8 @@ The app uses browser localStorage keyed by stable card IDs. Progress stays on th
 
 2026-07-29.1 update: all learner-reported items from Reading 7-24 and Writing 7-9 were reviewed card by card. Thirty matching cards keep their existing IDs and receive the new report evidence; 196 contextual vocabulary, expression, and grammar cards are appended with stable IDs. Ambiguous forms such as `포장`, `편`, `밀다`, `들다`, `갖다`, and `붙이다` are separated into useful context phrases. Existing browser progress remains authoritative, and only newly appended cards start in `unknown`.
 
+2026-08-05.1 update: the 71 learner-reported items from Reading 25-30 and Writing 10-12 were reconciled into 65 reviewed meaning units. Twenty-three matching cards keep their IDs and receive the new context, while 42 cards are appended with stable IDs. Cross-group holiday duplicates are merged, `맞이하는` is normalized to `맞이하다`, the unsupported reported form `두리다` is corrected to source-backed `두다`, and ambiguous senses are separated as `전을 부치다` and `얼굴이 당기다`. Existing browser progress remains authoritative, and only newly appended cards start in `unknown`.
+
 The app now has four tabs:
 
 - `New Words`: unchecked words.

@@ -1,7 +1,7 @@
 const data = window.VOCAB_REVIEW_DATA;
 const storageKey = "simple-korean-flashcards-progress-v3";
 const deviceKey = "simple-korean-flashcards-device-v1";
-const appVersion = "2026-07-29.3";
+const appVersion = "2026-08-05.1";
 
 const state = {
   tab: "study",
